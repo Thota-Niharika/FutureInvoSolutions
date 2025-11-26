@@ -807,11 +807,12 @@ export default function Navbar2() {
                     About <FontAwesomeIcon icon={mobileDropdown === 'about' ? faAngleUp : faAngleDown} />
                   </div>
                   <div className={`mobile-dropdown-menu ${mobileDropdown === 'about' ? 'active' : ''}`}>
-                    <div className="mobile-dropdown-item">
-                      <Link to="/About" onClick={toggleModal}>FAQ's</Link>
-                    </div>
+                   
                     <div className="mobile-dropdown-item">
                       <Link to="/Faq" onClick={toggleModal}>About</Link>
+                    </div>
+                     <div className="mobile-dropdown-item">
+                      <Link to="/About" onClick={toggleModal}>FAQ's</Link>
                     </div>
                   </div>
                 </div>

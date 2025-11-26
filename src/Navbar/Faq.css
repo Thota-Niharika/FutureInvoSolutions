@@ -951,11 +951,12 @@ body::-webkit-scrollbar {
 
   .offering-title-main {
     font-size: 1.6rem !important;
+    text-align: center !important;
   }
 
   .offering-title-sub {
     font-size: 1.1rem !important;
-  }
+text-align: center;  }
 
   .offering-grid {
     grid-template-columns: 1fr !important;
@@ -971,6 +972,8 @@ body::-webkit-scrollbar {
   .offering-img {
     width: 60px !important;
     height: 60px !important;
+      display: block !important;
+    margin: 0 auto !important;
   }
 
   .offering-text {
@@ -1293,10 +1296,12 @@ body::-webkit-scrollbar {
 
   .offering-title-main {
     font-size: 1.8rem !important;
+    text-align: center !important;
   }
 
   .offering-title-sub {
     font-size: 1.2rem !important;
+    text-align: center !important;
   }
 
   .offering-grid {
@@ -1313,6 +1318,8 @@ body::-webkit-scrollbar {
   .offering-img {
     width: 70px !important;
     height: 70px !important;
+      display: block !important;
+    margin: 0 auto !important;
   }
 
   .offering-text {
@@ -1643,10 +1650,12 @@ body::-webkit-scrollbar {
 
   .offering-title-main {
     font-size: 2rem !important;
+    text-align: center !important;
   }
 
   .offering-title-sub {
     font-size: 1.3rem !important;
+    text-align: center !important;
   }
 
   .offering-grid {
@@ -1663,6 +1672,8 @@ body::-webkit-scrollbar {
   .offering-img {
     width: 75px !important;
     height: 75px !important;
+      display: block !important;
+    margin: 0 auto !important;
   }
 
   .offering-text {
@@ -1979,10 +1990,12 @@ body::-webkit-scrollbar {
 
   .offering-title-main {
     font-size: 2.5rem !important; /* Increased for 1024px */
+    text-align: center !important;
   }
 
   .offering-title-sub {
     font-size: 1.5rem !important; /* Increased for 1024px */
+    text-align: center !important;
   }
 
   .offering-grid {
@@ -1999,6 +2012,8 @@ body::-webkit-scrollbar {
   .offering-img {
     width: 90px !important; /* Increased for 1024px */
     height: 90px !important; /* Increased for 1024px */
+     display: block !important;
+    margin: 0 auto !important;
   }
 
   .offering-text {

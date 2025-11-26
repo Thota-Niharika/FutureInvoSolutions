@@ -3692,16 +3692,21 @@ top:-20px;
     position: relative !important;
   }
 
-  .service-button-999 {
+ .service-button-999 {
     display: grid !important;
-    grid-template-columns: repeat(3, 1fr) !important; /* 3 columns for 1024px */
-    gap: 10px !important;
-    font-family: 'poppins', sans-serif !important;
-    align-items: left !important;
-    overflow: hidden !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important; /* Wider buttons */
+    gap: 25px !important;
+    justify-content: center !important;
+    max-width: 1800px !important; /* Increased max-width */
     width: 100% !important;
     margin: 0 auto !important;
-  }
+}
+
+.service-button-999 > * {
+    width: 100% !important;
+    height: 75px !important; /* Taller buttons */
+    min-height: 75px !important;
+}
 
   .service-item-999 {
     display: flex !important;
@@ -3851,16 +3856,23 @@ top:-20px;
     position: relative !important;
   }
 
-  .service-button-999 {
+ .service-button-999 {
     display: grid !important;
-    grid-template-columns: repeat(2, 1fr) !important; /* 2 columns for tablet */
-    gap: 10px !important;
-    font-family: 'poppins', sans-serif !important;
-    align-items: left !important;
-    overflow: hidden !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important; /* Wider buttons */
+    gap: 25px !important;
+    justify-content: center !important;
+    max-width: 1800px !important; /* Increased max-width */
     width: 100% !important;
     margin: 0 auto !important;
-  }
+    color:#fff !important;
+}
+
+.service-button-999 > * {
+    width: 100% !important;
+    height: 75px !important; /* Taller buttons */
+    min-height: 75px !important;
+    color:#fff !important;
+}
 
   .service-item-999 {
     display: flex !important;
@@ -4156,16 +4168,21 @@ top:-20px;
     position: relative !important;
   }
 
-  .service-button-999 {
+ .service-button-999 {
     display: grid !important;
-    grid-template-columns: repeat(2, 1fr) !important;  /* Changed to exactly 2 columns for two boxes per row */
-    gap: 15px !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important; /* Wider buttons */
+    gap: 25px !important;
     justify-content: center !important;
-    max-width: 1600px !important;
+    max-width: 1800px !important; /* Increased max-width */
     width: 100% !important;
     margin: 0 auto !important;
-  }
+}
 
+.service-button-999 > * {
+    width: 100% !important;
+    height: 75px !important; /* Taller buttons */
+    min-height: 75px !important;
+}
   .service-item-999 {
     display: flex !important;
     align-items: center !important;
