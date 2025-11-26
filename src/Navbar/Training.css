@@ -1,794 +1,1232 @@
+/* =========================================================
+   DIGITAL MARKETING PAGE – BLUE THEME (Gradient + Glow + Glass)
+========================================================= */
 
 
-.digital-change{
-    position:relative;
-    top:30px;
-    left:140px;
-    
+
+
+
+/* Wrapper for whole page */
+.digital-marketing-wrapper {
+  width: 100%;
+  background: linear-gradient(135deg, #081b33 0%, #102e58 40%, #020b1a 100%);
+  color: #eaf4ff;
+  padding: 5rem 0 6rem;
+  position: relative;
+  overflow-x: hidden;
+  position: absolute;
+  top: 36rem;
+  left: 0;
 }
 
-.digital-change h1{
+/* Soft glowing blobs */
+.digital-marketing-wrapper::before,
+.digital-marketing-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(144, 202, 249, 0.25), transparent 70%);
+  filter: blur(4px);
+  z-index: 0;
+}
+
+.digital-marketing-wrapper::before {
+  top: -120px;
+  left: -80px;
+}
+
+.digital-marketing-wrapper::after {
+  bottom: -160px;
+  right: -60px;
+}
+
+/* Max content width */
+.digital-marketing-wrapper > section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5%;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+.dm-hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  margin-bottom: 4.5rem;
+}
+
+.dm-hero-text {
+  flex: 1.2;
+  animation: dm-slide-left 1s ease-out;
+}
+
+@keyframes dm-slide-left {
+  from { opacity: 0; transform: translateX(-80px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* BLUE HEADING GRADIENT */
+.dm-hero-text h1 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+
+  background: linear-gradient(120deg, #bbdefb, #64b5f6, #42a5f5);
+  -webkit-background-clip: text;
+  color: transparent;
+
+  position: relative;
+  left: -50px;
+}
+
+/* DESCRIPTION */
+.dm-hero-text p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 650px;
+  color: #d0e6ff;
+  opacity: 0.95;
+  text-align: justify;
+  position: relative;
+  left: -50px;
+}
+
+/* Glassy image card */
+.dm-hero-image {
+  flex: 0.9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dm-hero-image::before {
+  content: "";
+  width: 100%;
+  max-width: 360px;
+  height: 260px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(144,202,249,0.07));
+  border: 1px solid rgba(187, 222, 251, 0.25);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  animation: dm-float 6s ease-in-out infinite alternate;
+}
+
+.dm-hero-image img {
+  width: 100%;
+  max-width: 330px;
+  position: absolute;
+  border-radius: 24px;
+}
+
+/* Floating animation */
+@keyframes dm-float {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-16px); }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   DIGITAL CHANGE MAKER SECTION
+========================================================= */
+
+
+/* =========================================================
+   DIGITAL CHANGE MAKER SECTION — FUTUREINVO STYLE
+========================================================= */
+
+.dm-change-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+  padding: 4rem 6%;
+  border-radius: 22px;
+
+  /* background: linear-gradient(135deg, #081b33 0%, #102e58 40%, #020b1a 100%); */
+  /* box-shadow: 0 0 80px rgba(0, 0, 0, 0.45); */
+
+  position: absolute;
+  top:67rem;
+  overflow: hidden;
+}
+
+/* Glow blob like screenshot */
+.dm-change-wrapper::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  left: -80px;
+  width: 350px;
+  height: 350px;
+  /* background: radial-gradient(circle, rgba(0, 122, 255, 0.25), transparent 70%); */
+  filter: blur(40px);
+  z-index: 0;
+}
+
+.dm-change-wrapper::after {
+  content: "";
+  position: absolute;
+  bottom: -100px;
+  right: -100px;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(0, 255, 255, 0.18), transparent 70%);
+  filter: blur(40px);
+  z-index: 0;
+}
+
+/* LEFT TEXT */
+.dm-change-text {
+  flex: 1.3;
+  z-index: 2;
+}
+
+.dm-change-text h1 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 1.2rem;
+
+  /* Electric blue gradient text EXACTLY like screenshot */
+  background: linear-gradient(90deg, #4fc3ff, #1e88ff, #006aff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dm-change-text p {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #2b2f33;
+}
+
+/* RIGHT IMAGES */
+.dm-change-images {
+  flex: 1;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.dm-img {
+  width: 240px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dm-img-one {
+  transform: translateX(-20px) rotate(-3deg);
+}
+
+.dm-img-two {
+  transform: translateX(20px) rotate(3deg);
+}
+
+.dm-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 14px 45px rgba(0, 150, 255, 0.4);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ================================================
+   COURSE HIGHLIGHTS – TRANSPARENT BLUE GLASS THEME
+================================================= */
+
+.dm-highlight-wrapper {
+  width: 100%;
+  padding: 3rem 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: flex-start;
+
+  background: transparent;
+  position: absolute;
+  top:93rem;
+  z-index: 2;
+  margin-top: 5rem;
+}
+
+
+/* Floating Soft Glows */
+.dm-highlight-wrapper::before,
+.dm-highlight-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 136, 255, 0.18), transparent 78%);
+  filter: blur(22px);
+  animation: dmGlowFloat 12s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+.dm-highlight-wrapper::before {
+  top: -40px;
+  left: -40px;
+}
+
+.dm-highlight-wrapper::after {
+  bottom: -60px;
+  right: -30px;
+}
+
+@keyframes dmGlowFloat {
+  from { transform: translateY(0px); opacity: 0.5; }
+  to   { transform: translateY(25px); opacity: 0.8; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ================================================
+   LEFT SECTION (Badge + Digital + Image + Marketer)
+================================================= */
+
+.dm-highlight-left {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+/* Circular Badge */
+.dm-highlight-circle {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: radial-gradient(circle,
+    rgba(79, 195, 255, 0.9),
+    rgba(2, 94, 255, 0.9),
+    rgba(1, 22, 55, 0.85)
+  );
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 22px 50px rgba(0, 140, 255, 0.6);
+  animation: badgeFloat 5s ease-in-out infinite alternate;
+}
+
+@keyframes badgeFloat {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-12px); }
+}
+
+/* DIGITAL */
+.dm-text-digital {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #4a90e2;
+  letter-spacing: 1px;
+}
+
+/* MAIN IMAGE */
+.dm-highlight-main-img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 26px;
+  margin-top: 1rem;
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6);
+  transition: 0.3s ease;
+}
+
+.dm-highlight-main-img:hover {
+  transform: scale(1.05);
+}
+
+/* MARKETER */
+.dm-text-marketer {
+  font-size: 2.8rem;
+  font-weight: 900;
+  background: linear-gradient(90deg,
+    rgba(0, 192, 255, 1),
+    rgba(2, 94, 255, 1),
+    rgba(0, 229, 255, 1)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* ================================================
+   RIGHT SECTION (Title + Cards)
+================================================= */
+
+.dm-highlight-right {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position:relative;
+  top:5rem;
+  left:-3rem;
+}
+
+/* Section Title */
+.dm-course-heading {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #3d8be6;
+  text-align: left;
+  position:relative;
+}
+
+/* Card Grid */
+.dm-highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+
+/* ================================================
+   INDIVIDUAL CARDS (Glass + Glow + Shimmer)
+================================================= */
+
+.dm-highlight-card {
+  background: rgba(0, 102, 255, 0.10);
+  border-radius: 18px;
+  padding: 1.2rem 1.3rem;
+  border: 1px solid rgba(111, 168, 255, 0.37);
+  box-shadow: 0 15px 40px rgba(0, 76, 255, 0.25);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* Icon */
+.dm-highlight-card img {
+  width: 45px;
+  height: 45px;
+  transition: transform 0.3s ease;
+}
+
+.dm-highlight-card:hover img {
+  transform: scale(1.15);
+}
+
+/* Text */
+.dm-highlight-card p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: rgb(20, 20, 20);
+  margin: 0;
+}
+
+/* Hover */
+.dm-highlight-card:hover {
+  background: rgba(0, 147, 255, 0.18);
+  border-color: rgba(0, 147, 255, 1);
+  transform: translateY(-6px);
+  box-shadow: 0 25px 60px rgba(0, 153, 255, 0.5);
+}
+
+/* Shimmer */
+.dm-highlight-card::after {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: -120%;
+  width: 90%;
+  height: 280%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  transform: skewX(-20deg);
+  opacity: 0;
+}
+
+.dm-highlight-card:hover::after {
+  opacity: 1;
+  animation: cardShimmer 0.9s ease-out forwards;
+}
+
+@keyframes cardShimmer {
+  from { left: -120%; }
+  to   { left: 150%; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================================
+   CURRICULUM SECTION – MODERN BLUE GLASS + GRID DESIGN
+============================================================ */
+
+
+
+
+.curr{
     position:absolute;
-    width:750px;
-    font-size: calc(1.375rem + 1.5vw) !important;
-    
-}
-.digital-change p{
-    position:absolute;
-    top:140px;
-    width:650px;
-    line-height:28px;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-}
-.digital-change button{
-    position:relative;
-    top:398px;
-    background-color: rgba(55, 84, 142);
-    color:white;
-    padding:12px 50px;
-    
-
-}
-.bgcolor1{
+    top:140rem;
     width:100%;
-    height:550px;
-    background-color: aqua;
-    position:relative;
-    top:230px;
-    background-color: rgb(239, 247, 254);
-
-}
-.bgcolor1-ds{
-    width:100%;
-    height:550px;
-    background-color: aqua;
-    position:relative;
-    top:200px;
-    background-color: rgb(239, 247, 254);
-
-}
-
-.bgcolor2{
-    width:100%;
-    height:500px;
-    position:relative;
-    top:300px;
-    background-color: rgb(239, 247, 254);
-
-}
-.bgcolor2-ds{
-    width:100%;
-    height:500px;
-    position:relative;
-    top:260px;
-    background-color: rgb(239, 247, 254);
-
-}
-.component2{
-position:relative;
-top:-120px;
-
-}
-#t-one{
-    position:relative;
-    width:530px;
-    height:450px;
-    left:740px;
-    top:100px;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-    
-}
-
-#t-two{
-    position:relative;
-    width:550px;
-    height:530px;
-    left:450px;
-    top:80px;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-}
-
-.component3{
-    position:relative;
-    top:120px;
-    left:100px;
-    
-}
-.component3 img{
-    width:550px;
-    height:400px;
-    position:relative;
-    top:-150px;
-    left:-70px; 
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-}
-.circle{
-    width:130px;
-    border:1px solid;
-    border-radius:50%;
-    background-color:red;
-    font-size:15px;
-    height:120px;
-    position:relative;
-    left:50px;
-    top:-160px;
-    color:white;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-   
-}
-#circle1{
-    position:relative;
-    top:30px;  font-size:20px;
-    left:20px;
-}
-#digi{
-    color: rgba(55, 84, 142);
-    position:relative;
-    left:120px;
-    top:-120px;
-    font-size:45px;
-    animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-}
-#component3-img1{
-    width:830px;
-    height:580px;
-    position:relative;
-    top:-390px;
-}
-#mark{
-    position:relative;
-    top:-775px;
-    left:400px;
-    color:red;
-        font-size:45px;
-        animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-
-}
-#marker{
-    position:relative;
-    top:-675px;
-    left:480px;
-    color:red;
-        font-size:45px;
-        animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-
-}
-#img-ds{
-    width:700px;
-    height:580px;
-    position:relative;
-    top:-390px;
-right:40px;
-}
-.bgg{
-    position:absolute;
-    z-index:-1;
-    top:380px;
-    width:1570px;
-    height:60px;
-    left:-90px;
-    background-color:  rgba(55, 84, 142);;
-}
-.component3 #course-high{
-    position:relative;
-    background-color:rgba(55,84,142);
-    width:495px;
-    padding :10px 40px;
-    top:-915px;    left:690px;
-    color:white;
-    border-top-left-radius:10px;
-        border-top-right-radius:10px;
-        animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-
-
-}
-.right-boxx{
-    position:relative;
-    top:-935px;
-    left:670px;
-    display:flex;
-    flex-wrap:wrap;
-    width:600px;
-    padding:20px;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-}
-
-.squre1{
-    width:170px;
-    height:100px;
-    border:1px solid grey;
-    padding:15px 10px;
-}
-
-.squre1 p{
-    position:relative;
-    width:150px;
-    top:45px;
-    left:10px;
-    text-align:left
-}
-.squre1 img{
-    width:80px;
-    height:50px;
-    position:absolute;
-    top:25px;
-    left:30px;
-}
-.squre1 #second{
-    width:70px;
-    height:60px;
-    position:absolute;
-    top:20px;
-    left:220px;
-}
-.squre1 #third{
-     width:100px;
-    height:90px;
-    position:absolute;
-    top:0px;
-    left:405px;
-}
-.squre1 #fourth{
-     width:70px;
-    height:70px;
-    position:absolute;
-    top:150px;
-    left:30px;
-}
-
-.squre1 #fifth{
-     width:50px;
-    height:40px;
-    position:absolute;
-    top:160px;
-    left:230px;
-}
-
-.squre1 #sixth{
-     width:60px;
-    height:60px;
-    position:absolute;
-    top:150px;
-    left:415px;
-}
-
-.squre1 #seventh{
-     width:60px;
-    height:60px;
-    position:absolute;
-    top:295px;
-    left:30px;
-}
-.squre1 #eighth{
-     width:70px;
-    height:70px;
-    position:absolute;
-    top:280px;
-    left:220px;
-}
-.squre1 #nineth{
-     width:50px;
-    height:50px;
-    position:absolute;
-    top:290px;
-    left:415px;
 }
 .curriculum {
-position:relative;
-top:450px;
-
-}
-.currbg {
-position:relative;
-top:-30px;
-
-}
-.curriculum h2{
-        font-size: calc(1.375rem + 1.5vw) !important;
-        position:relative;
-        top:-50px;
-        animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 40%;
-
-}
-.curriculum h3{
-        font-size:30px;
-        position:relative;
-        top:-50px;
-        animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 40%;
-
-}
-.curriculum h2,h3{
-    text-align:center;
-}
-
-.curriculum-boxes{
-    position:relative;
-    width:100%;
-   
-    padding-bottom: 20px;;
-    padding-top:20px;
-    top:450px;
-    left:70px;
-    display:flex;
-    flex-wrap:wrap;
-    width:1400px;
-    gap:20px;
-    background-color: rgb(239, 247, 254);
-
-
-
-}
-.curriculum-boxes .div1:hover{
-background-color: rgba(5, 98, 160);
-color:#ffffff;
-}
-.curriculum-boxes .div1{
-    border-radius:7px;
-    padding:10px 30px ;
-    width:350px;
-    height:222px;
-    background-color:rgb(163, 185, 230); ;
-    /* background-color: rgb(165, 22, 22); */
-    position:relative;
-    left:60px;
-    box-shadow: 10px 10px 15px rgb(216, 216, 216);
-transition: all 0.6s ease;
-animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-    
-}
-.curriculum-boxes .div1 p{
-    position: relative;
-    top:-35px;
-       display: block;
-    margin-block-start: 1em;
-    margin-block-end: 1em;
-    margin-inline-start: 0px;
-    margin-inline-end: 0px;
-    unicode-bidi: isolate;
-}
-.curriculum-boxes .div1 h2{
-    position:relative;
-
-    font-size:27px;
-        font-weight: 700 !important;
- text-align: center;
-    top:-25px;
-    left:5px;
-}
-#volume{
-    position:relative;
-    top:10px;
-    left:-25px;
-font-size:25px;
-}
-
-.component4{
-    position:relative;
-    left:100px;
-    top:20px;
-    width:100%;
-    animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-
-}
-.bgcolor3{
-    width:100%;
-    height:550px;
-    position:relative;
-    top:500px;
-    background-color: rgb(239, 247, 254);
-
-}
-.bgcolor3-ds{
-    width:100%;
-    height:550px;
-    position:relative;
-    top:470px;
-    background-color: rgb(239, 247, 254);
-    
+  text-align: center;
+  margin-top: 8rem;
+  margin-bottom: 3rem;
+  /* position: relative; */
+  z-index: 3;
 
 }
 
-.component4 h2{
-        font-size: 54px;
-    font-weight:600
-}
-.component4 p{
-    position:relative;
-    top:30px;
-    font-size:20px;
-    width:700px;
+.curriculum h2 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #2a7de1;
+  margin-bottom: 0.6rem;
 }
 
-.div2 img{
-    width:100px;
-    height:70px;
-    position:relative;
-    top:20px;
+.curriculum h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #4f8dd8;
+  opacity: 0.9;
 }
-.div2 p{
-    position:relative;
-    top:20px;
-    left:30px;
+
+
+
+/* ============================
+   Curriculum Box Grid
+============================ */
+
+.curriculum-boxes {
+  width: 100%;
+  padding: 2rem 8%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  position: relative;
+  z-index: 3;
 }
-.inside-component {
+
+
+
+/* ============================
+   Individual Curriculum Card
+============================ */
+
+.div1 {
+  padding: 1.8rem;
+  border-radius: 20px;
+  background: rgba(0, 115, 255, 0.08);
+  border: 1px solid rgba(142, 190, 255, 0.35);
+  box-shadow: 0 22px 50px rgba(0, 76, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  transition: 0.3s ease;
+  cursor: pointer;
+
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-around;
-  align-items: center;
-  width: 40%; 
-  row-gap: 50px; 
-  position:relative;
-  top:50px;
-  left:80px;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: left;
 }
-.div2 {
-  width: 200px;
+
+/* Hover */
+.div1:hover {
+  background: rgba(0, 145, 255, 0.14);
+  transform: translateY(-8px);
+  box-shadow: 0 28px 60px rgba(0, 150, 255, 0.35);
+  border-color: rgba(0, 147, 255, 0.9);
+}
+
+
+
+/* ============================
+   Icon
+============================ */
+
+#volume {
+  font-size: 2rem;
+  color: #1a73e8;
+  margin-bottom: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.div1:hover #volume {
+  transform: scale(1.2);
+  color: #0d5de6;
+}
+
+
+
+/* ============================
+   Title
+============================ */
+
+.div1 h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #246fca;
+}
+
+
+
+/* ============================
+   Description Text
+============================ */
+
+.div1 p {
+  font-size: 0.97rem;
+  line-height: 1.6;
+  color: #222;
+  opacity: 0.85;
+}
+
+
+
+/* ============================
+   Responsive
+============================ */
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   PLACEMENT SUPPORT SECTION – Futuristic Blue Glass Style
+========================================================= */
+
+.placement-wrapper {
+  width: 100%;
+  margin-top: 8rem;
+  padding: 3rem 8%;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  align-items: center;
+
+  /* Background transparent to blend with your page */
+  background: transparent;
+  /* position: absolute;
+  top:254rem; */
+  position:relative;
+  top:-10rem;
+  z-index: 3;
+}
+
+/* Glowing floating blobs */
+.placement-wrapper::before,
+.placement-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 136, 255, 0.18), transparent 75%);
+  filter: blur(26px);
+  animation: floatBlob 12s ease-in-out infinite alternate;
+  z-index: 1;
+}
+
+.placement-wrapper::before {
+  top: -60px;
+  left: -40px;
+}
+.placement-wrapper::after {
+  bottom: -80px;
+  right: -40px;
+}
+
+@keyframes floatBlob {
+  from { transform: translateY(0px); opacity: 0.6; }
+  to { transform: translateY(30px); opacity: 1; }
+}
+
+/* LEFT TEXT SECTION */
+.placement-left {
+  z-index: 3;
+  position: relative;
+}
+
+/* Heading */
+.placement-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #2a7de1;
+  margin-bottom: 0.6rem;
+}
+
+.placement-subtitle {
+  font-size: 1.1rem;
+  color: #4f8dd8;
+  opacity: 0.9;
+  max-width: 600px;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+}
+
+/* =========================================================
+   GRID OF CARDS
+========================================================= */
+
+.placement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.6rem;
+  position: relative;
+  z-index: 3;
+}
+
+.placement-card {
+  background: rgba(0, 128, 255, 0.07);
+  padding: 1.5rem;
+  border-radius: 18px;
+  border: 1px solid rgba(120, 175, 255, 0.4);
+  box-shadow: 0 18px 40px rgba(0, 76, 255, 0.25);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  text-align: center;
+  cursor: pointer;
+  transition: 0.35s ease all;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Card Icons */
+.placement-card img {
+  width: 60px;
+  height: 60px;
+  transition: 0.3s ease;
+}
+
+.placement-card:hover img {
+  transform: scale(1.15);
+}
+
+/* Text */
+.placement-card p {
+  margin-top: 0.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #3b3c3c;
+}
+
+/* Hover Effects */
+.placement-card:hover {
+  transform: translateY(-8px);
+  background: rgba(0, 150, 255, 0.15);
+  border-color: rgba(0, 147, 255, 1);
+  box-shadow: 0 26px 60px rgba(0, 153, 255, 0.5);
+}
+
+/* Shine Effect */
+.placement-card::after {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: -150%;
+  width: 120%;
+  height: 300%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transform: skewX(-25deg);
+  opacity: 0;
+}
+
+.placement-card:hover::after {
+  opacity: 1;
+  animation: shine 1s ease forwards;
+}
+
+@keyframes shine {
+  from { left: -150%; }
+  to { left: 150%; }
+}
+
+/* =========================================================
+   RIGHT SIDE IMAGE
+========================================================= */
+
+.placement-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+}
+
+.placement-image {
+  width: 95%;
+  max-width: 430px;
+  border-radius: 22px;
+  object-fit: cover;
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.5);
+  animation: floatImage 6s ease-in-out infinite alternate;
+  position:relative;
+  top:5rem;
+}
+
+@keyframes floatImage {
+  from { transform: translateY(0px); }
+  to { transform: translateY(-10px); }
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+========================================================= */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   GET STARTED – PREMIUM BLUE GLASS SECTION
+========================================================= */
+
+.get-started-wrapper {
+  width: 100%;
+  padding: 5rem 8%;
+  margin-top: 8rem;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  position: relative;
+  top:-18rem;
+  z-index: 3;
+}
+
+/* Soft glowing BG shapes */
+.get-started-wrapper::before,
+.get-started-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 160, 255, 0.22), transparent 72%);
+  filter: blur(30px);
+  animation: floatGlow 9s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+.get-started-wrapper::before {
+  top: -60px;
+  left: -80px;
+}
+
+.get-started-wrapper::after {
+  bottom: -80px;
+  right: -90px;
+}
+
+@keyframes floatGlow {
+  from { transform: translateY(0px); opacity: 0.6; }
+  to   { transform: translateY(20px); opacity: 1; }
+}
+
+/* =========================================================
+   LEFT SECTION
+========================================================= */
+
+.get-started-left {
+  position: relative;
+  z-index: 2;
+}
+
+.gs-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #2a8ced;
+  margin-bottom: 1.2rem;
+}
+
+.gs-description p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #434445;
+  opacity: 0.95;
+  margin-bottom: 1.3rem;
+  text-align: justify;
+}
+
+/* Bullet Points */
+.gs-list {
+  margin: 1.4rem 0;
+  padding-left: 1rem;
+}
+
+.gs-list li {
+  font-size: 1.05rem;
+  color: #9ecbff;
+  margin-bottom: 0.6rem;
+  position: relative;
+}
+
+.gs-list li::before {
+  content: "•";
+  position: absolute;
+  left: -14px;
+  top: 1px;
+  font-size: 1.4rem;
+  color: #42a5ff;
+}
+
+/* Extra Notice Section */
+.gs-extra {
+  margin-top: 2rem;
+  background: rgba(0, 132, 255, 0.08);
+  border: 1px solid rgba(120, 180, 255, 0.28);
+  border-radius: 18px;
+  padding: 1.5rem 1.3rem;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 45px rgba(0, 90, 200, 0.2);
+  transition: 0.3s ease;
+}
+
+.gs-extra:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 65px rgba(0, 120, 255, 0.35);
+}
+
+.gs-extra h2 {
+  font-size: 1.6rem;
+  color: #4ca9ff;
+  margin-bottom: 0.6rem;
+}
+
+/* =========================================================
+   RIGHT – FORM SECTION (Premium)
+========================================================= */
+
+.get-started-form {
+  background: rgba(0, 115, 255, 0.08);
+  border: 1px solid rgba(150, 190, 255, 0.3);
+  padding: 2rem 2.4rem;
+  border-radius: 22px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 22px 50px rgba(0, 80, 220, 0.28);
+  position: relative;
+  z-index: 2;
+  animation: slideIn 1s ease forwards;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.form-title {
+  font-size: 1.8rem;
+  color: #59adff;
+  font-weight: 700;
+  margin-bottom: 1.6rem;
   text-align: center;
 }
 
-#career{
-    width:120px;
-    height:70px;
-}
-#mock{
-    width:90px;
-    height:90px;
-}
-#guest{
-    width:80px;
-    height:70px;
-    
-}
-#resume{
-    width:70px;
-    height:60px;
-}
-#bgg2{
-    position:relative;
-    top:100px;
-    width:1400px;
-    left:-0px;
-    z-index:6;
-}
-.right-side-component{
-    position:relative;
-    top:600px;
-    
-}
-.right-side-component img{
-    width:900px;
-    height:600px;    position:relative;
-    top:-1100px;
-    left:520px;animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
+/* Input fields */
+.get-started-form label {
+  font-size: 1rem;
+    color: #434445;
 
-}
-.right-side-component .p{
-    width:450px;
-    height:400px;
-    background-color: rgb(91, 117, 169);
-    border-radius: 50%;
-    position:relative;
-    top:-500px;
-    left:860px;
+  margin-bottom: 0.3rem;
+  display: inline-block;
 }
 
-.bgcolor4{
-    width:100%;
-    padding-top:30px;
-    height:820px;
-    position:relative;
-    top:-410px;
-    background-color: rgb(239, 247, 254);
-
-}
-.bgcolor4-ds{
-    width:100%;
-    padding-top:30px;
-    height:820px;
-    position:relative;
-    top:-460px;
-    background-color: rgb(239, 247, 254);
-
-}
-#right-four{
-    position:relative;
-    left:650px;
+.get-started-form label span {
+  color: #ff6666;
 }
 
-.get-started{
-    position:relative;
-    top:0px;
-    left:150px;
-}
-.get-started h2{
-    font-size: calc(1.375rem + 1.5vw) !important;
-    animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-}
-.left-side-para{
-    position:relative;
-    width:700px;
-    top:-50px;
-    font-size:18px;
-    animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-    
-
-}
-.left-side-para p{
-    position: relative;
-    top:50px;  
-      line-height: 30px;;
-
-}
-.left-side-para ul{
-    position:relative;
-    top:70px; 
-    left:20px;   line-height: 32px;;
-    animation:appear linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-    
-
-}
-.down-para{
-    position:relative;
-    top:80px;
-}
-.down-para p{
-    position:relative;
-    top:0px;
-    line-height: 30px;;
-}
-#training-form{
-    position:relative;
-    top:-620px;
-    left:1000px;
-    
-    
+.get-started-form input {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 12px;
+  border: 1px solid rgba(130, 175, 255, 0.35);
+  background: rgba(255, 255, 255, 0.09);
+  box-shadow: inset 0 0 12px rgba(0, 130, 255, 0.15);
+  color: #eaf3ff;
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+  outline: none;
+  transition: all 0.25s ease;
 }
 
-#training-form form{
-    position:relative;
-    top:120px;
-    background-color: rgba(55, 84, 142);
-    width:480px;
-    padding:10px;
-    left:-40px;
-    color:white;
-    
-    
+.get-started-form input:focus {
+  border-color: #66b6ff;
+  box-shadow: 0 0 12px rgba(0, 160, 255, 0.4);
 }
-#training-form form input{
-   margin-top:25px;
-   position:relative;
-   left:10px;
-   padding:3px 40px;
-   background-color: rgba(55, 84, 142);
-   border:1px solid white;
-   z-index:99;
-   animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
 
-   
-   
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(120deg, #0988ff, #0057ff);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 22px rgba(0, 113, 255, 0.35);
 }
-#training-form form #onsubmit{
-margin-left:-10px;
-padding:20px 100px;
-background-color: rgba(55,84,142);
+
+.submit-btn:hover {
+  background: linear-gradient(120deg, #0fa4ff, #006aff);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 150, 255, 0.45);
+}
+
+
+
+
+
+
+
+
+.footer-training {
+  width: 100%;
+  padding: 2.5rem 0;
+  background: #04101f;
+  color: white;
+  position: relative;
+  top:-15rem; /* You asked for absolute */
+  left: 0;
+}
+
+
+
+.last-line-training {
+  width: 100%;
+  background: #020a14;
+  padding: 0.8rem 0;
+  text-align: center;
+  color: #9fb0c9;
+  font-size: 0.85rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  position:relative;
+  top:-15rem;
+  margin-bottom:-15rem;
+}
+
+
+
+
+
+
+.footer-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 3%;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+
+/* Logo */
+.footer-about img {
+  width: 130px;
+  margin-bottom: 1rem;
+}
+
+/* Text under logo */
+.footer-about p {
+  font-size: 0.9rem;
+  color: #c8d4e8;
+  line-height: 1.5;
+}
+
+/* Social icons */
+.icn {
+  display: flex;
+  gap: 12px;
+  margin-top: 1rem;
+text-align: center;
 position:relative;
-top:80px;
-border:1px solid white;
-
+top:5px;
 }
 
-.submitt{
-    position:relative;
-    left:-20px;
-    width:700px;
-    height:40px;
-    
+.icn a {
+  width: 34px;
+  height: 34px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  transition: 0.3s ease;
+ 
 }
 
-#training-form #apply{
-    position:relative;
-    left:-40px;
+/* .icn a:hover {
+  background: #0b56c6;
+  transform: translateY(-4px);
+} */
+
+/* FOOTER COLUMNS */
+.footer-col h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  position: relative;
 }
 
-.training-footer img{
-   width:150px;
-   height:100px;
-   position:relative;
-   left: 0px !important;;
-    
-}
-.training-footer{
-    position:absolute;
-    top:4350px;
-    left:50px;
-    
-}
-.training-footer .footer{
-    width:120%;
-    left:-50px;
-}
-.training-footer .lastt{
-    width:120%;
-    left:-100px;
+/* Small underline */
+.footer-col h3::after {
+  content: "";
+  width: 35px;
+  height: 3px;
+  background: #0b56c6;
+  position: absolute;
+  bottom: -6px;
+  left: 0;
 }
 
-#tt-three{
-     position:relative;
-    width:650px;
-    height:430px;
-    left:-160px;
-    top:-160px;
+/* Links */
+.footer-col a {
+  display: block;
+  font-size: 0.92rem;
+  margin: 0.6rem 0;
+  color: #d0d8ea;
+  text-decoration: none;
+  transition: 0.3s ease;
 }
 
-.course-high{
-    margin-top:-30px;
+.footer-col a svg {
+  margin-right: 8px;
+  color: #0b56c6;
 }
 
-
-#apply{
-    font-size: calc(1.325rem + .9vw) !important;
-    position:relative ;
-    top:100px;
-
+.footer-col a:hover {
+  color: white;
+  transform: translateX(5px);
 }
 
+/* Bottom bar */
 
-.rightside-form{
-    position:absolute;
-    left:900px;
-    top:530px;
-}
-.rightside-form p{
-    width:500px;
-    position:relative;
-    top:10px;
-}
-
-.rightside-form form input{
-    width:300px;
-    height:30px;
-    margin-top:30px;
-    border-radius:5px;
-    border:1px solid rgb(207, 205, 205);
-}
-.rightside-form form label{
-    position:relative;
-    top:20px;
-    left:10px;
-}
-#comment-box{
-    width:300px;
-    height:90px;
-}
-
-#onsubmit{
-    position:relative;
-    top:50px;
-    padding:10px 130px; 
-    color:white;
-    background-color:rgba(5, 99, 160);
+.footer-col p{
+  position:relative;
+  top:-20px;
 }
 
 
-#right-side-component-img{
-    position:relative;
-    left:660px;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-}
-
-#digital-change-btn-2{
-    position:relative;
-    top:380px;
-    border-radius: 0%;
-}
-#digital-change-btn{
-        border-radius: 0%;
-
-}
-.component3 #img-ds{
-  width:480px;
-    height:480px;
-    position:relative;
-    top:-390px;
-    left:120px;animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-}
-
-#mark-ds{
-    position:relative;
-    top:-805px;
-    left:420px;
-    color:red;
-        font-size:45px;
-
-}
-#digi-ds{
-    color: rgba(55, 84, 142);
-    position:relative;
-    left:120px;
-    top:-160px;
-    font-size:45px;
-}
-
-
-
-
-
-.component2 #web-1{
- width:680px;
-    height:530px;
-    left: 380px !important;;
-    top:80px;
-    position: relative !important;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-
-}
-
-
-.right-side-component img#web-3{
-    width:460px;
-    height:600px;    position:relative;
-    top:-1100px;
-    left:880px;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
-
-}
-
-#web-2{
-   width:430px;
-    height:580px;
-    position:relative;
-    top:-390px;
-    left:100px;
-    animation:bloc linear;
-    animation-timeline:view();
-    animation-range: entry 0% cover 45%;
+.last-line i:hover {
+  color: #0b56c6;
+  cursor: pointer;
 }
 
 
@@ -832,2790 +1270,1399 @@ border:1px solid white;
 
 
 
+/* ================================================
+   RESPONSIVE DESIGN FOR SCREENS < 420px
+================================================= */
+
+@media (max-width: 419px) {
+  
+  /* ===============================
+     DIGITAL MARKETING WRAPPER
+  =============================== */
+  .digital-marketing-wrapper {
+    position: absolute !important;
+    top: 40rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+  }
+
+  .digital-marketing-wrapper::before,
+  .digital-marketing-wrapper::after {
+    width: 180px !important;
+    height: 180px !important;
+  }
+
+  .digital-marketing-wrapper::before {
+    top: -60px !important;
+    left: -40px !important;
+  }
+
+  .digital-marketing-wrapper::after {
+    bottom: -80px !important;
+    right: -30px !important;
+  }
+
+  /* ===============================
+     HERO SECTION
+  =============================== */
+  .dm-hero-section {
+    flex-direction: column !important;
+    gap: 2rem !important;
+    margin-bottom: 2rem !important;
+    text-align: center !important;
+  }
+
+  .dm-hero-text {
+    flex: none !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .dm-hero-text h1 {
+    font-size: 1.8rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 1rem !important;
+    left: 0 !important;
+    text-align: center !important;
+    background: linear-gradient(120deg, #bbdefb, #64b5f6, #42a5f5) !important;
+    -webkit-background-clip: text !important;
+    color: transparent !important;
+  }
+
+  .dm-hero-text p {
+    font-size: 0.9rem !important;
+    line-height: 1.6 !important;
+    left: 0 !important;
+    text-align: center !important;
+    max-width: 100% !important;
+    padding: 0 0.5rem !important;
+  }
+
+  .dm-hero-image {
+    flex: none !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  .dm-hero-image::before {
+    max-width: 280px !important;
+    height: 200px !important;
+  }
+
+  /* ===============================
+     CHANGE MAKER SECTION
+  =============================== */
+  .dm-change-wrapper {
+    position: absolute !important;
+    top: 78rem !important;
+    flex-direction: column !important;
+    gap: 2rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+  }
+
+  .dm-change-wrapper::before,
+  .dm-change-wrapper::after {
+    width: 180px !important;
+    height: 180px !important;
+  }
+
+  .dm-change-wrapper::before {
+    top: -40px !important;
+    left: -30px !important;
+  }
+
+  .dm-change-wrapper::after {
+    bottom: -60px !important;
+    right: -20px !important;
+  }
+
+  .dm-change-text {
+    flex: none !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .dm-change-text h1 {
+    font-size: 1.7rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 1rem !important;
+    text-align: center !important;
+    background: linear-gradient(90deg, #4fc3ff, #1e88ff, #006aff) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
+
+  .dm-change-text p {
+    font-size: 0.9rem !important;
+    line-height: 1.6 !important;
+    text-align: center !important;
+    color: #2b2f33 !important;
+    padding: 0 0.5rem !important;
+        text-align: justify !important;
+
+  }
+
+  .dm-change-images {
+    flex: none !important;
+    width: 100% !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+    align-items: center !important;
+  }
+
+  .dm-img {
+    width: 85% !important;
+    max-width: 260px !important;
+    height: 180px !important;
+  }
+
+  .dm-img-one,
+  .dm-img-two {
+    transform: none !important;
+  }
+
+  /* ===============================
+     HIGHLIGHTS SECTION
+  =============================== */
+  .dm-highlight-wrapper {
+    position: absolute !important;
+    top: 135rem !important;
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  .dm-highlight-wrapper::before,
+  .dm-highlight-wrapper::after {
+    width: 140px !important;
+    height: 140px !important;
+  }
+
+  .dm-highlight-wrapper::before {
+    top: -20px !important;
+    left: -20px !important;
+  }
+
+  .dm-highlight-wrapper::after {
+    bottom: -30px !important;
+    right: -15px !important;
+  }
+
+  .dm-highlight-left {
+    align-items: center !important;
+    text-align: center !important;
+    gap: 1rem !important;
+    order: 2 !important;
+    width: 100% !important;
+  }
+
+  .dm-highlight-circle {
+    width: 120px !important;
+    height: 120px !important;
+  }
+
+  .dm-highlight-circle h2 {
+    font-size: 0.85rem !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    padding: 0 0.5rem !important;
+  }
+
+  .dm-text-digital,
+  .dm-text-marketer {
+    font-size: 1.8rem !important;
+    text-align: center !important;
+  }
+
+  .dm-highlight-main-img {
+    width: 200px !important;
+    height: 200px !important;
+    margin-top: 0.5rem !important;
+  }
+
+  .dm-highlight-right {
+    order: 1 !important;
+    top: 0 !important;
+    left: 0 !important;
+    gap: 1rem !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .dm-course-heading {
+    font-size: 1.7rem !important;
+    text-align: center !important;
+    margin-bottom: 1rem !important;
+    color: #3d8be6 !important;
+  }
+
+  .dm-highlight-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .dm-highlight-card {
+    padding: 1rem !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 0.8rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .dm-highlight-card img {
+    width: 35px !important;
+    height: 35px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .dm-highlight-card p {
+    font-size: 0.85rem !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+    color: rgb(20, 20, 20) !important;
+  }
+
+  /* Remove hover effects on mobile for better performance */
+  .dm-img:hover,
+  .dm-highlight-main-img:hover,
+  .dm-highlight-card:hover {
+    transform: none !important;
+  }
+
+  .dm-highlight-card:hover::after {
+    opacity: 0 !important;
+    animation: none !important;
+  }
 
 
 
 
 
-@media (max-width: 375px) {
-    .driving-innovation-parent {
-        /* Adjust parent container if needed, perhaps make it flex or adjust padding/margins */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-    }
 
-    .driving-innovation-child {
-        /* Center the text and adjust widths */
-        position:relative;
-        top:0px !important;
-        text-align: center !important;
-        width: 100% !important;
-        padding: 0 15px !important; /* Reduced padding for tighter fit on smaller screen */
-    }
 
-    .driving-innovation-child h1 {
-        font-size: 1.4rem !important; /* Slightly smaller font for 375px */
-    }
 
-    .driving-innovation-child p {
-        font-size: 0.85rem !important; /* Slightly smaller for better fit */
-        line-height: 1.4 !important;
-    }
 
-    .bgimg img {
-        /* Scale the background image */
-        width: 100% !important;
-        height: auto !important;
-        max-width: 350px !important; /* Reduced to fit within 375px screen */
-    }
 
-    .bgcolor1 {
-        /* Adjust height and position for mobile */
-        height: auto !important; /* Let it adjust based on content */
-        top: 280px !important; /* Reduced top margin for smaller screen */
-        padding: 10px !important; /* Reduced padding */
-        width:120% !important;
-    }
 
-    .digital-change {
-        /* Reposition for mobile */
-        position: relative !important;
-        top: 0 !important;
-        left: 0 !important;
-        text-align: center !important;
-    }
 
-    .digital-change h1 {
-        position: static !important; /* Remove absolute positioning */
-        width: 100% !important;
-        font-size: 1.1rem !important; /* Slightly smaller */
-        margin-bottom: 10px !important;
-    }
 
-    .digital-change p {
-        position: static !important; /* Remove absolute positioning */
-        width: 100% !important;
-        top: 0 !important;
-        line-height: 1.4 !important;
-        font-size: 0.85rem !important; /* Slightly smaller */
-        margin-bottom: 15px !important; /* Reduced margin */
-        padding: 8px !important;
-    }
 
-    .digital-change button {
-        position: static !important; /* Remove relative positioning */
-        top: 0 !important;
-        width: 100% !important;
-        max-width: 180px !important; /* Slightly smaller max-width */
-        padding: 8px !important; /* Reduced padding */
-        font-size: 0.85rem !important; /* Slightly smaller */
-    }
 
-    .component2 {
-        /* Make it flex to keep images side by side, with img1 left and img2 right */
-        display: flex !important;
-        flex-direction: row !important; /* Keep side by side */
-        justify-content: space-between !important; /* Push img1 to left, img2 to right */
-        align-items: center !important;
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        margin-top: 15px !important; /* Reduced margin */
-        padding: 0 8px !important; /* Reduced padding */
-    }
 
-    #t-one {
-        /* img1 on left, make larger */
-        position: static !important;
-        width: 48% !important; /* Larger size */
-        height: auto !important;
-        max-width: 180px !important; /* Reduced max-width for fit */
-        animation: none !important; /* Disable animation on mobile if causing issues */
-    }
 
-    #t-two {
-        /* img2 on right, make larger */
-        position: static !important;
-        width: 48% !important; /* Larger size */
-        height: auto !important;
-        max-width: 180px !important; /* Reduced max-width for fit */
-        animation: none !important; /* Disable animation on mobile if causing issues */
-    }
 
-    /* If there are bgcolor2 or other elements, adjust similarly */
-    .bgcolor2 {
-        top: 150px !important; /* Reduced top for smaller screen */
-        height: auto !important;
-        padding: 15px !important; /* Reduced padding */
-    }
-}
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 1024px) {
-    .driving-innovation-parent {
-        /* Adjust parent container if needed, perhaps make it flex or adjust padding/margins */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        margin: 0 !important; /* Remove margin to avoid space */
-        padding: 0 !important; /* Remove padding to avoid space */
-    }
-
-    .driving-innovation-child {
-        /* Center the text and adjust widths */
-        text-align: center !important;
-        width: 100% !important;
-        padding: 0 20px !important;
-        margin: 0 !important;
-    }
-
-    .driving-innovation-child h1 {
-        font-size: 2rem !important;
-        margin: 0 !important; 
-    }
-
-    .driving-innovation-child p {
-        font-size: 1rem !important;
-        line-height: 1.4 !important;
-        margin: 0 !important;
-    }
-
-    .bgimg img {
-        /* Scale the background image */
-        width: 100% !important;
-        height: auto !important;
-        max-width: 600px !important; /* Adjusted for 1024px */
-        margin: 0 !important; /* Remove margin to avoid space */
-    }
-
-    .bgcolor1 {
-        /* Adjust height and position for mobile */
-        height: auto !important; /* Let it adjust based on content */
-        top: 100px !important; /* Adjusted for 1024px */
-        padding: 10px !important; /* Reduced padding to avoid space */
-        margin: 0 !important; /* Remove margin to avoid space */
-    }
-
-    .digital-change {
-        /* Reposition for mobile */
-        position: relative !important;
-        top: 0 !important;
-        left: 0 !important;
-        text-align: center !important;
-        margin: 0 !important; /* Remove margin to avoid space */
-        padding: 0 !important; /* Remove padding to avoid space */
-    }
-
-    .digital-change h1 {
-        position: static !important; /* Remove absolute positioning */
-        width: 100% !important;
-        font-size: 1.5rem !important; /* Adjusted for 1024px */
-        margin-bottom: 5px !important; /* Reduced margin to avoid space */
-    }
-
-    .digital-change p {
-        position: static !important; /* Remove absolute positioning */
-        width: 100% !important;
-        top: 0 !important;
-        line-height: 1.4 !important;
-        font-size: 1rem !important; /* Adjusted for 1024px */
-        margin-bottom: 10px !important; /* Reduced margin to avoid space */
-        padding: 5px !important; /* Reduced padding to avoid space */
-    }
-
-    .digital-change button {
-        position: static !important; /* Remove relative positioning */
-        top: 0 !important;
-        width: 100% !important;
-        max-width: 250px !important; /* Adjusted for 1024px */
-        padding: 10px !important;
-        font-size: 1rem !important; /* Adjusted for 1024px */
-        margin: 0 !important; /* Remove margin to avoid space */
-    }
-
-    .component2 {
-        /* Make it flex to keep images side by side, with img1 left and img2 right */
-        display: flex !important;
-        flex-direction: row !important; /* Keep side by side */
-        justify-content: space-between !important; /* Push img1 to left, img2 to right */
-        align-items: center !important;
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        margin-top: 10px !important; /* Reduced margin to avoid space */
-        padding: 0 10px !important; /* Add some padding to avoid edges */
-    }
-
-    #t-one {
-        /* img1 on left, make larger */
-        position: static !important;
-        width: 48% !important; /* Larger size */
-        height: auto !important;
-        max-width: 300px !important; /* Adjusted for 1024px */
-        animation: none !important; /* Disable animation on mobile if causing issues */
-        margin: 0 !important; /* Remove margin to avoid space */
-    }
-
-    #t-two {
-        /* img2 on right, make larger */
-        position: static !important;
-        width: 48% !important; /* Larger size */
-        height: auto !important;
-        max-width: 300px !important; /* Adjusted for 1024px */
-        animation: none !important; /* Disable animation on mobile if causing issues */
-        margin: 0 !important; /* Remove margin to avoid space */
-    }
-
-    /* If there are bgcolor2 or other elements, adjust similarly */
-    .bgcolor2 {
-        top: 100px !important; /* Adjusted for 1024px */
-        height: auto !important;
-        padding: 10px !important; /* Reduced padding to avoid space */
-        margin: 0 !important; /* Remove margin to avoid space */
-    }
-
-    .component3 {
-        position: relative !important;
-        top: 0px !important; /* Minimal top */
-        left: 0 !important;
-        width: 100vw !important; /* Full screen width */
-        padding: 0 !important; /* No padding */
-        margin: 0 !important; /* No margin */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important; /* Center items */
-        text-align: center !important; /* Center text */
-    }
-
-    .circle {
-        width: 180px !important; /* Adjusted for 1024px */
-        height: 180px !important; /* Adjusted for 1024px */
-        border-radius: 50% !important;
-        background-color: red !important;
-        color: white !important;
-        display: flex !important;
-        justify-content: center !important;
-        align-items: center !important;
-        position: static !important;
-        margin: 0 auto !important; /* Center horizontally */
-        animation: none !important;
-    }
-
-    #circle1 {
-        position: static !important;
-        font-size: 28px !important; /* Adjusted for 1024px */
-        margin: 0 !important;
-    }
-
-    #digi {
-        color: rgba(55, 84, 142) !important;
-        position: static !important;
-        font-size: 55px !important; /* Adjusted for 1024px */
-        margin: 0 auto !important; /* Center horizontally */
-        text-align: center !important; /* Center text */
-        animation: none !important;
-    }
-
-    #component3-img1 {
-        width: 100vw !important; /* Full screen width, large */
-        height: 700px !important; /* Adjusted for 1024px */
-        position: static !important;
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-        object-fit: cover !important; /* Ensure it covers the area without distortion */
-    }
-     .component3 #web-2 {
-        width: 60vw !important; /* Full screen width, large */
-        height: 700px !important; /* Adjusted for 1024px */
-        position: static !important;
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-        object-fit: cover !important; /* Ensure it covers the area without distortion */
-    }
-     .component3 #img-ds {
-        width: 100vw !important; /* Full screen width, large */
-        height: 600px !important; /* Adjusted for 1024px */
-        position: static !important;
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-        object-fit: cover !important; /* Ensure it covers the area without distortion */
-    }
-
-    #mark {
-        position: static !important;
-        color: red !important;
-        font-size: 55px !important; /* Adjusted for 1024px */
-        margin: 0 auto !important; /* Center horizontally */
-        text-align: center !important; /* Center text */
-        animation: none !important;
-    }
-    
-    #marker {
-        position: static !important;
-        color: red !important;
-        font-size: 55px !important; /* Adjusted for 1024px */
-        margin: 0 auto !important; /* Center horizontally */
-        text-align: center !important; /* Center text */
-        animation: none !important;
-    }
-
-    .bgg {
-        position: static !important;
-        width: 100vw !important; /* Full width */
-        height: 90px !important; /* Adjusted for 1024px */
-        background-color: rgba(55, 84, 142) !important;
-        margin: 0 !important; /* No margin */
-    }
-
-    #course-high {
-        position: static !important;
-        background-color: rgba(55, 84, 142) !important;
-        width: 100vw !important; /* Full width */
-        padding: 15px 20px !important; /* Larger padding */
-        color: white !important;
-        border-top-left-radius: 10px !important;
-        border-top-right-radius: 10px !important;
-        text-align: center !important;
-        margin: 0 !important; /* No margin */
-        font-size: 28px !important; /* Adjusted for 1024px */
-        animation: none !important;
-    }
-
-    .right-boxx {
-        position: static !important;
-        width: 100vw !important; /* Full width */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: stretch !important;
-        padding: 0 !important; /* No padding */
-        margin: 0 !important; /* No margin */
-        gap: 0 !important; /* No gap between squares */
-        animation: none !important;
-    }
-
-    .squre1 {
-        width: 100vw !important; /* Full width */
-        height: 160px !important; /* Adjusted for 1024px */
-        border: 1px solid grey !important;
-        padding: 20px 15px !important; /* Larger padding */
-        display: flex !important;
-        align-items: center !important;
-        gap: 20px !important; /* Increased gap for larger images */
-        margin: 0 !important; /* No margin */
-    }
-
-    .squre1 img {
-        width: 120px !important; /* Adjusted for 1024px */
-        height: 120px !important; /* Adjusted for 1024px */
-        position: static !important;
-        flex-shrink: 0 !important;
-    }
-
-    .squre1 p {
-        position: static !important;
-        width: auto !important;
-        margin: 0 !important;
-        text-align: left !important;
-        font-size: 18px !important; /* Adjusted for 1024px */
-    }
-}
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 1024px) {
-    .curriculum {
-        /* Adjust the main curriculum container for mobile, reducing top offset to fit smaller screens */
-        position: relative !important;
-        top: 200px !important; /* Adjusted for 1024px */
-    }
-
-    .currbg {
-        /* Adjust the background element positioning for mobile */
-        position: relative !important;
-        top: -10px !important; /* Slightly adjusted for better alignment */
-    }
-
-    .curriculum h2 {
-        /* Scale down the main heading font size and adjust positioning for mobile readability */
-        font-size: 28px !important; /* Larger for 1024px */
-        position: relative !important;
-        top: -20px !important; /* Reduced top offset */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 40% !important;
-        color: white !important;
-    }
-
-    .curriculum h3 {
-        /* Scale down the subheading font size and adjust positioning */
-        font-size: 24px !important; /* Larger for 1024px */
-        position: relative !important;
-        top: -20px !important; /* Reduced top offset */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 40% !important;
-        color: white !important;
-    }
-
-    .curriculum-boxes {
-        /* Reposition and resize the boxes container for mobile, switching to vertical stacking */
-        position: relative !important;
-        width: 100% !important; /* Full width to fit screen */
-        padding-bottom: 10px !important;
-        padding-top: 10px !important;
-        top: 200px !important; /* Adjusted for 1024px */
-        left: 0 !important; /* Removed left offset to center */
-        display: flex !important;
-        flex-direction: column !important; /* Stack boxes vertically on mobile */
-        flex-wrap: nowrap !important; /* No wrapping needed in column layout */
-        gap: 20px !important; /* Larger gap for 1024px */
-        background-color: rgb(239, 247, 254) !important;
-        padding-left: 10px !important; /* Add padding for spacing from edges */
-        padding-right: 10px !important;
-    }
-
-    .curriculum-boxes .div1 {
-        /* Adjust individual boxes to full width and auto height for mobile */
-        margin-top: 20px !important;
-        border-radius: 7px !important;
-        padding: 15px !important; /* Larger padding for 1024px */
-        width: calc(100% - 20px) !important; /* Full width minus padding */
-        height: auto !important; /* Auto height to fit content */
-        background-color: rgb(163, 185, 230) !important;
-        position: relative !important;
-        left: 10px !important; /* Removed left offset */
-        box-shadow: 5px 5px 10px rgb(216, 216, 216) !important; /* Smaller shadow for mobile */
-        transition: all 0.6s ease !important;
-        animation: bloc linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-    }
-
-    .curriculum-boxes .div1 p {
-        /* Adjust paragraph positioning and font for mobile readability */
-        position: relative !important;
-        top: -10px !important; /* Adjusted top */
-        display: block !important;
-        margin-block-start: 0.5em !important;
-        margin-block-end: 0.5em !important;
-        margin-inline-start: 0px !important;
-        margin-inline-end: 0px !important;
-        unicode-bidi: isolate !important;
-        font-size: 16px !important; /* Larger for 1024px */
-    }
-
-    .curriculum-boxes .div1 h2 {
-        /* Adjust heading inside boxes for mobile */
-        position: relative !important;
-        font-size: 22px !important; /* Larger for 1024px */
-        font-weight: 700 !important; /* Maintain bold weight */
-        text-align: center !important;
-        top: -10px !important; /* Adjusted top */
-        left: 0 !important; /* Centered */
-    }
-
-    #volume {
-        /* Adjust the volume icon positioning and size for mobile */
-        position: relative !important;
-        top: 5px !important;
-        left: -10px !important; /* Adjusted for mobile layout */
-        font-size: 24px !important; /* Larger for 1024px */
-    }
-
-    .bgcolor3 {
-        /* Adjust the main background container for mobile, making it full width and auto height */
-        width: 100% !important;
-        height: auto !important; /* Let height adjust based on content */
-        position: relative !important;
-        top: 50px !important; /* Reduced top offset for mobile */
-        background-color: rgb(239, 247, 254) !important;
-        padding: 20px !important; /* Add padding for spacing */
-    }
-
-    .bgcolor3-ds {
-        /* Adjust the secondary background container similarly */
-        width: 100% !important;
-        height: auto !important;
-        position: relative !important;
-        top: 50px !important; /* Adjusted for mobile */
-        background-color: rgb(239, 247, 254) !important;
-        padding: 20px !important;
-    }
-
-    .component4 {
-        /* Reposition and resize the component for mobile, centering it */
-        position: relative !important;
-        left: 0 !important; /* Removed left offset */
-        top: 0 !important; /* Reset top */
-        width: 100% !important;
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        text-align: center !important; /* Center text */
-    }
-
-    .component4 h2 {
-        /* Scale down the heading font size for mobile */
-        font-size: 40px !important; /* Larger for 1024px */
-        font-weight: 600 !important;
-    }
-
-    .component4 p {
-        /* Adjust paragraph positioning and width for mobile */
-        position: relative !important;
-        top: 10px !important; /* Reduced top */
-        font-size: 18px !important; /* Larger for 1024px */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center text */
-    }
-
-    .inside-component {
-        /* Switch to vertical stacking for mobile, full width */
-        display: flex !important;
-        flex-direction: column !important; /* Stack vertically */
-        flex-wrap: nowrap !important;
-        justify-content: center !important;
-        align-items: center !important;
-        width: 100% !important; /* Full width */
-        row-gap: 25px !important; /* Larger gap for 1024px */
-        position: relative !important;
-        top: 20px !important; /* Adjusted top */
-        left: 0 !important; /* Reset left */
-        padding: 0 10px !important; /* Add padding */
-    }
-
-    .div2 {
-        /* Adjust individual divs for mobile, full width and center content */
-        width: 100% !important; /* Full width */
-        text-align: center !important;
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        gap: 15px !important; /* Larger gap for 1024px */
-    }
-
-    .div2 img {
-        /* Make images larger for mobile visibility */
-        width: 200px !important; /* Larger for 1024px */
-        height: 160px !important; /* Larger for 1024px */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-    }
-
-    .div2 p {
-        /* Adjust paragraph positioning for mobile */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        font-size: 16px !important; /* Larger for 1024px */
-        text-align: center !important;
-    }
-
-    #career {
-        /* Specific image adjustments, making larger */
-        width: 220px !important; /* Larger for 1024px */
-        height: 160px !important;
-    }
-
-    #mock {
-        /* Specific image adjustments, making larger */
-        width: 180px !important; /* Larger for 1024px */
-        height: 180px !important;
-    }
-
-    #guest {
-        /* Specific image adjustments, making larger */
-        width: 170px !important; /* Larger for 1024px */
-        height: 160px !important;
-    }
-
-    #resume {
-        /* Specific image adjustments, making larger */
-        width: 160px !important; /* Larger for 1024px */
-        height: 140px !important;
-    }
-
-    #bgg2 {
-        /* Adjust the background element for mobile */
-        position: relative !important;
-        top: 20px !important; /* Adjusted top */
-        width: 100% !important; /* Full width */
-        left: 0 !important; /* Reset left */
-        z-index: 6 !important;
-        height: auto !important; /* Auto height */
-    }
-
-    .right-side-component {
-        /* Position the container relatively to allow absolute positioning of children, and set a height to contain them */
-        position: relative !important;
-        width: 100% !important;
-        height: 500px !important; /* Increased height for larger images */
-        top: 50px !important; /* Adjusted top */
-        text-align: center !important; /* Center content */
-    }
-
-    .right-side-component .p {
-        /* Position the circle absolutely at the same position as the image, with higher z-index to be in front, centered */
-        position: absolute !important;
-        top: 0 !important;
-        left: 25% !important; /* Adjusted to center (50% - 75% = -25% for width 150%) */
-        width: 50% !important; /* Larger width */
-        height: 400px !important; /* Larger height */
-        background-color: rgb(91, 117, 169) !important;
-        border-radius: 100% !important;
-        z-index: 2 !important; /* Higher z-index to be in front */
-    }
-
-    .right-side-component img {
-        /* Position the image absolutely at the same position, with lower z-index to be behind the circle, increased size and centered */
-        position: absolute !important;
-        top: 0px !important;
-        left: -15% !important; /* Adjusted to center (50% - 90% = -40% for width 180%) */
-        width: 180% !important; /* Increased width */
-        height: 450px !important; /* Increased height */
-        animation: bloc linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        max-width: 1000px !important; /* Larger cap for 1024px */
-        z-index:9999;
-    }
-     .right-side-component #web-3 {
-        /* Position the image absolutely at the same position, with lower z-index to be behind the circle, increased size and centered */
-        position: absolute !important;
-        top: 0px !important;
-        left: 15% !important; /* Adjusted to center (50% - 90% = -40% for width 180%) */
-        width: 80% !important; /* Increased width */
-        height: 450px !important; /* Increased height */
-        animation: bloc linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        max-width: 1000px !important; /* Larger cap for 1024px */
-        z-index:9999;
-    }
-
-    .bgcolor4 {
-        /* Adjust the fourth background container for mobile */
-        width: 100% !important;
-        padding-top: 30px !important;
-        height: auto !important; /* Auto height */
-        position: relative !important;
-        top: 10px !important; /* Reset top */
-        background-color: rgb(239, 247, 254) !important;
-    }
-
-    .bgcolor4-ds {
-        /* Adjust the secondary fourth background container */
-        width: 100% !important;
-        padding-top: 20px !important;
-        height: auto !important;
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        background-color: rgb(239, 247, 254) !important;
-    }
-
-    #right-four {
-        /* Adjust the right-four element for mobile */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center */
-    }
-}
-
-
-
-
-
-
-
-
-@media (max-width: 1024px) {
-    .bgcolor4 {
-        /* Adjust the main background container for tablet/small desktop, making it full width and auto height */
-        width: 100% !important;
-        padding-top: 20px !important;
-        height: auto !important; /* Let height adjust based on content */
-        position: relative !important;
-        top: 20px !important; /* Reset top for tablet */
-        background-color: rgb(239, 247, 254) !important;
-        padding: 10px !important;
-        animation: none !important;
-    }
-
-    .bgcolor4-ds {
-        /* Adjust the secondary background container similarly */
-        width: 100% !important;
-        padding-top: 20px !important;
-        height: auto !important;
-        position: relative !important;
-        top: 0 !important; /* Reset top for tablet */
-        background-color: rgb(239, 247, 254) !important;
-    }
-
-    #right-four {
-        /* Adjust the right-four element for tablet, centering it */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center */
-    }
-
-    .get-started {
-        /* Reposition and resize the get-started section for tablet, centering it */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center content */
-    }
-
-    .get-started h2 {
-        /* Scale up the heading font size for tablet */
-        font-size: 32px !important; /* Larger font, added !important for override */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-    }
-
-    .left-side-para {
-        /* Adjust the left-side paragraph container for tablet, full width and center */
-        position: relative !important;
-        width: 100% !important; /* Full width */
-        top: 40px !important; /* Reset top */
-        font-size: 18px !important; /* Slightly larger font */
-        text-align: center !important; /* Center text */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        padding: 0 20px !important; /* Add padding for spacing */
-    }
-
-    .left-side-para p {
-        /* Adjust paragraph positioning and line height for tablet */
-        position: relative !important;
-        top: 0px !important; /* Adjusted top */
-        line-height: 30px !important; /* Slightly larger line height */
-    }
-
-    .left-side-para ul {
-        /* Adjust the list for tablet, centering and adjusting spacing */
-        position: relative !important;
-        top: 0px !important; /* Adjusted top */
-        left: 0 !important; /* Reset left */
-        line-height: 27px !important; /* Slightly larger line height */
-        text-align: center !important; /* Center list */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        padding-left: 0 !important; /* Remove left padding */
-    }
-
-    .down-para {
-        /* Adjust the down-para section for tablet */
-        position: relative !important;
-        top: 50px !important; /* Adjusted top */
-        text-align: center !important; /* Center */
-    }
-
-    .down-para p {
-        /* Adjust paragraph in down-para for tablet */
-        position: relative !important;
-        top: 10px !important; /* Reset top */
-        line-height: 27px !important; /* Slightly larger line height */
-        padding: 10 20px !important; /* Add padding */
-    }
-
-    #training-form {
-        /* Reposition the form for tablet, making it full width and relative positioning */
-        position: relative !important; /* Changed from absolute to relative for better tablet flow */
-        top: 170px !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center content */
-    }
-
-    #training-form form {
-        /* Adjust the form styling for tablet, full width and center */
-        position: relative !important;
-        top: 30px !important; /* Reset top */
-        background-color: rgba(55, 84, 142) !important;
-        width: 100% !important; /* Full width */
-        padding: 20px !important; /* Increased padding for tablet */
-        left: 0 !important; /* Reset left */
-        color: white !important;
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-
-    #training-form form label {
-        position: relative !important;
-        top: 20px !important;
-        left: 10px !important;
-    }
-
-    #training-form form input {
-        /* Adjust form inputs for tablet, full width and larger for touch */
-        margin-top: 15px !important; /* Reduced margin */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        padding: 12px !important; /* Larger padding for touch */
-        background-color: rgba(55, 84, 142) !important;
-        border: 1px solid white !important;
-        width: 90% !important; /* Full width */
-        box-sizing: border-box !important; /* Include padding in width */
-        z-index: 99 !important;
-        /* Animation removed as requested */
-    }
-
-    #training-form form #onsubmit {
-        /* Adjust the submit button for tablet, full width */
-        margin-left: 0 !important; /* Reset margin */
-        padding: 15px !important; /* Larger padding */
-        background-color: rgba(55, 84, 142) !important;
-        position: relative !important;
-        top: 20px !important; /* Adjusted top */
-        border: 1px solid white !important;
-        width: 100% !important; /* Full width */
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-
-    .submitt {
-        /* Adjust the submitt class for tablet, full width */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        width: 100% !important; /* Full width */
-        height: 50px !important; /* Slightly larger height */
-    }
-
-    #training-form #apply {
-        /* Adjust the apply heading for tablet */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center */
-        font-size: 24px !important; /* Larger font for tablet */
-    }
-
-    .training-footer {
-        /* Adjust the main footer container for tablet, making it full width and auto height */
-        position: relative !important; /* Changed from absolute to relative for better tablet flow */
-        top: -500px !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        width: 100% !important; /* Full width */
-        height: auto !important; /* Auto height to fit content */
-        padding: 20px !important; /* Add padding for spacing */
-    }
-
-    .training-footer .footer {
-        /* Adjust the footer div for tablet, full width and center */
-        width: 120% !important; /* Full width */
-        left: -50px !important; /* Reset left */
-        text-align: center !important; /* Center content */
-    }
-.line1 img{
-  position:relative !important;
-  width:100% !important;
-  left:-0px !important;
-}
-    .training-footer .lastt {
-        /* Adjust the lastt div for tablet, full width and center */
-        position: relative !important;
-        top:650px !important;
-        width: 115% !important; /* Full width */
-        left: -100px !important; /* Reset left */
-        text-align: center !important; /* Center content */
-    }
-    .training-footer .icn{
-        position:relative !important;
-        top:0 !important;
-    }
-
-    #tt-three {
-        /* Adjust #tt-three for tablet, full width and center */
-        position: relative !important;
-        width: 100% !important; /* Full width */
-        height: auto !important; /* Auto height */
-        left: 0 !important; /* Reset left */
-        top: 0 !important; /* Reset top */
-        max-width: 600px !important; /* Cap to fit screen */
-    }
-
-    .course-high {
-        /* Adjust .course-high for tablet */
-        margin-top: 0 !important; /* Reset margin */
-    }
-
-    #apply {
-        /* Adjust #apply for tablet */
-        font-size: 24px !important; /* Larger font */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-    }
-
-    .rightside-form {
-        /* Adjust .rightside-form for tablet, full width and relative */
-        position: relative !important; /* Changed from absolute to relative */
-        left: 0 !important; /* Reset left */
-        top: 0 !important; /* Reset top */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center content */
-    }
-
-    .rightside-form p {
-        /* Adjust paragraph in .rightside-form for tablet */
-        width: 100% !important; /* Full width */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        padding: 0 20px !important; /* Add padding */
-    }
-
-    .rightside-form form input {
-        /* Adjust inputs in .rightside-form for tablet, full width */
-        width: 100% !important; /* Full width */
-        height: 45px !important; /* Larger height for touch */
-        margin-top: 15px !important; /* Reduced margin */
-        border-radius: 5px !important;
-        border: 1px solid rgb(207, 205, 205) !important;
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-
-    .rightside-form form label {
-        /* Adjust labels in .rightside-form for tablet */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        text-align: left !important; /* Align left */
-        display: block !important; /* Block for full width */
-        margin-bottom: 5px !important; /* Add margin */
-    }
-
-    #comment-box {
-        /* Adjust #comment-box for tablet, full width */
-        width: 90% !important; /* Full width */
-        height: 100px !important; /* Adjusted height */
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-
-    #onsubmit {
-        /* Adjust #onsubmit button for tablet, full width */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        padding: 15px !important; /* Larger padding */
-        color: white !important;
-        background-color: rgba(5, 99, 160) !important;
-        width: 100% !important; /* Full width */
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 768px) {
-    .driving-innovation-parent {
-        /* Adjust parent container if needed, perhaps make it flex or adjust padding/margins */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-    }
-
-    .driving-innovation-child {
-        /* Center the text and adjust widths */
-        text-align: center !important;
-        width: 100% !important;
-        padding: 0 20px !important;
-    }
-
-    .driving-innovation-child h1 {
-        font-size: 1.5rem !important; /* Smaller font for mobile */
-    }
-
-    .driving-innovation-child p {
-        font-size: 0.9rem !important;
-        line-height: 1.4 !important;
-    }
-
-    .bgimg img {
-        width: 100% !important;
-        height: auto !important;
-        max-width: 400px !important; /* Fit within screen */
-    }
-
-    .driving-innovation-parent .bgcolor1 {
-        /* Adjust height and position for mobile */
-        height: auto !important; /* Let it adjust based on content */
-        top: 280px !important; /* Reduce top margin */
-        padding: 20px !important;
-    }
-
-    .digital-change {
-        /* Reposition for mobile */
-        position: relative !important;
-        top: 0 !important;
-        left: 0 !important;
-        text-align: center !important;
-    }
-
-    .digital-change h1 {
-        position: static !important; /* Remove absolute positioning */
-        width: 100% !important;
-        font-size: 1.2rem !important;
-        margin-bottom: 10px !important;
-    }
-
-    .digital-change p {
-        position: static !important; /* Remove absolute positioning */
-        width: 100% !important;
-        top: 0 !important;
-        line-height: 1.4 !important;
-        font-size: 0.9rem !important;
-        margin-bottom: 20px !important;
-        padding: 10px !important;
-    }
-
-    .digital-change button {
-        position: static !important; /* Remove relative positioning */
-        top: 0 !important;
-        width: 100% !important;
-        max-width: 200px !important;
-        padding: 10px !important;
-        font-size: 0.9rem !important;
-    }
-
-    .component2 {
-        /* Make it flex to keep images side by side, with img1 left and img2 right */
-        display: flex !important;
-        flex-direction: row !important; /* Keep side by side */
-        justify-content: space-between !important; /* Push img1 to left, img2 to right */
-        align-items: center !important;
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        margin-top: 20px !important;
-        padding: 0 10px !important; /* Add some padding to avoid edges */
-    }
-
-    #t-one {
-        /* img1 on left, make larger */
-        position: static !important;
-        width: 48% !important; /* Larger size */
-        height: auto !important;
-        max-width: 200px !important; /* Cap to fit screen */
-        animation: none !important; /* Disable animation on mobile if causing issues */
-    }
-
-    #t-two {
-        /* img2 on right, make larger */
-        position: static !important;
-        width: 48% !important; /* Larger size */
-        height: auto !important;
-        max-width: 200px !important; /* Cap to fit screen */
-        animation: none !important; /* Disable animation on mobile if causing issues */
-    }
-
-    /* If there are bgcolor2 or other elements, adjust similarly */
-    .bgcolor2 {
-        top: 200px !important; /* Adjust if present */
-        height: auto !important;
-        padding: 20px !important;
-    }
-
-    .component3 {
-        position: relative !important;
-        top: 0px !important; /* Minimal top */
-        left: 0 !important;
-        width: 100vw !important; /* Full screen width */
-        padding: 0 !important; /* No padding */
-        margin: 0 !important; /* No margin */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: stretch !important; /* Stretch to full width */
-    }
-
-    .circle {
-        width: 150px !important; /* Larger circle */
-        height: 150px !important; /* Larger circle */
-        border-radius: 50% !important;
-        background-color: red !important;
-        color: white !important;
-        display: flex !important;
-        justify-content: center !important;
-        align-items: center !important;
-        position: static !important;
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-    }
-
-    #circle1 {
-        position: static !important;
-        font-size: 24px !important; /* Larger font */
-        margin: 0 !important;
-    }
-
-    #digi {
-        color: rgba(55, 84, 142) !important;
-        position: static !important;
-        font-size: 50px !important; /* Larger font */
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-    }
-
-    #component3-img1 {
-        width: 100vw !important; /* Full screen width, large */
-        height: 600px !important; /* Set a larger fixed height to make it even larger */
-        position: static !important;
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-        object-fit: cover !important; /* Ensure it covers the area without distortion */
-    }
-     #web-2 {
-      width: 100vw !important; /* Full screen width, large */
-        height: 650px !important; /* Set a larger fixed height to make it even larger */
-        position: static !important;
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-        object-fit: cover !important; /* Ensure it covers the area without distortion */
-    }
-    
-
-    #mark {
-        position: static !important;
-        color: red !important;
-        font-size: 50px !important; /* Larger font */
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-    }
-     #marker {
-        position: static !important;
-        color: red !important;
-        font-size: 50px !important; /* Larger font */
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-    }
-
-    .bgg {
-        position: static !important;
-        width: 100vw !important; /* Full width */
-        height: 80px !important; /* Larger height */
-        background-color: rgba(55, 84, 142) !important;
-        margin: 0 !important; /* No margin */
-    }
-
-    #course-high {
-        position: static !important;
-        background-color: rgba(55, 84, 142) !important;
-        width: 100vw !important; /* Full width */
-        padding: 15px 20px !important; /* Larger padding */
-        color: white !important;
-        border-top-left-radius: 10px !important;
-        border-top-right-radius: 10px !important;
-        text-align: center !important;
-        margin: 0 !important; /* No margin */
-        font-size: 24px !important; /* Larger font */
-        animation: none !important;
-    }
-
-    .right-boxx {
-        position: static !important;
-        width: 100vw !important; /* Full width */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: stretch !important;
-        padding: 0 !important; /* No padding */
-        margin: 0 !important; /* No margin */
-        gap: 0 !important; /* No gap between squares */
-        animation: none !important;
-    }
-
-    .squre1 {
-        width: 100vw !important; /* Full width */
-        height: 140px !important; /* Increased height to accommodate larger images */
-        border: 1px solid grey !important;
-        padding: 20px 15px !important; /* Larger padding */
-        display: flex !important;
-        align-items: center !important;
-        gap: 20px !important; /* Increased gap for larger images */
-        margin: 0 !important; /* No margin */
-    }
-
-    .squre1 img {
-        width: 100px !important; /* More larger image */
-        height: 100px !important; /* More larger image */
-        position: static !important;
-        flex-shrink: 0 !important;
-    }
-
-    .squre1 p {
-        position: static !important;
-        width: auto !important;
-        margin: 0 !important;
-        text-align: left !important;
-        font-size: 16px !important; /* Larger font */
-    }
-}
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 768px) {
-    .curriculum {
-        /* Adjust the main curriculum container for mobile, reducing top offset to fit smaller screens */
-        position: relative !important;
-        top: 250px !important; /* Reduced from 450px to prevent excessive spacing on mobile */
-    }
-
-    .currbg {
-        /* Adjust the background element positioning for mobile */
-        position: relative !important;
-        top: -10px !important; /* Slightly adjusted for better alignment */
-    }
-
-    .curriculum h2 {
-        /* Scale down the main heading font size and adjust positioning for mobile readability */
-        font-size: 24px !important; /* Fixed smaller size instead of calc() for consistency */
-        position: relative !important;
-        top: -20px !important; /* Reduced top offset */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 40% !important;
-        color: white !important;
-    }
-
-    .curriculum h3 {
-        /* Scale down the subheading font size and adjust positioning */
-        font-size: 20px !important; /* Smaller font for mobile */
-        position: relative !important;
-        top: -20px !important; /* Reduced top offset */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 40% !important;
-        color: white !important;
-    }
-
-    .curriculum-boxes {
-        /* Reposition and resize the boxes container for mobile, switching to vertical stacking */
-        position: relative !important;
-        width: 100% !important; /* Full width to fit screen */
-        padding-bottom: 10px !important;
-        padding-top: 10px !important;
-        top: 250px !important; /* Reduced top offset */
-        left: 0 !important; /* Removed left offset to center */
-        display: flex !important;
-        flex-direction: column !important; /* Stack boxes vertically on mobile */
-        flex-wrap: nowrap !important; /* No wrapping needed in column layout */
-        gap: 15px !important; /* Smaller gap between boxes */
-        background-color: rgb(239, 247, 254) !important;
-        padding-left: 10px !important; /* Add padding for spacing from edges */
-        padding-right: 10px !important;
-    }
-
-    .curriculum-boxes .div1 {
-        /* Adjust individual boxes to full width and auto height for mobile */
-        margin-top: 20px !important;
-        border-radius: 7px !important;
-        padding: 10px !important; /* Reduced padding for mobile */
-        width: calc(100% - 20px) !important; /* Full width minus padding */
-        height: auto !important; /* Auto height to fit content */
-        background-color: rgb(163, 185, 230) !important;
-        position: relative !important;
-        left: 10px !important; /* Removed left offset */
-        box-shadow: 5px 5px 10px rgb(216, 216, 216) !important; /* Smaller shadow for mobile */
-        transition: all 0.6s ease !important;
-        animation: bloc linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-    }
-
-    .curriculum-boxes .div1 p {
-        /* Adjust paragraph positioning and font for mobile readability */
-        position: relative !important;
-        top: -10px !important; /* Adjusted top */
-        display: block !important;
-        margin-block-start: 0.5em !important;
-        margin-block-end: 0.5em !important;
-        margin-inline-start: 0px !important;
-        margin-inline-end: 0px !important;
-        unicode-bidi: isolate !important;
-        font-size: 14px !important; /* Smaller font size for mobile */
-    }
-
-    .curriculum-boxes .div1 h2 {
-        /* Adjust heading inside boxes for mobile */
-        position: relative !important;
-        font-size: 20px !important; /* Smaller font size */
-        font-weight: 700 !important; /* Maintain bold weight */
-        text-align: center !important;
-        top: -10px !important; /* Adjusted top */
-        left: 0 !important; /* Centered */
-    }
-
-    #volume {
-        /* Adjust the volume icon positioning and size for mobile */
-        position: relative !important;
-        top: 5px !important;
-        left: -10px !important; /* Adjusted for mobile layout */
-        font-size: 20px !important; /* Smaller icon size */
-    }
-
-    .bgcolor3 {
-        /* Adjust the main background container for mobile, making it full width and auto height */
-        width: 100% !important;
-        height: auto !important; /* Let height adjust based on content */
-        position: relative !important;
-        top: 50px !important; /* Reduced top offset for mobile */
-        background-color: rgb(239, 247, 254) !important;
-        padding: 20px !important; /* Add padding for spacing */
-    }
-
-    .bgcolor3-ds {
-        /* Adjust the secondary background container similarly */
-        width: 100% !important;
-        height: auto !important;
-        position: relative !important;
-        top: 50px !important; /* Adjusted for mobile */
-        background-color: rgb(239, 247, 254) !important;
-        padding: 20px !important;
-    }
-
-    .component4 {
-        /* Reposition and resize the component for mobile, centering it */
-        position: relative !important;
-        left: 0 !important; /* Removed left offset */
-        top: 0 !important; /* Reset top */
-        width: 100% !important;
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        text-align: center !important; /* Center text */
-    }
-
-    .component4 h2 {
-        /* Scale down the heading font size for mobile */
-        font-size: 36px !important; /* Smaller font, added !important for override */
-        font-weight: 600 !important;
-    }
-
-    .component4 p {
-        /* Adjust paragraph positioning and width for mobile */
-        position: relative !important;
-        top: 10px !important; /* Reduced top */
-        font-size: 16px !important; /* Smaller font */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center text */
-    }
-
-    .inside-component {
-        /* Switch to vertical stacking for mobile, full width */
-        display: flex !important;
-        flex-direction: column !important; /* Stack vertically */
-        flex-wrap: nowrap !important;
-        justify-content: center !important;
-        align-items: center !important;
-        width: 100% !important; /* Full width */
-        row-gap: 20px !important; /* Smaller gap */
-        position: relative !important;
-        top: 20px !important; /* Adjusted top */
-        left: 0 !important; /* Reset left */
-        padding: 0 10px !important; /* Add padding */
-    }
-
-    .div2 {
-        /* Adjust individual divs for mobile, full width and center content */
-        width: 100% !important; /* Full width */
-        text-align: center !important;
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        gap: 10px !important; /* Gap between img and p */
-    }
-
-    .div2 img {
-        /* Make images larger for mobile visibility */
-        width: 150px !important; /* Larger width, added !important */
-        height: 120px !important; /* Larger height, added !important */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-    }
-
-    .div2 p {
-        /* Adjust paragraph positioning for mobile */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        font-size: 14px !important; /* Smaller font */
-        text-align: center !important;
-    }
-
-    #career {
-        /* Specific image adjustments, making larger */
-        width: 180px !important; /* Larger, added !important */
-        height: 120px !important;
-    }
-
-    #mock {
-        /* Specific image adjustments, making larger */
-        width: 140px !important; /* Larger, added !important */
-        height: 140px !important;
-    }
-
-    #guest {
-        /* Specific image adjustments, making larger */
-        width: 130px !important; /* Larger, added !important */
-        height: 120px !important;
-    }
-
-    #resume {
-        /* Specific image adjustments, making larger */
-        width: 120px !important; /* Larger, added !important */
-        height: 100px !important;
-    }
-
-    #bgg2 {
-        /* Adjust the background element for mobile */
-        position: relative !important;
-        top: 20px !important; /* Adjusted top */
-        width: 100% !important; /* Full width */
-        left: 0 !important; /* Reset left */
-        z-index: 6 !important;
-        height: auto !important; /* Auto height */
-    }
-
-    .right-side-component {
-        /* Position the container relatively to allow absolute positioning of children, and set a height to contain them */
-        position: relative !important;
-        width: 100% !important;
-        height: 400px !important; /* Set a fixed height to contain the overlapping elements */
-        top: 50px !important; /* Adjusted top */
-    }
-
-    .right-side-component .p {
-        /* Position the circle absolutely at the same position as the image, with higher z-index to be in front */
-        position: absolute !important;
-        top: 0 !important;
-        left: 0 !important;
-        width: 150% !important; /* Larger width */
-        height: 500px !important; /* Larger height */
-        background-color: rgb(91, 117, 169) !important;
-        border-radius: 50% !important;
-        z-index: 2 !important; /* Higher z-index to be in front */
-    }
-
-    .right-side-component img {
-        /* Position the image absolutely at the same position, with lower z-index to be behind the circle */
-        position: absolute !important;
-        top: 0px !important;
-        left: -130px !important;
-        width: 150% !important; /* Larger width as specified, added !important */
-        height: 350px !important; /* Fixed height as specified, added !important */
-        z-index: 1 !important; /* Lower z-index to be behind */
-        animation: bloc linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        max-width: 800px !important; /* Cap to fit screen as specified */
-    }
-     .right-side-component #web-3 {
-        /* Position the image absolutely at the same position, with lower z-index to be behind the circle */
-        position: absolute !important;
-        top: 0px !important;
-        left: 0px !important;
-        width: 100% !important; /* Larger width as specified, added !important */
-        height: 400px !important; /* Fixed height as specified, added !important */
-        z-index: 1 !important; /* Lower z-index to be behind */
-        animation: bloc linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        max-width: 800px !important; /* Cap to fit screen as specified */
-    }
-
-    .bgcolor4 {
-        /* Adjust the fourth background container for mobile */
-        width: 100% !important;
-        padding-top: 20px !important;
-        height: auto !important; /* Auto height */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        background-color: rgb(239, 247, 254) !important;
-    }
-
-    .bgcolor4-ds {
-        /* Adjust the secondary fourth background container */
-        width: 100% !important;
-        padding-top: 20px !important;
-        height: auto !important;
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        background-color: rgb(239, 247, 254) !important;
-    }
-
-    #right-four {
-        /* Adjust the right-four element for mobile */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center */
-    }
-}
-
-
-
-
-
-
-
-@media (max-width: 768px) {
-    .bgcolor4 {
-        /* Adjust the main background container for mobile, making it full width and auto height */
-        width: 110% !important;
-        padding-top: 20px !important;
-        height: auto !important; /* Let height adjust based on content */
-        position: relative !important;
-        top: 0 !important; /* Reset top for mobile */
-        background-color: rgb(239, 247, 254) !important;
-        padding: 10px !important;
-        animation: none !important;
-    }
-
-    .bgcolor4-ds {
-        /* Adjust the secondary background container similarly */
-        width: 100% !important;
-        padding-top: 20px !important;
-        height: auto !important;
-        position: relative !important;
-        top: 0 !important; /* Reset top for mobile */
-        background-color: rgb(239, 247, 254) !important;
-    }
-
-    #right-four {
-        /* Adjust the right-four element for mobile, centering it */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center */
-    }
-
-    .get-started {
-        /* Reposition and resize the get-started section for mobile, centering it */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center content */
-    }
-
-    .get-started h2 {
-        /* Scale down the heading font size for mobile */
-        font-size: 24px !important; /* Smaller font, added !important for override */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-    }
-
-    .left-side-para {
-        /* Adjust the left-side paragraph container for mobile, full width and center */
-        position: relative !important;
-        width: 100% !important; /* Full width */
-        top: 40px !important; /* Reset top */
-        font-size: 16px !important; /* Smaller font */
-        text-align: center !important; /* Center text */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        padding: 0 20px !important; /* Add padding for spacing */
-    }
-
-    .left-side-para p {
-        /* Adjust paragraph positioning and line height for mobile */
-        position: relative !important;
-        top: 10px !important; /* Adjusted top */
-        line-height: 27px !important; /* Smaller line height */
-    }
-
-    .left-side-para ul {
-        /* Adjust the list for mobile, centering and adjusting spacing */
-        position: relative !important;
-        top: 20px !important; /* Adjusted top */
-        left: 0 !important; /* Reset left */
-        line-height: 24px !important; /* Smaller line height */
-        text-align: center !important; /* Center list */
-        animation: appear linear !important;
-        animation-timeline: view() !important;
-        animation-range: entry 0% cover 45% !important;
-        padding-left: 0 !important; /* Remove left padding */
-    }
-
-    .down-para {
-        /* Adjust the down-para section for mobile */
-        position: relative !important;
-        top: 20px !important; /* Adjusted top */
-        text-align: center !important; /* Center */
-    }
-
-    .down-para p {
-        /* Adjust paragraph in down-para for mobile */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        line-height: 24px !important; /* Smaller line height */
-        padding: 0 20px !important; /* Add padding */
-    }
-
-    #training-form {
-        /* Reposition the form for mobile, making it full width and relative positioning */
-        position: relative !important; /* Changed from absolute to relative for better mobile flow */
-        top: 130px !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center content */
-    }
-
-    #training-form form {
-        /* Adjust the form styling for mobile, full width and center */
-        position: relative !important;
-        top: 30px !important; /* Reset top */
-        background-color: rgba(55, 84, 142) !important;
-        width: 106% !important; /* Full width */
-        padding: 20px !important; /* Increased padding for mobile */
-        left: -10px !important; /* Reset left */
-        color: white !important;
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-
-    #training-form form label {
-        position: relative !important;
-        top: 20px !important;
-        left: 10px !important;
-    }
-
-    #training-form form input {
-        /* Adjust form inputs for mobile, full width and larger for touch */
-        margin-top: 15px !important; /* Reduced margin */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        padding: 10px !important; /* Larger padding for touch */
-        background-color: rgba(55, 84, 142) !important;
-        border: 1px solid white !important;
-        width: 90% !important; /* Full width */
-        box-sizing: border-box !important; /* Include padding in width */
-        z-index: 99 !important;
-        /* Animation removed as requested */
-    }
-
-    #training-form form #onsubmit {
-        /* Adjust the submit button for mobile, full width */
-        margin-left: 0 !important; /* Reset margin */
-        padding: 15px !important; /* Larger padding */
-        background-color: rgba(55, 84, 142) !important;
-        position: relative !important;
-        top: 20px !important; /* Adjusted top */
-        border: 1px solid white !important;
-        width: 100% !important; /* Full width */
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-
-    .submitt {
-        /* Adjust the submitt class for mobile, full width */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        width: 100% !important; /* Full width */
-        height: 40px !important;
-    }
-
-    #training-form #apply {
-        /* Adjust the apply heading for mobile */
-        position: relative !important;
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center */
-        font-size: 20px !important; /* Smaller font for mobile */
-    }
-
-    .training-footer {
-        /* Adjust the main footer container for mobile, making it full width and auto height */
-        position: relative !important; /* Changed from absolute to relative for better mobile flow */
-        top: 0 !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        width: 100% !important; /* Full width */
-        height: auto !important; /* Auto height to fit content */
-        padding: 20px !important; /* Add padding for spacing */
-    }
-
-    .training-footer .footer {
-        /* Adjust the footer div for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center content */
-    }
-
-    .training-footer .lastt {
-
-        width: 100% !important; /* Full width */
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center content */
-     
-    }
-
-    #tt-three {
-        position: relative !important;
-        width: 100% !important; /* Full width */
-        height: auto !important; /* Auto height */
-        left: 0 !important; /* Reset left */
-        top: 0 !important; /* Reset top */
-        max-width: 400px !important; /* Cap to fit screen */
-    }
-
-    .course-high {
-        margin-top: 0 !important; /* Reset margin */
-    }
-
-    #apply {
-        /* Adjust #apply for mobile */
-        font-size: 20px !important; /* Smaller font */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-    }
-
-    .rightside-form {
-        /* Adjust .rightside-form for mobile, full width and relative */
-        position: relative !important; /* Changed from absolute to relative */
-        left: 0 !important; /* Reset left */
-        top: 0 !important; /* Reset top */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center content */
-    }
-
-    .rightside-form p {
-        /* Adjust paragraph in .rightside-form for mobile */
-        width: 100% !important; /* Full width */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        padding: 0 20px !important; /* Add padding */
-    }
-
-    .rightside-form form input {
-        /* Adjust inputs in .rightside-form for mobile, full width */
-        width: 100% !important; /* Full width */
-        height: 40px !important; /* Larger height for touch */
-        margin-top: 15px !important; /* Reduced margin */
-        border-radius: 5px !important;
-        border: 1px solid rgb(207, 205, 205) !important;
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-
-    .rightside-form form label {
-        /* Adjust labels in .rightside-form for mobile */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        left: 0 !important; /* Reset left */
-        text-align: left !important; /* Align left */
-        display: block !important; /* Block for full width */
-        margin-bottom: 5px !important; /* Add margin */
-    }
-
-    #comment-box {
-        /* Adjust #comment-box for mobile, full width */
-        width: 90% !important; /* Full width */
-        height: 80px !important; /* Adjusted height */
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-
-    #onsubmit {
-        /* Adjust #onsubmit button for mobile, full width */
-        position: relative !important;
-        top: 0 !important; /* Reset top */
-        padding: 15px !important; /* Larger padding */
-        color: white !important;
-        background-color: rgba(5, 99, 160) !important;
-        width: 100% !important; /* Full width */
-        box-sizing: border-box !important; /* Include padding in width */
-    }
-}
-
-
-
-
-
-
-
-@media (max-width: 768px) {
-    .training-footer {
-        /* Adjust the main footer container for mobile, making it full width and auto height, positioning relatively */
-        position: relative !important; /* Changed from absolute to relative for better mobile flow */
-        top: -750px !important; /* Reset top for mobile */
-        left: 15px !important; /* Reset left */
-        width:120% !important; /* Full width */
-        height: auto !important; /* Auto height to fit content */
-        padding: 0px !important; /* Add padding for spacing */
-    }
-
-    .training-footer .footer {
-        /* Adjust the footer div for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center content */
-    }
-
-    .training-footer .lastt {
-        /* Adjust the lastt div for mobile, full width and center */
-        width: 115% !important; /* Full width */
-        left: -140px !important; /* Reset left */
-        text-align: center !important; /* Center content */
-       margin-top:-450px !important;
-    }
-
-    .training-footer .footer .line1 p {
-        /* Adjust the line1 container for mobile, stacking vertically */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        gap: 15px !important; /* Gap between elements */
-       margin-top:40px !important;
-    }
-
-    .line1 img {
-        /* Adjust the footer icon image for mobile, making it larger */
-        width: 100px !important; /* Larger width, added !important */
-        height: auto !important; /* Auto height, added !important */
-    }
-
-    .line1 p {
-        /* Adjust the paragraph in line1 for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center text */
-        font-size: 14px !important; /* Smaller font for mobile */
-        padding: 0 10px !important; /* Add padding */
-    }
-
-    .icn {
-        /* Adjust the icons container for mobile, center and add gap */
-        display: flex !important;
-        justify-content: center !important;
-        gap: 15px !important; /* Gap between icons */
-        position:relative !important;
-        top:0px !important;
-    }
-
-    .icn .fa-facebook-f,
-    .icn .fa-linkedin,
-    .icn .fa-instagram {
-        /* Adjust individual icons for mobile, larger size */
-        font-size: 24px !important; /* Larger icon size */
-    }
-
-    .links {
-        /* Adjust the links container for mobile, stack vertically */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        gap: 20px !important; /* Gap between link groups */
-        width: 100% !important; /* Full width */
-        margin-top:0px !important;
-    }
-
-    .links1 {
-        /* Adjust each links1 group for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center text */
-    }
-
-    .links1 h3 {
-        /* Adjust headings in links1 for mobile */
-        font-size: 18px !important; /* Smaller font */
-        margin-bottom: 10px !important; /* Add margin */
-    }
-
-    .links1 a {
-        /* Adjust links in links1 for mobile, full width and center */
-        display: block !important; /* Block for full width */
-        text-align: center !important; /* Center text */
-        font-size: 14px !important; /* Smaller font */
-        margin: 5px 0 !important; /* Vertical margin */
-        text-decoration: none !important; /* Remove underline if needed */
-    }
-
-    .last-line {
-        /* Adjust the last-line container for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center text */
-        padding: 10px 0 !important; /* Add padding */
-    }
-
-    .last-line i {
-        /* Adjust italic text in last-line for mobile */
-        display: block !important; /* Stack vertically */
-        font-size: 12px !important; /* Smaller font */
-        margin: 5px 0 !important; /* Vertical margin */
-    }
-
-    /* Note: Other styles like #tt-three, .course-high, #apply, .rightside-form, etc., are not included as they are not part of the footer JSX provided. If they are related and need responsiveness, provide their JSX/CSS for inclusion. */
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 576px) {
-    .training-footer {
-        /* Adjust the main footer container for mobile, making it full width and auto height, positioning relatively */
-        position: relative !important; /* Changed from absolute to relative for better mobile flow */
-        top: -1850px !important; /* Reset top for mobile */
-        left: 10px !important; /* Reset left, slightly adjusted for narrower screen */
-        width: 120% !important; /* Full width, adjusted from 120% for 576px */
-        height: auto !important; /* Auto height to fit content */
-        padding: 0px !important; /* Add padding for spacing */
-    }
-
-    .training-footer .footer {
-        /* Adjust the footer div for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        left: 0 !important; /* Reset left */
-        text-align: center !important; /* Center content */
-    }
-
-    .training-footer .lastt {
-        /* Adjust the lastt div for mobile, full width and center */
-        width: 120% !important; /* Full width, adjusted from 115% for 576px */
-        left: -110px !important; /* Reset left */
-        text-align: center !important; /* Center content */
-        margin-top:3190px !important;
-        margin-bottom:-2000px !important;
-        
-    }
-
-    .training-footer .footer .line1 p {
-        /* Adjust the line1 container for mobile, stacking vertically */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        gap: 10px !important; /* Reduced gap for narrower screen */
-        position:relative !important;
-        top:0px !important;
-    }
-
-    
-    .line1 img {
-        /* Adjust the footer icon image for mobile, making it smaller for 576px */
-        width: 80px !important; /* Smaller width for 576px */
-        height: auto !important; /* Auto height */
-    }
-
-    .line1 p {
-        /* Adjust the paragraph in line1 for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center text */
-        font-size: 12px !important; /* Smaller font for 576px */
-        padding: 0 10px !important; /* Add padding */
-    }
-
-    .icn {
-        /* Adjust the icons container for mobile, center and add gap */
-        display: flex !important;
-        justify-content: center !important;
-        gap: 10px !important; /* Reduced gap for narrower screen */
-    }
-
-    .icn .fa-facebook-f,
-    .icn .fa-linkedin,
-    .icn .fa-instagram {
-        /* Adjust individual icons for mobile, smaller size for 576px */
-        font-size: 20px !important; /* Smaller icon size for 576px */
-    }
-
-    .links {
-        /* Adjust the links container for mobile, stack vertically */
-        display: flex !important;
-        flex-direction: column !important;
-        align-items: center !important;
-        gap: 15px !important; /* Reduced gap for narrower screen */
-        width: 100% !important; /* Full width */
-        margin-top:20px !important;
-    }
-
-    .links1 {
-        /* Adjust each links1 group for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center text */
-    }
-
-    .links1 h3 {
-        /* Adjust headings in links1 for mobile */
-        font-size: 16px !important; /* Smaller font for 576px */
-        margin-bottom: 8px !important; /* Reduced margin */
-    }
-
-    .links1 a {
-        /* Adjust links in links1 for mobile, full width and center */
-        display: block !important; /* Block for full width */
-        text-align: center !important; /* Center text */
-        font-size: 12px !important; /* Smaller font for 576px */
-        margin: 4px 0 !important; /* Reduced vertical margin */
-        text-decoration: none !important; /* Remove underline if needed */
-    }
-
-    .last-line {
-        /* Adjust the last-line container for mobile, full width and center */
-        width: 100% !important; /* Full width */
-        text-align: center !important; /* Center text */
-        padding: 8px 0 !important; /* Reduced padding */
-    }
-
-    .last-line i {
-        /* Adjust italic text in last-line for mobile */
-        display: block !important; /* Stack vertically */
-        font-size: 10px !important; /* Smaller font for 576px */
-        margin: 4px 0 !important; /* Reduced vertical margin */
-    }
-
-    /* Note: Other styles like #tt-three, .course-high, #apply, .rightside-form, etc., are not included as they are not part of the footer JSX provided. If they are related and need responsiveness, provide their JSX/CSS for inclusion. */
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 425px) {
-    .driving-innovation-parent {
-        /* Adjust parent container if needed, perhaps make it flex or adjust padding/margins */
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .driving-innovation-child {
-        /* Center the text and adjust widths */
-        text-align: center;
-        width: 100%;
-        padding: 0 20px;
-        
-    }
-
-    .driving-innovation-child h1 {
-        font-size: 1.5rem; /* Smaller font for mobile */
-    }
-
-    .driving-innovation-child p {
-        font-size: 0.9rem;
-        line-height: 1.4;
-    }
-
-    .bgimg img {
-        /* Scale the background image */
-        width: 100%;
-        height: auto;
-        max-width: 400px; /* Fit within screen */
-        
-    }
-
-    .driving-innovation-parent .bgcolor1 {
-        /* Adjust height and position for mobile */
-        height: auto; /* Let it adjust based on content */
-        top: 400px !important; /* Reduce top margin */
-        padding: 20px;
-    }
-
-    .digital-change {
-        /* Reposition for mobile */
-        position: relative;
-        top: 0;
-        left: 0;
-        text-align: center;
-    }
-
-    .digital-change h1 {
-        position: static; /* Remove absolute positioning */
-        width: 100%;
-        font-size: 1.2rem;
-        margin-bottom: 10px;
-    }
-
-    .digital-change p {
-        position: static; /* Remove absolute positioning */
-        width: 100%;
-        top: 0;
-        line-height: 1.4;
-        font-size: 0.9rem;
-        margin-bottom: 20px;
-        padding:10px !important;
-    }
-
-    .digital-change button {
-        position: static; /* Remove relative positioning */
-        top: 0;
-        width: 100%;
-        max-width: 200px;
-        padding: 10px;
-        font-size: 0.9rem;
-    }
-
-    .component2 {
-        /* Make it flex to keep images side by side, with img1 left and img2 right */
-        display: flex;
-        flex-direction: row; /* Keep side by side */
-        justify-content: space-between; /* Push img1 to left, img2 to right */
-        align-items: center;
-        position: relative;
-        top: 0; /* Reset top */
-        margin-top: 20px;
-        padding: 0 10px; /* Add some padding to avoid edges */
-    }
-
-    #t-one {
-        /* img1 on left, make larger */
-        position: static;
-        width: 48%; /* Larger size */
-        height: auto;
-        max-width: 200px; /* Cap to fit screen */
-        animation: none; /* Disable animation on mobile if causing issues */
-    }
-
-    #t-two {
-        /* img2 on right, make larger */
-        position: static;
-        width: 48%; /* Larger size */
-        height: auto;
-        max-width: 200px; /* Cap to fit screen */
-        animation: none; /* Disable animation on mobile if causing issues */
-    }
-
-    /* If there are bgcolor2 or other elements, adjust similarly */
-    .bgcolor2 {
-        top: 400px !important; /* Adjust if present */
-        height: auto;
-        padding: 20px;
-    }
-}
-
-
-
-
-
-
-
-@media (max-width: 425px) {
-    .component3 {
-        position: relative;
-        top: 0px; /* Minimal top */
-        left: 0;
-        width: 100vw; /* Full screen width */
-        padding: 0; /* No padding */
-        margin: 0; /* No margin */
-        display: flex;
-        flex-direction: column;
-        align-items: stretch; /* Stretch to full width */
-    }
-
-    .circle {
-        width: 150px; /* Larger circle */
-        height: 150px; /* Larger circle */
-        border-radius: 50%;
-        background-color: red;
-        color: white;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        position: static;
-        margin: 0; /* No margin */
-        animation: none;
-    }
-
-    #circle1 {
-        position: static;
-        font-size: 24px; /* Larger font */
-        margin: 0;
-    }
-
-    #digi {
-        color: rgba(55, 84, 142);
-        position: static;
-        font-size: 50px; /* Larger font */
-        margin: 0; /* No margin */
-        animation: none;
-    }
-
-    #component3-img1 {
-        width: 100vw; /* Full screen width, large */
-        height: 600px; /* Set a larger fixed height to make it even larger */
-        position: static;
-        margin: 0; /* No margin */
-        animation: none;
-        object-fit: cover; /* Ensure it covers the area without distortion */
-    }
-     .component3 #web-2 {
-        width: 90vw !important; /* Full screen width, large */
-        height: 500px !important; /* Adjusted for 1024px */
-        position: static !important;
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-        object-fit: cover !important; /* Ensure it covers the area without distortion */
-    }
-     .component3 #img-ds {
-        width: 90vw !important; /* Full screen width, large */
-        height: 500px !important; /* Adjusted for 1024px */
-        position: static !important;
-        margin: 0 !important; /* No margin */
-        animation: none !important;
-        object-fit: cover !important; /* Ensure it covers the area without distortion */
-    }
-
-    #img-ds {
-        width: 150vw; /* Full screen width, large */
-        height: 1000px; /* Set a larger fixed height to make it even larger */
-        position: static;
-        margin: 0; /* No margin */
-        animation: none;
-        object-fit: cover; /* Ensure it covers the area without distortion */
-    }
-   #web-2 {
-        width: 100vw; /* Full screen width, large */
-        height: 600px; /* Set a larger fixed height to make it even larger */
-        position: static;
-        margin: 0; /* No margin */
-        animation: none;
-        object-fit: cover; /* Ensure it covers the area without distortion */
-    }
-    #mark {
-        position: static;
-        color: red;
-        font-size: 50px; /* Larger font */
-        margin: 0; /* No margin */
-        animation: none;
-    }
- #marker {
-        position: static;
-        color: red;
-        font-size: 50px; /* Larger font */
-        margin: 0; /* No margin */
-        animation: none;
-    }
-    .bgg {
-        position: static;
-        width: 100vw; /* Full width */
-        height: 80px; /* Larger height */
-        background-color: rgba(55, 84, 142);
-        margin: 0; /* No margin */
-    }
-
-    #course-high {
-        position: static;
-        background-color: rgba(55, 84, 142);
-        width: 100vw; /* Full width */
-        padding: 15px 20px; /* Larger padding */
-        color: white;
-        border-top-left-radius: 10px;
-        border-top-right-radius: 10px;
-        text-align: center;
-        margin: 0; /* No margin */
-        font-size: 24px; /* Larger font */
-        animation: none;
-    }
-
-    .right-boxx {
-        position: static;
-        width: 100vw; /* Full width */
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        padding: 0; /* No padding */
-        margin: 0; /* No margin */
-        gap: 0; /* No gap between squares */
-        animation: none;
-    }
-
-    .squre1 {
-        width: 100vw; /* Full width */
-        height: 140px; /* Increased height to accommodate larger images */
-        border: 1px solid grey;
-        padding: 20px 15px; /* Larger padding */
-        display: flex;
-        align-items: center;
-        gap: 20px; /* Increased gap for larger images */
-        margin: 0; /* No margin */
-    }
-
-    .squre1 img {
-        width: 100px; /* More larger image */
-        height: 100px; /* More larger image */
-        position: static;
-        flex-shrink: 0;
-    }
-
-    .squre1 p {
-        position: static;
-        width: auto;
-        margin: 0;
-        text-align: left;
-        font-size: 16px; /* Larger font */
-    }
-}
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 425px) {
-    .curriculum {
-        /* Adjust the main curriculum container for mobile, reducing top offset to fit smaller screens */
-        position: relative;
-        top: 250px; /* Reduced from 450px to prevent excessive spacing on mobile */
-    }
-
-    .currbg {
-        /* Adjust the background element positioning for mobile */
-        position: relative;
-        top: -10px; /* Slightly adjusted for better alignment */
-    }
-
-    .curriculum h2 {
-        /* Scale down the main heading font size and adjust positioning for mobile readability */
-        font-size: 24px !important; /* Fixed smaller size instead of calc() for consistency */
-        position: relative;
-        top: -20px; /* Reduced top offset */
-        animation: appear linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 40%;
-        color:white !important;
-    }
-
-    .curriculum h3 {
-        /* Scale down the subheading font size and adjust positioning */
-        font-size: 20px; /* Smaller font for mobile */
-        position: relative;
-        top: -20px; /* Reduced top offset */
-        animation: appear linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 40%;
-        color: white !important;;
-    }
-
-    .curriculum-boxes {
-        /* Reposition and resize the boxes container for mobile, switching to vertical stacking */
-        position: relative;
-        width: 100%; /* Full width to fit screen */
-        padding-bottom: 10px;
-        padding-top: 10px;
-        top: 250px; /* Reduced top offset */
-        left: 0; /* Removed left offset to center */
-        display: flex;
-        flex-direction: column; /* Stack boxes vertically on mobile */
-        flex-wrap: nowrap; /* No wrapping needed in column layout */
-        gap: 15px; /* Smaller gap between boxes */
-        background-color: rgb(239, 247, 254);
-        padding-left: 10px; /* Add padding for spacing from edges */
-        padding-right: 10px;
-    }
-
-    .curriculum-boxes .div1 {
-        /* Adjust individual boxes to full width and auto height for mobile */
-        margin-top:20px !important;
-        border-radius: 7px;
-        padding: 20px 15px; /* Reduced padding for mobile */
-        width: calc(100% - 20px); /* Full width minus padding */
-        height: auto; /* Auto height to fit content */
-        background-color: rgb(163, 185, 230);
-        position: relative;
-        left: 10px; /* Removed left offset */
-        box-shadow: 5px 5px 10px rgb(216, 216, 216); /* Smaller shadow for mobile */
-        transition: all 0.6s ease;
-        padding:10px !important;
-        animation: bloc linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 45%;
-    }
-
-    .curriculum-boxes .div1 p {
-        /* Adjust paragraph positioning and font for mobile readability */
-        position: relative;
-        top: -10px; /* Adjusted top */
-        display: block;
-        margin-block-start: 0.5em;
-        margin-block-end: 0.5em;
-        margin-inline-start: 0px;
-        margin-inline-end: 0px;
-        unicode-bidi: isolate;
-        font-size: 14px; /* Smaller font size for mobile */
-    }
-
-    .curriculum-boxes .div1 h2 {
-        /* Adjust heading inside boxes for mobile */
-        position: relative;
-        font-size: 20px; /* Smaller font size */
-        font-weight: 700 !important; /* Maintain bold weight */
-        text-align: center;
-        top: -10px; /* Adjusted top */
-        left: 0; /* Centered */
-    }
-
-    #volume {
-        /* Adjust the volume icon positioning and size for mobile */
-        position: relative;
-        top: 5px;
-        left: -10px; /* Adjusted for mobile layout */
-        font-size: 20px; /* Smaller icon size */
-    }
-}
-
-
-
-
-
-
-
-
-
-@media (max-width: 425px) {
-    .bgcolor3 {
-        /* Adjust the main background container for mobile, making it full width and auto height */
-        width: 100%;
-        height: auto; /* Let height adjust based on content */
-        position: relative;
-        top: 0px !important; /* Reduced top offset for mobile */
-        background-color: rgb(239, 247, 254);
-        padding: 20px; /* Add padding for spacing */
-    }
-
-    .bgcolor3-ds {
-        /* Adjust the secondary background container similarly */
-        width: 100%;
-        height: auto;
-        position: relative;
-        top: 50px; /* Adjusted for mobile */
-        background-color: rgb(239, 247, 254);
-        padding: 20px;
-    }
-
-    .component4 {
-        /* Reposition and resize the component for mobile, centering it */
-        position: relative;
-        left: 0; /* Removed left offset */
-        top: 0; /* Reset top */
-        width: 100%;
-        animation: appear linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 45%;
-        text-align: center; /* Center text */
-    }
-
-    .component4 h2 {
-        /* Scale down the heading font size for mobile */
-        font-size: 36px !important; /* Smaller font, added !important for override */
-        font-weight: 600;
-    }
-
-    .component4 p {
-        /* Adjust paragraph positioning and width for mobile */
-        position: relative;
-        top: 10px; /* Reduced top */
-        font-size: 16px; /* Smaller font */
-        width: 100%; /* Full width */
-        text-align: center; /* Center text */
-    }
-
-    .inside-component {
-        /* Switch to vertical stacking for mobile, full width */
-        display: flex;
-        flex-direction: column; /* Stack vertically */
-        flex-wrap: nowrap;
-        justify-content: center;
-        align-items: center;
-        width: 100%; /* Full width */
-        row-gap: 20px; /* Smaller gap */
-        position: relative;
-        top: 20px; /* Adjusted top */
-        left: 0; /* Reset left */
-        padding: 0 10px; /* Add padding */
-    }
-
-    .div2 {
-        /* Adjust individual divs for mobile, full width and center content */
-        width: 100%; /* Full width */
-        text-align: center;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 10px; /* Gap between img and p */
-    }
-
-    .div2 img {
-        /* Make images larger for mobile visibility */
-        width: 150px !important; /* Larger width, added !important */
-        height: 120px !important; /* Larger height, added !important */
-        position: relative;
-        top: 0; /* Reset top */
-    }
-
-    .div2 p {
-        /* Adjust paragraph positioning for mobile */
-        position: relative;
-        top: 0; /* Reset top */
-        left: 0; /* Reset left */
-        font-size: 14px; /* Smaller font */
-        text-align: center;
-    }
-
-    #career {
-        /* Specific image adjustments, making larger */
-        width: 180px !important; /* Larger, added !important */
-        height: 120px !important;
-    }
-
-    #mock {
-        /* Specific image adjustments, making larger */
-        width: 140px !important; /* Larger, added !important */
-        height: 140px !important;
-    }
-
-    #guest {
-        /* Specific image adjustments, making larger */
-        width: 130px !important; /* Larger, added !important */
-        height: 120px !important;
-    }
-
-    #resume {
-        /* Specific image adjustments, making larger */
-        width: 120px !important; /* Larger, added !important */
-        height: 100px !important;
-    }
-
-    #bgg2 {
-        /* Adjust the background element for mobile */
-        position: relative;
-        top: 20px; /* Adjusted top */
-        width: 100%; /* Full width */
-        left: 0; /* Reset left */
-        z-index: 6;
-        height: auto; /* Auto height */
-    }
-
-    .right-side-component {
-        /* Position the container relatively to allow absolute positioning of children, and set a height to contain them */
-        position: relative;
-        width: 100%;
-        height: 400px; /* Set a fixed height to contain the overlapping elements */
-        top: 50px; /* Adjusted top */
-    }
-
-    .right-side-component .p {
-        /* Position the circle absolutely at the same position as the image, with higher z-index to be in front */
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%; /* Larger width */
-        height: 500px; /* Larger height */
-        background-color: rgb(91, 117, 169);
-        border-radius: 50%;
-        z-index: 2; /* Higher z-index to be in front */
-    }
-
-    .right-side-component img {
-        /* Position the image absolutely at the same position, with lower z-index to be behind the circle */
-        position: absolute;
-        top: 0;
-        left: -130px !important;
-        width: 150% !important; /* Larger width as specified, added !important */
-        height: 350px !important; /* Fixed height as specified, added !important */
-        z-index: 1; /* Lower z-index to be behind */
-        animation: bloc linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 45%;
-        max-width: 800px; /* Cap to fit screen as specified */
-    }
-
-       .right-side-component #right-four {
-        /* Position the image absolutely at the same position, with lower z-index to be behind the circle */
-        position: absolute;
-        top: 0;
-        left: -0px !important;
-        width: 180% !important; /* Larger width as specified, added !important */
-        height: 350px !important; /* Fixed height as specified, added !important */
-        z-index: 1; /* Lower z-index to be behind */
-        animation: bloc linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 45%;
-        max-width: 800px; /* Cap to fit screen as specified */
-    }
-    .bgcolor4 {
-        /* Adjust the fourth background container for mobile */
-        width: 100%;
-        padding-top: 20px;
-        height: auto; /* Auto height */
-        position: relative;
-        top: 0; /* Reset top */
-        background-color: rgb(239, 247, 254);
-    }
-
-    .bgcolor4-ds {
-        /* Adjust the secondary fourth background container */
-        width: 100%;
-        padding-top: 20px;
-        height: auto;
-        position: relative;
-        top: 0; /* Reset top */
-        background-color: rgb(239, 247, 254);
-    }
-
-   
-}
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 425px) {
-    .bgcolor4 {
-        /* Adjust the main background container for mobile, making it full width and auto height */
-        width: 110%;
-        padding-top: 20px;
-        height: auto; /* Let height adjust based on content */
-        position: relative;
-        top: 0; /* Reset top for mobile */
-        background-color: rgb(239, 247, 254);
-        padding:10px !important;
-        animation: none !important;
-    }
-
-    .bgcolor4-ds {
-        /* Adjust the secondary background container similarly */
-        width: 100%;
-        padding-top: 20px;
-        height: auto;
-        position: relative;
-        top: 0; /* Reset top for mobile */
-        background-color: rgb(239, 247, 254);
-    }
-
-    #right-four {
-        /* Adjust the right-four element for mobile, centering it */
-        position: relative;
-        left: 0; /* Reset left */
-        text-align: center; /* Center */
-    }
-
-    .get-started {
-        /* Reposition and resize the get-started section for mobile, centering it */
-        position: relative;
-        top: 0; /* Reset top */
-        left: 0; /* Reset left */
-        width: 100%; /* Full width */
-        text-align: center; /* Center content */
-    }
-
-    .get-started h2 {
-        /* Scale down the heading font size for mobile */
-        font-size: 24px !important; /* Smaller font, added !important for override */
-        animation: appear linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 45%;
-    }
-
-    .left-side-para {
-        /* Adjust the left-side paragraph container for mobile, full width and center */
-        position: relative;
-        width: 100%; /* Full width */
-        top: 40px; /* Reset top */
-        font-size: 16px; /* Smaller font */
-        text-align: center; /* Center text */
-        animation: appear linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 45%;
-        padding: 0 20px; /* Add padding for spacing */
-    }
-
-    .left-side-para p {
-        /* Adjust paragraph positioning and line height for mobile */
-        position: relative;
-        top: 10px; /* Adjusted top */
-        line-height: 27px; /* Smaller line height */
-    }
-
-    .left-side-para ul {
-        /* Adjust the list for mobile, centering and adjusting spacing */
-        position: relative;
-        top: 20px; /* Adjusted top */
-        left: 0; /* Reset left */
-        line-height: 24px; /* Smaller line height */
-        text-align: center; /* Center list */
-        animation: appear linear;
-        animation-timeline: view();
-        animation-range: entry 0% cover 45%;
-        padding-left: 0; /* Remove left padding */
-    }
-
-    .down-para {
-        /* Adjust the down-para section for mobile */
-        position: relative;
-        top: 20px; /* Adjusted top */
-        text-align: center; /* Center */
-    }
-
-    .down-para p {
-        /* Adjust paragraph in down-para for mobile */
-        position: relative;
-        top: 0; /* Reset top */
-        line-height: 24px; /* Smaller line height */
-        padding: 0 20px; /* Add padding */
-    }
 
   
+
+  /* ===============================
+     CURRICULUM SECTION
+  =============================== */
+  .curr {
+    width: 100% !important;
+    position:absolute !important;
+    top:220rem !important;
+  }
+
+  .curriculum {
+    text-align: center !important;
+    margin: 0 0 1.5rem 0 !important;
+    width: 100% !important;
+  }
+
+  .curriculum h2 {
+    font-size: clamp(1.4rem, 6vw, 1.7rem) !important;
+    text-align: center !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .curriculum h3 {
+    font-size: clamp(1rem, 4.5vw, 1.2rem) !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  .curriculum-boxes {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .div1 {
+    padding: 1.2rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  .div1 h2 {
+    font-size: clamp(1rem, 4.5vw, 1.2rem) !important;
+    line-height: 1.3 !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .div1 p {
+    font-size: clamp(0.82rem, 3.5vw, 0.92rem) !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
+
+  #volume {
+    font-size: clamp(1.3rem, 5vw, 1.5rem) !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* ===============================
+     GLOW BLOB ADJUSTMENTS
+  =============================== */
+  .digital-marketing-wrapper::before,
+  .digital-marketing-wrapper::after,
+  .dm-change-wrapper::before,
+  .dm-change-wrapper::after {
+    width: 120px !important;
+    height: 120px !important;
+  }
+
+  .dm-highlight-wrapper::before,
+  .dm-highlight-wrapper::after {
+    width: 100px !important;
+    height: 100px !important;
+  }
+
+  /* ===============================
+     PLACEMENT & GET STARTED SECTIONS
+     (Add these to complete the mobile view)
+  =============================== */
+  .placement-wrapper,
+  .get-started-wrapper {
+    position: relative !important;
+    top: 0 !important;
+    padding: 1.5rem 1rem !important;
+    margin-top: 1.5rem !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+.get-started-form{
+    position: relative !important;
+    top: 0 !important;
+    margin-top: 1.5rem !important;
+}
+.get-started-form input{
+    font-size: 0.9rem !important;
+    padding: 0.5rem !important;
+    border-radius: 4px !important;
+    border: 1px solid #ccc !important;
+}
+.get-started-form label{
+    font-size: 0.9rem !important;
+    color: #333 !important;
+}
+.get-started-form .submit-btn{
+    font-size: 1rem !important;
+    padding: 0.7rem !important;
+    border-radius: 6px !important;
+    border: none !important;
+    margin-top: 0.5rem !important;
+
+}
+
+  
+   /* ===============================
+   FOOTER SECTIONS - MOBILE RESPONSIVE
+=============================== */
+.footer-training {
+  position: relative !important;
+  top: 3rem !important;
+  padding: 2rem 1rem !important;
+  width: 100% !important;
+  left: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.footer-inner {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2rem !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+.footer-col {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 0.8rem !important;
+  width: 100% !important;
+}
+
+.footer-col h3 {
+  text-align: center !important;
+  width: 100% !important;
+}
+
+.footer-col h3::after {
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+}
+
+.footer-col a {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.5rem !important;
+  text-align: center !important;
+}
+
+.icn {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 1rem !important;
+  width: 100% !important;
+}
+
+.last-line-training {
+  position: relative !important;
+  top: 2rem !important;
+  padding: 1rem !important;
+  width: 100% !important;
+  left: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.5rem !important;
+  text-align: center !important;
+  align-items: center !important;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ================================================
+   RESPONSIVE DESIGN FOR SCREENS < 576px
+================================================= */
+
+@media (max-width: 575px) {
+  
+  /* ===============================
+     DIGITAL MARKETING WRAPPER
+  =============================== */
+  .digital-marketing-wrapper {
+    position: absolute !important;
+    top: 40rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+  }
+
+  .digital-marketing-wrapper::before,
+  .digital-marketing-wrapper::after {
+    width: 180px !important;
+    height: 180px !important;
+  }
+
+  .digital-marketing-wrapper::before {
+    top: -60px !important;
+    left: -40px !important;
+  }
+
+  .digital-marketing-wrapper::after {
+    bottom: -80px !important;
+    right: -30px !important;
+  }
+
+  /* ===============================
+     HERO SECTION
+  =============================== */
+  .dm-hero-section {
+    flex-direction: column !important;
+    gap: 2rem !important;
+    margin-bottom: 2rem !important;
+    text-align: center !important;
+  }
+
+  .dm-hero-text {
+    flex: none !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .dm-hero-text h1 {
+    font-size: 1.8rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 1rem !important;
+    left: 0 !important;
+    text-align: center !important;
+    background: linear-gradient(120deg, #bbdefb, #64b5f6, #42a5f5) !important;
+    -webkit-background-clip: text !important;
+    color: transparent !important;
+  }
+
+  .dm-hero-text p {
+    font-size: 0.9rem !important;
+    line-height: 1.6 !important;
+    left: 0 !important;
+    text-align: center !important;
+    max-width: 100% !important;
+    padding: 0 0.5rem !important;
+  }
+
+  .dm-hero-image {
+    flex: none !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  .dm-hero-image::before {
+    max-width: 280px !important;
+    height: 200px !important;
+  }
+
+  /* ===============================
+     CHANGE MAKER SECTION
+  =============================== */
+  .dm-change-wrapper {
+    position: absolute !important;
+    top: 78rem !important;
+    flex-direction: column !important;
+    gap: 2rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+  }
+
+  .dm-change-wrapper::before,
+  .dm-change-wrapper::after {
+    width: 180px !important;
+    height: 180px !important;
+  }
+
+  .dm-change-wrapper::before {
+    top: -40px !important;
+    left: -30px !important;
+  }
+
+  .dm-change-wrapper::after {
+    bottom: -60px !important;
+    right: -20px !important;
+  }
+
+  .dm-change-text {
+    flex: none !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .dm-change-text h1 {
+    font-size: 1.7rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 1rem !important;
+    text-align: center !important;
+    background: linear-gradient(90deg, #4fc3ff, #1e88ff, #006aff) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
+
+  .dm-change-text p {
+    font-size: 0.9rem !important;
+    line-height: 1.6 !important;
+    text-align: center !important;
+    color: #2b2f33 !important;
+    padding: 0 0.5rem !important;
+        text-align: justify !important;
+
+  }
+
+  .dm-change-images {
+    flex: none !important;
+    width: 100% !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+    align-items: center !important;
+  }
+
+  .dm-img {
+    width: 85% !important;
+    max-width: 260px !important;
+    height: 180px !important;
+  }
+
+  .dm-img-one,
+  .dm-img-two {
+    transform: none !important;
+  }
+
+  /* ===============================
+     HIGHLIGHTS SECTION
+  =============================== */
+  
+  .dm-highlight-wrapper {
+    position: absolute !important;
+    top: 135rem !important;
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  .dm-highlight-wrapper::before,
+  .dm-highlight-wrapper::after {
+    width: 140px !important;
+    height: 140px !important;
+  }
+
+  .dm-highlight-wrapper::before {
+    top: -20px !important;
+    left: -20px !important;
+  }
+
+  .dm-highlight-wrapper::after {
+    bottom: -30px !important;
+    right: -15px !important;
+  }
+
+  .dm-highlight-left {
+    align-items: center !important;
+    text-align: center !important;
+    gap: 1rem !important;
+    order: 2 !important;
+    width: 100% !important;
+  }
+
+  .dm-highlight-circle {
+    width: 120px !important;
+    height: 120px !important;
+  }
+
+  .dm-highlight-circle h2 {
+    font-size: 0.85rem !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    padding: 0 0.5rem !important;
+  }
+
+  .dm-text-digital,
+  .dm-text-marketer {
+    font-size: 1.8rem !important;
+    text-align: center !important;
+  }
+
+  .dm-highlight-main-img {
+    width: 200px !important;
+    height: 200px !important;
+    margin-top: 0.5rem !important;
+  }
+
+  .dm-highlight-right {
+    order: 1 !important;
+    top: 0 !important;
+    left: 0 !important;
+    gap: 1rem !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .dm-course-heading {
+    font-size: 1.7rem !important;
+    text-align: center !important;
+    margin-bottom: 1rem !important;
+    color: #3d8be6 !important;
+  }
+
+  .dm-highlight-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .dm-highlight-card {
+    padding: 1rem !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 0.8rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .dm-highlight-card img {
+    width: 35px !important;
+    height: 35px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .dm-highlight-card p {
+    font-size: 0.85rem !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+    color: rgb(20, 20, 20) !important;
+  }
+
+  /* ===============================
+     CURRICULUM SECTION
+  =============================== */
+  .curr {
+    width: 100% !important;
+    position: absolute !important;
+    top: 220rem !important;
+    padding: 2rem 1rem !important;
+  }
+
+  .curriculum {
+    text-align: center !important;
+    margin: 0 0 1.5rem 0 !important;
+    width: 100% !important;
+  }
+
+  .curriculum h2 {
+    font-size: 1.7rem !important;
+    text-align: center !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .curriculum h3 {
+    font-size: 1.2rem !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  .curriculum-boxes {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .div1 {
+    padding: 1.2rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  .div1 h2 {
+    font-size: 1.2rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .div1 p {
+    font-size: 0.92rem !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
+
+  #volume {
+    font-size: 1.5rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* ===============================
+     PLACEMENT & GET STARTED SECTIONS
+  =============================== */
+  .placement-wrapper,
+  .get-started-wrapper {
+    position: relative !important;
+    /* top: 290rem !important; */
+    top:0rem !important;
+    padding: 4rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+
+  .get-started-form {
+    position: relative !important;
+    top: 3rem !important;
+    margin-top: 1.5rem !important;
+  }
+
+  .get-started-form input {
+    font-size: 0.9rem !important;
+    padding: 0.5rem !important;
+    border-radius: 4px !important;
+    border: 1px solid #ccc !important;
+  }
+
+  .get-started-form label {
+    font-size: 0.9rem !important;
+    color: #333 !important;
+  }
+
+  .get-started-form .submit-btn {
+    font-size: 1rem !important;
+    padding: 0.7rem !important;
+    border-radius: 6px !important;
+    border: none !important;
+    margin-top: 0.5rem !important;
+  }
+
+  /* ===============================
+     FOOTER SECTIONS
+  =============================== */
+  .footer-training {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .footer-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2rem !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .footer-col {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0.8rem !important;
+    width: 100% !important;
+  }
+
+  .footer-col h3 {
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .footer-col h3::after {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
+
+  .footer-col a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+    text-align: center !important;
+  }
+
+  .icn {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 1rem !important;
+    width: 100% !important;
+  }
+
+  .last-line-training {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+    text-align: center !important;
+    align-items: center !important;
+  }
+
+  /* Remove hover effects for better performance */
+  .dm-img:hover,
+  .dm-highlight-main-img:hover,
+  .dm-highlight-card:hover {
+    transform: none !important;
+  }
+
+  .dm-highlight-card:hover::after {
+    opacity: 0 !important;
+    animation: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+/* ================================================
+   RESPONSIVE DESIGN FOR SCREENS < 768px
+================================================= */
+
+@media (max-width: 767px) {
+  
+  /* ===============================
+     DIGITAL MARKETING WRAPPER
+  =============================== */
+  .digital-marketing-wrapper {
+    position: absolute !important;
+    top: 40rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+  }
+
+  .digital-marketing-wrapper::before,
+  .digital-marketing-wrapper::after {
+    width: 180px !important;
+    height: 180px !important;
+  }
+
+  .digital-marketing-wrapper::before {
+    top: -60px !important;
+    left: -40px !important;
+  }
+
+  .digital-marketing-wrapper::after {
+    bottom: -80px !important;
+    right: -30px !important;
+  }
+
+  /* ===============================
+     HERO SECTION
+  =============================== */
+  .dm-hero-section {
+    flex-direction: column !important;
+    gap: 2rem !important;
+    margin-bottom: 2rem !important;
+    text-align: center !important;
+  }
+
+  .dm-hero-text {
+    flex: none !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .dm-hero-text h1 {
+    font-size: 1.8rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 1rem !important;
+    left: 0 !important;
+    text-align: center !important;
+    background: linear-gradient(120deg, #bbdefb, #64b5f6, #42a5f5) !important;
+    -webkit-background-clip: text !important;
+    color: transparent !important;
+  }
+
+  .dm-hero-text p {
+    font-size: 0.9rem !important;
+    line-height: 1.6 !important;
+    left: 0 !important;
+    text-align: center !important;
+    max-width: 100% !important;
+    padding: 0 0.5rem !important;
+  }
+
+  .dm-hero-image {
+    flex: none !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  .dm-hero-image::before {
+    max-width: 280px !important;
+    height: 200px !important;
+  }
+
+  /* ===============================
+     CHANGE MAKER SECTION
+  =============================== */
+  .dm-change-wrapper {
+    position: absolute !important;
+    top: 78rem !important;
+    flex-direction: column !important;
+    gap: 2rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+  }
+
+  .dm-change-wrapper::before,
+  .dm-change-wrapper::after {
+    width: 180px !important;
+    height: 180px !important;
+  }
+
+  .dm-change-wrapper::before {
+    top: -40px !important;
+    left: -30px !important;
+  }
+
+  .dm-change-wrapper::after {
+    bottom: -60px !important;
+    right: -20px !important;
+  }
+
+  .dm-change-text {
+    flex: none !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .dm-change-text h1 {
+    font-size: 1.7rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 1rem !important;
+    text-align: center !important;
+    background: linear-gradient(90deg, #4fc3ff, #1e88ff, #006aff) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
+
+  .dm-change-text p {
+    font-size: 0.9rem !important;
+    line-height: 1.6 !important;
+    text-align: center !important;
+    color: #2b2f33 !important;
+    padding: 0 0.5rem !important;
+        text-align: justify !important;
+
+  }
+
+  .dm-change-images {
+    flex: none !important;
+    width: 100% !important;
+    flex-direction: column !important;
+    gap: 1rem !important;
+    align-items: center !important;
+  }
+
+  .dm-img {
+    width: 85% !important;
+    max-width: 260px !important;
+    height: 180px !important;
+  }
+
+  .dm-img-one,
+  .dm-img-two {
+    transform: none !important;
+  }
+
+  /* ===============================
+     HIGHLIGHTS SECTION
+  =============================== */
+  .dm-highlight-wrapper {
+    position: absolute !important;
+    top: 130rem !important;
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  .dm-highlight-wrapper::before,
+  .dm-highlight-wrapper::after {
+    width: 140px !important;
+    height: 140px !important;
+  }
+
+  .dm-highlight-wrapper::before {
+    top: -20px !important;
+    left: -20px !important;
+  }
+
+  .dm-highlight-wrapper::after {
+    bottom: -30px !important;
+    right: -15px !important;
+  }
+
+  .dm-highlight-left {
+    align-items: center !important;
+    text-align: center !important;
+    gap: 1rem !important;
+    order: 2 !important;
+    width: 100% !important;
+  }
+
+  .dm-highlight-circle {
+    width: 120px !important;
+    height: 120px !important;
+  }
+
+  .dm-highlight-circle h2 {
+    font-size: 0.85rem !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    padding: 0 0.5rem !important;
+  }
+
+  .dm-text-digital,
+  .dm-text-marketer {
+    font-size: 1.8rem !important;
+    text-align: center !important;
+  }
+
+  .dm-highlight-main-img {
+    width: 200px !important;
+    height: 200px !important;
+    margin-top: 0.5rem !important;
+  }
+
+  .dm-highlight-right {
+    order: 1 !important;
+    top: 0 !important;
+    left: 0 !important;
+    gap: 1rem !important;
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .dm-course-heading {
+    font-size: 1.7rem !important;
+    text-align: center !important;
+    margin-bottom: 1rem !important;
+    color: #3d8be6 !important;
+  }
+
+  .dm-highlight-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .dm-highlight-card {
+    padding: 1rem !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 0.8rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .dm-highlight-card img {
+    width: 35px !important;
+    height: 35px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .dm-highlight-card p {
+    font-size: 0.85rem !important;
+    line-height: 1.3 !important;
+    text-align: left !important;
+    color: rgb(20, 20, 20) !important;
+  }
+
+  /* ===============================
+     CURRICULUM SECTION
+  =============================== */
+  .curr {
+    width: 100% !important;
+    position: absolute !important;
+    top: 210rem !important;
+    padding: 2rem 0rem !important;
+  }
+
+  .curriculum {
+    text-align: center !important;
+    margin: 0 0 1.5rem 0 !important;
+    width: 100% !important;
+  }
+
+  .curriculum h2 {
+    font-size: 1.7rem !important;
+    text-align: center !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .curriculum h3 {
+    font-size: 1.2rem !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  .curriculum-boxes {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .div1 {
+    padding: 1.2rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
+
+  .div1 h2 {
+    font-size: 1.2rem !important;
+    line-height: 1.3 !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .div1 p {
+    font-size: 0.92rem !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
+
+  #volume {
+    font-size: 1.5rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* ===============================
+     PLACEMENT & GET STARTED SECTIONS
+  =============================== */
+  .placement-wrapper,
+  .get-started-wrapper {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 4rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+
+  .get-started-form {
+    position: relative !important;
+    top: 3rem !important;
+    margin-top: 1.5rem !important;
+  }
+
+  .get-started-form input {
+    font-size: 0.9rem !important;
+    padding: 0.5rem !important;
+    border-radius: 4px !important;
+    border: 1px solid #ccc !important;
+  }
+
+  .get-started-form label {
+    font-size: 0.9rem !important;
+    color: #333 !important;
+  }
+
+  .get-started-form .submit-btn {
+    font-size: 1rem !important;
+    padding: 0.7rem !important;
+    border-radius: 6px !important;
+    border: none !important;
+    margin-top: 0.5rem !important;
+  }
+
+  /* ===============================
+     FOOTER SECTIONS
+  =============================== */
+  .footer-training {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 2rem 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .footer-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2rem !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .footer-col {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0.8rem !important;
+    width: 100% !important;
+  }
+
+  .footer-col h3 {
+    text-align: center !important;
+    width: 100% !important;
+  }
+
+  .footer-col h3::after {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
+
+  .footer-col a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+    text-align: center !important;
+  }
+
+  .icn {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 1rem !important;
+    width: 100% !important;
+  }
+
+  .last-line-training {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 1rem !important;
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.5rem !important;
+    text-align: center !important;
+    align-items: center !important;
+  }
+
+  /* Remove hover effects for better performance */
+  .dm-img:hover,
+  .dm-highlight-main-img:hover,
+  .dm-highlight-card:hover {
+    transform: none !important;
+  }
+
+  .dm-highlight-card:hover::after {
+    opacity: 0 !important;
+    animation: none !important;
+  }
 }
 
 
@@ -3639,69 +2686,445 @@ border:1px solid white;
 
 
 
+/* ============================================================
+   RESPONSIVE (769px – 1024px)
+============================================================ */
+@media (max-width: 1024px) and (min-width: 769px) {
+  
+  /* ===============================
+     DIGITAL MARKETING WRAPPER
+  =============================== */
+  .digital-marketing-wrapper {
+    position: absolute !important;
+    top: 40rem !important;
+    padding: 2.5rem 1.5rem !important; /* Increased padding for 1024px */
+    width: 100% !important;
+    left: 0 !important;
+  }
 
+  .digital-marketing-wrapper::before,
+  .digital-marketing-wrapper::after {
+    width: 220px !important; /* Increased for 1024px */
+    height: 220px !important; /* Increased for 1024px */
+  }
 
+  .digital-marketing-wrapper::before {
+    top: -70px !important; /* More space for 1024px */
+    left: -50px !important; /* More space for 1024px */
+  }
 
+  .digital-marketing-wrapper::after {
+    bottom: -90px !important; /* More space for 1024px */
+    right: -40px !important; /* More space for 1024px */
+  }
 
+  /* ===============================
+     HERO SECTION
+  =============================== */
+  .dm-hero-section {
+    flex-direction: column !important;
+    gap: 2.5rem !important; /* Increased gap for 1024px */
+    margin-bottom: 2.5rem !important; /* Increased margin for 1024px */
+    text-align: center !important;
+  }
 
+  .dm-hero-text {
+    flex: none !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
 
+  .dm-hero-text h1 {
+    font-size: 2.2rem !important; /* Increased for 1024px */
+    line-height: 1.3 !important;
+    margin-bottom: 1.2rem !important; /* Increased margin for 1024px */
+    left: 0 !important;
+    text-align: center !important;
+    background: linear-gradient(120deg, #bbdefb, #64b5f6, #42a5f5) !important;
+    -webkit-background-clip: text !important;
+    color: transparent !important;
+  }
 
+  .dm-hero-text p {
+    font-size: 1.1rem !important; /* Increased for 1024px */
+    line-height: 1.6 !important;
+    left: 0 !important;
+    text-align: center !important;
+    max-width: 100% !important;
+    padding: 0 1rem !important; /* Increased padding for 1024px */
+  }
 
+  .dm-hero-image {
+    flex: none !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
 
+  .dm-hero-image::before {
+    max-width: 320px !important; /* Increased for 1024px */
+    height: 240px !important; /* Increased for 1024px */
+  }
 
+  /* ===============================
+     CHANGE MAKER SECTION
+  =============================== */
+  .dm-change-wrapper {
+    position: absolute !important;
+    top: 78rem !important;
+    flex-direction: column !important;
+    gap: 2.5rem !important; /* Increased gap for 1024px */
+    padding: 2.5rem 1.5rem !important; /* Increased padding for 1024px */
+    width: 100% !important;
+    left: 0 !important;
+  }
 
+  .dm-change-wrapper::before,
+  .dm-change-wrapper::after {
+    width: 220px !important; /* Increased for 1024px */
+    height: 220px !important; /* Increased for 1024px */
+  }
 
+  .dm-change-wrapper::before {
+    top: -50px !important; /* More space for 1024px */
+    left: -40px !important; /* More space for 1024px */
+  }
 
+  .dm-change-wrapper::after {
+    bottom: -70px !important; /* More space for 1024px */
+    right: -30px !important; /* More space for 1024px */
+  }
 
+  .dm-change-text {
+    flex: none !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
 
+  .dm-change-text h1 {
+    font-size: 2rem !important; /* Increased for 1024px */
+    line-height: 1.3 !important;
+    margin-bottom: 1.2rem !important; /* Increased margin for 1024px */
+    text-align: center !important;
+    background: linear-gradient(90deg, #4fc3ff, #1e88ff, #006aff) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
 
+  .dm-change-text p {
+    font-size: 1.1rem !important; /* Increased for 1024px */
+    line-height: 1.6 !important;
+    text-align: center !important;
+    color: #2b2f33 !important;
+    padding: 0 1rem !important; /* Increased padding for 1024px */
+    text-align: justify !important;
+  }
 
+  .dm-change-images {
+    flex: none !important;
+    width: 100% !important;
+    flex-direction: column !important;
+    gap: 1.5rem !important; /* Increased gap for 1024px */
+    align-items: center !important;
+  }
 
+  .dm-img {
+    width: 90% !important; /* Increased for 1024px */
+    max-width: 300px !important; /* Increased for 1024px */
+    height: 210px !important; /* Increased for 1024px */
+  }
 
+  .dm-img-one,
+  .dm-img-two {
+    transform: none !important;
+  }
 
+  /* ===============================
+     HIGHLIGHTS SECTION
+  =============================== */
+  .dm-highlight-wrapper {
+    position: absolute !important;
+    top: 130rem !important;
+    grid-template-columns: 1fr !important;
+    gap: 2.5rem !important; /* Increased gap for 1024px */
+    padding: 2.5rem 1.5rem !important; /* Increased padding for 1024px */
+    width: 100% !important;
+    left: 0 !important;
+    margin-top: 0 !important;
+  }
 
+  .dm-highlight-wrapper::before,
+  .dm-highlight-wrapper::after {
+    width: 160px !important; /* Increased for 1024px */
+    height: 160px !important; /* Increased for 1024px */
+  }
 
+  .dm-highlight-wrapper::before {
+    top: -25px !important; /* More space for 1024px */
+    left: -25px !important; /* More space for 1024px */
+  }
 
+  .dm-highlight-wrapper::after {
+    bottom: -35px !important; /* More space for 1024px */
+    right: -20px !important; /* More space for 1024px */
+  }
 
+  .dm-highlight-left {
+    align-items: center !important;
+    text-align: center !important;
+    gap: 1.5rem !important; /* Increased gap for 1024px */
+    order: 2 !important;
+    width: 100% !important;
+  }
 
+  .dm-highlight-circle {
+    width: 140px !important; /* Increased for 1024px */
+    height: 140px !important; /* Increased for 1024px */
+  }
 
+  .dm-highlight-circle h2 {
+    font-size: 1rem !important; /* Increased for 1024px */
+    line-height: 1.2 !important;
+    text-align: center !important;
+    padding: 0 1rem !important; /* Increased padding for 1024px */
+  }
 
+  .dm-text-digital,
+  .dm-text-marketer {
+    font-size: 2.2rem !important; /* Increased for 1024px */
+    text-align: center !important;
+  }
 
+  .dm-highlight-main-img {
+    width: 240px !important; /* Increased for 1024px */
+    height: 240px !important; /* Increased for 1024px */
+    margin-top: 0.7rem !important; /* Increased margin for 1024px */
+  }
 
+  .dm-highlight-right {
+    order: 1 !important;
+    top: 0 !important;
+    left: 0 !important;
+    gap: 1.5rem !important; /* Increased gap for 1024px */
+    text-align: center !important;
+    width: 100% !important;
+  }
 
+  .dm-course-heading {
+    font-size: 2rem !important; /* Increased for 1024px */
+    text-align: center !important;
+    margin-bottom: 1.2rem !important; /* Increased margin for 1024px */
+    color: #3d8be6 !important;
+  }
 
+  .dm-highlight-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important; /* Increased gap for 1024px */
+  }
 
+  .dm-highlight-card {
+    padding: 1.5rem !important; /* Increased padding for 1024px */
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 1rem !important; /* Increased gap for 1024px */
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
 
+  .dm-highlight-card img {
+    width: 45px !important; /* Increased for 1024px */
+    height: 45px !important; /* Increased for 1024px */
+    flex-shrink: 0 !important;
+  }
 
+  .dm-highlight-card p {
+    font-size: 1rem !important; /* Increased for 1024px */
+    line-height: 1.3 !important;
+    text-align: left !important;
+    color: rgb(20, 20, 20) !important;
+  }
 
+  /* ===============================
+     CURRICULUM SECTION
+  =============================== */
+  .curr {
+    width: 100% !important;
+    position: absolute !important;
+    top: 235rem !important;
+    padding: 2.5rem 1rem !important; /* Increased padding for 1024px */
+  }
 
+  .curriculum {
+    text-align: center !important;
+    margin: 0 0 2rem 0 !important; /* Increased margin for 1024px */
+    width: 100% !important;
+  }
 
+  .curriculum h2 {
+    font-size: 2rem !important; /* Increased for 1024px */
+    text-align: center !important;
+    margin-bottom: 0.7rem !important; /* Increased margin for 1024px */
+  }
 
+  .curriculum h3 {
+    font-size: 1.4rem !important; /* Increased for 1024px */
+    text-align: center !important;
+    margin: 0 !important;
+  }
 
+  .curriculum-boxes {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important; /* Increased gap for 1024px */
+    width: 100% !important;
+    padding: 0 !important;
+  }
 
+  .div1 {
+    padding: 1.5rem !important; /* Increased padding for 1024px */
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+  }
 
+  .div1 h2 {
+    font-size: 1.4rem !important; /* Increased for 1024px */
+    line-height: 1.3 !important;
+    margin-bottom: 0.7rem !important; /* Increased margin for 1024px */
+  }
 
+  .div1 p {
+    font-size: 1.1rem !important; /* Increased for 1024px */
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
 
+  #volume {
+    font-size: 1.8rem !important; /* Increased for 1024px */
+    margin-bottom: 0.7rem !important; /* Increased margin for 1024px */
+  }
 
+  /* ===============================
+     PLACEMENT & GET STARTED SECTIONS
+  =============================== */
+  .placement-wrapper,
+  .get-started-wrapper {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 5rem 1.5rem !important; /* Increased padding for 1024px */
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2rem !important; /* Increased gap for 1024px */
+  }
 
+  .get-started-form {
+    position: relative !important;
+    top: 3.5rem !important; /* Increased for 1024px */
+    margin-top: 2rem !important; /* Increased margin for 1024px */
+  }
 
+  .get-started-form input {
+    font-size: 1.1rem !important; /* Increased for 1024px */
+    padding: 0.7rem !important; /* Increased padding for 1024px */
+    border-radius: 5px !important; /* Increased radius for 1024px */
+    border: 1px solid #ccc !important;
+  }
 
+  .get-started-form label {
+    font-size: 1.1rem !important; /* Increased for 1024px */
+    color: #333 !important;
+  }
 
+  .get-started-form .submit-btn {
+    font-size: 1.2rem !important; /* Increased for 1024px */
+    padding: 1rem !important; /* Increased padding for 1024px */
+    border-radius: 8px !important; /* Increased radius for 1024px */
+    border: none !important;
+    margin-top: 0.7rem !important; /* Increased margin for 1024px */
+  }
 
+  /* ===============================
+     FOOTER SECTIONS
+  =============================== */
+  .footer-training {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 2.5rem 1.5rem !important; /* Increased padding for 1024px */
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
 
+  .footer-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2.5rem !important; /* Increased gap for 1024px */
+    width: 100% !important;
+    text-align: center !important;
+  }
 
+  .footer-col {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 1rem !important; /* Increased gap for 1024px */
+    width: 100% !important;
+  }
 
+  .footer-col h3 {
+    text-align: center !important;
+    width: 100% !important;
+  }
 
+  .footer-col h3::after {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
 
+  .footer-col a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.7rem !important; /* Increased gap for 1024px */
+    text-align: center !important;
+  }
 
+  .icn {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 1.5rem !important; /* Increased gap for 1024px */
+    width: 100% !important;
+  }
 
+  .last-line-training {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 1.5rem !important; /* Increased padding for 1024px */
+    width: 100% !important;
+    left: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.7rem !important; /* Increased gap for 1024px */
+    text-align: center !important;
+    align-items: center !important;
+  }
 
+  /* Remove hover effects for better performance */
+  .dm-img:hover,
+  .dm-highlight-main-img:hover,
+  .dm-highlight-card:hover {
+    transform: none !important;
+  }
 
-
-
-
-
-
+  .dm-highlight-card:hover::after {
+    opacity: 0 !important;
+    animation: none !important;
+  }
+}
 
 
 

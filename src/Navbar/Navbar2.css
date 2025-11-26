@@ -140,23 +140,23 @@ margin:10px ;
 }
 #label2{
   position:absolute;
-  left:180px;
+  left:190px;
   top:140px;
 }
 #label3{
   position:absolute;
   left:30px;
-  top:240px;
+  top:220px;
 }
 #label4{
   position:absolute;
-  left:180px;
-  top:240px;
+  left:220px;
+  top:220px;
 }
 #label5{
   position:absolute;
   left:30px;
-  top:330px;
+  top:300px;
 }
 .pop-up span{
   color:red;
@@ -164,6 +164,7 @@ margin:10px ;
 #message-us{
   width:255px;
   height:70px;
+  margin-top:60px;
 
 }
 .pop-up form{
@@ -171,7 +172,7 @@ margin:10px ;
   height:200px;
   display:flex;
   flex-wrap:wrap;
-  column-gap: 10px;
+  column-gap: 80px;
 
 }
 
@@ -186,7 +187,7 @@ margin:10px ;
     position:relative;
     margin-left:1px;
   top:-66px;
-  left:-95px !important;
+  left:-85px !important;
   padding:10px 20px;
 }
 
@@ -310,7 +311,7 @@ body.active-modal{
 
 .dropdown-menu {
   position: absolute;
-  top: calc(100% + 6px);
+  top: calc(90% + 6px);
   left: 0;
   min-width: 260px;
   background: #fff;
@@ -363,7 +364,7 @@ i{
   left:-15px;
   top:-5px;
   display: block;
-  padding: 8px 14px;
+  padding: 6px 14px;
   color: #333;
   text-decoration: none; 
   transition: color 0.25s ease, background-color 0.25s ease;
@@ -379,7 +380,7 @@ i{
 
 #data-hover-about{
   position: relative;
-  top:-45px;
+  top:-55px;
 
 }
 
@@ -3060,7 +3061,7 @@ margin-bottom:60px!important;
   height:90px;
   min-height: 95px;
 }
-#drpdwn2{
-  height:155px;
-  min-height: 130px;
+.dropdown #drpdwn2{
+  height:85px;
+  min-height: 170px;
 }

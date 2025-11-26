@@ -1,913 +1,952 @@
-.faq{
-    position:absolute;
-    top:60px;
-    width:100%;
-    height:480px;
-    background-color:rgba(62, 83, 138)
-    
-   
+/* Import a professional font (e.g., from Google Fonts: Roboto) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
 
-}
-.faq-con{
-    position:absolute;
-    top:60px;
-    width:100%;
-    height:480px;
-    background-color:rgba(62, 83, 138)
-    
-   
-
+/* CSS Variables for maintainability */
+:root {
+  --primary-color: #007bff; /* Blue for accents */
+  --secondary-color: #e0f7ff; /* Light blue for backgrounds */
+  --accent-color: #4dabf7; /* Medium blue for highlights */
+  --text-color: #333; /* Dark gray for text */
+  --hover-color: #0056b3; /* Darker blue for hovers */
+  --shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  --border-radius: 12px; /* Rounded corners */
+  --transition: all 0.3s ease; /* Smooth transitions */
 }
 
-
-#dup-from-faq{
-    position:relative;
-    
-}
- .bgimgcopy img{
-    position:absolute;
-  width:450px;;
-  height:500px;
-    left:1100px;
-    bottom:0px;
- }
-.dup-from-faq h1{
-   position: relative;
-   text-align: center;
-   top:140px;
-   color:white;
-}
-#parass p{
-    width:1000px;
-    font-size:20px;
-}
-#parass #ic{
-    margin-left:380px;
-}
-#sevenn{
-    background-image: none;
-    position:relative;
-    top:500px;
-    width:1400px;
+/* Global Styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #e0f7ff 0%, #b3e5fc 100%); 
+  color: var(--text-color);
+  line-height: 1.6;
 }
 
-.chooseus{
-    position:relative;
-    top:600px;
-    width:200%;
+/* About Page Container */
+.aboutPage {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  position: absolute;
+  top: 36rem;
+  overflow: hidden; /* For floating elements */
+  width: 100%;
+}
+
+/* FAQ Section */
+.faqSection {
+  max-width: 100%;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95); /* Semi-transparent white for overlay */
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 40px;
+  position: relative;
+  z-index: 1; /* Above floating elements */
+  animation: fadeInUp 1s ease-out; /* Page load animation */
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Floating Decorative Elements - Enhanced with more variety */
+.floatingElement {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+  border-radius: 50%;
+  opacity: 0.7;
+  animation: float 6s ease-in-out infinite, pulse 3s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+.floatingElement:nth-child(1) {
+  top: 10%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.floatingElement:nth-child(2) {
+  top: 50%;
+  right: 10%;
+  animation-delay: 2s;
+  width: 60px;
+  height: 60px; /* Varied size */
+}
+
+.floatingElement:nth-child(3) {
+  bottom: 10%;
+  left: 50%;
+  animation-delay: 4s;
+  background: linear-gradient(45deg, var(--accent-color), #74c0fc); /* Different gradient */
+}
+
+.floatingElement:nth-child(4) { /* Added fourth element for more creativity */
+  top: 20%;
+  right: 20%;
+  animation-delay: 1s;
+  width: 40px;
+  height: 40px;
+  border-radius: 20%; /* Slightly oval */
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.1); }
+}
+
+/* FAQ Header - Creative and Attractive Separate Background */
+.faqHeader {
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+  padding: 100px 20px;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 50%, #74c0fc 100%); /* Multi-stop blue gradient */
+  box-shadow: 0 8px 20px rgba(0, 123, 255, 0.3); /* Enhanced shadow for depth */
+  animation: headerShimmer 3s ease-in-out infinite; /* Shimmer effect for creativity */
+}
+
+.faqHeader::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  animation: shimmerMove 3s ease-in-out infinite; /* Moving shimmer overlay */
+}
+
+@keyframes headerShimmer {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); } /* Subtle pulsing scale */
+}
+
+@keyframes shimmerMove {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+.faqHeader h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff; /* White text for contrast */
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+}
+
+.faqHeader h2 {
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: #e0f7ff; /* Light blue text */
+  margin: 10px 0 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* FAQ List */
+.faqList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.faqItem {
+  margin-bottom: 15px;
+  border: 1px solid #e9ecef;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  transition: var(--transition);
+  animation: slideInLeft 0.8s ease-out both; /* Staggered animation */
+}
+
+.faqItem:nth-child(1) { animation-delay: 0.6s; }
+.faqItem:nth-child(2) { animation-delay: 0.8s; }
+.faqItem:nth-child(3) { animation-delay: 1s; }
+.faqItem:nth-child(4) { animation-delay: 1.2s; }
+.faqItem:nth-child(5) { animation-delay: 1.4s; }
+.faqItem:nth-child(6) { animation-delay: 1.6s; }
+.faqItem:nth-child(7) { animation-delay: 1.8s; }
+.faqItem:nth-child(8) { animation-delay: 2s; }
+.faqItem:nth-child(9) { animation-delay: 2.2s; }
+.faqItem:nth-child(10) { animation-delay: 2.4s; }
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.faqItem:hover {
+  box-shadow: 0 8px 16px rgba(0, 123, 255, 0.2); /* Blue-tinted shadow */
+  transform: translateY(-2px); /* Lift effect */
+}
+
+/* FAQ Question */
+.faqQuestion {
+  background: var(--secondary-color);
+  padding: 20px;
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: var(--transition);
+  border: none;
+  width: 100%;
+  text-align: left;
+}
+
+.faqQuestion:hover {
+  background: linear-gradient(90deg, #e0f7ff 0%, #b3e5fc 100%); /* Blue gradient on hover */
+  color: var(--hover-color);
+  transform: scale(1.02); /* Subtle scale */
+}
+
+.faqIcon {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.faqItem.open .faqIcon {
+  transform: rotate(180deg);
+  color: var(--primary-color); /* Blue on open */
+}
+
+/* FAQ Answer */
+.faqAnswer {
+  padding: 0 20px 20px;
+  background: #fff;
+  font-size: 1rem;
+  line-height: 1.6;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from { max-height: 0; opacity: 0; }
+  to { max-height: 500px; opacity: 1; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===========================================
+   FEATURES SECTION
+=========================================== */
+.featuresSection {
+  width: 100%;
+  padding: 80px 0;
+  position: absolute;
+  margin-top:98rem;
+  overflow: hidden;
+
+ 
+}
+
+/* Section Heading */
+.featuresHeader {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.featuresHeader h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #0a2b5c;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.featuresHeader h2::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: #4a90e2;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 5px;
+}
+
+.featuresHeader p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 10px;
+}
+
+/* Features Grid */
+.featuresGrid {
+  width: 95%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 25px;
+  padding-top: 10px;
+}
+
+/* Feature Card */
+.featureCard {
+  /* background: #fff; */
+  padding: 10px 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  border-top: 4px solid transparent;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+
+  /* Card entrance animation */
+  opacity: 0;
+  animation: featureCardEnter 0.9s ease forwards;
+}
+
+/* Card entrance sequence */
+.featuresGrid .featureCard:nth-child(1) { animation-delay: 0.2s; }
+.featuresGrid .featureCard:nth-child(2) { animation-delay: 0.4s; }
+.featuresGrid .featureCard:nth-child(3) { animation-delay: 0.6s; }
+.featuresGrid .featureCard:nth-child(4) { animation-delay: 0.8s; }
+.featuresGrid .featureCard:nth-child(5) { animation-delay: 1.0s; }
+
+@keyframes featureCardEnter {
+  from { opacity: 0; transform: translateY(35px) scale(0.94); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Hover Effects */
+.featureCard:hover {
+  transform: translateY(-18px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+  border-top: 4px solid #4a90e2;
+}
+
+/* Floating Shine Effect */
+.featureCard::before {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  transform: rotate(25deg);
+  transition: 0.6s;
+}
+
+.featureCard:hover::before {
+  top: 100%;
+  left: 100%;
+}
+
+/* Glow circle behind card */
+.featureCard::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 120, 255, 0.22), transparent 70%);
+  top: 40%;
+  left: -35px;
+  z-index: -1;
+  filter: blur(12px);
+}
+
+.featureCard:hover::after {
+  /* background: radial-gradient(circle, rgba(0, 120, 255, 0.32), transparent 75%); */
+}
+
+/* Icons */
+.featureCard img {
+  width: 80px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+
+  /* Floating icon animation */
+  animation: floatIcon 3s ease-in-out infinite alternate;
+}
+
+@keyframes floatIcon {
+  from { transform: translateY(0px); }
+  to   { transform: translateY(-12px); }
+}
+
+.featureCard:hover img {
+  transform: scale(1.15);
+}
+
+/* Card Title */
+.featureCard h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #0a2b5c;
+  margin-bottom: 12px;
+  transition: 0.3s ease;
+}
+
+/* Card Description */
+.featureCard p {
+  color: #555;
+  line-height: 1.5rem;
+  font-size: 1rem;
+  padding: 0 5px;
+}
+
+/* TEXT hover effect */
+.featureCard:hover h3 {
+  letter-spacing: 1px;
+  transform: scale(1.05);
+}
+
+.featureCard:hover p {
+  color: #222;
+}
+
+/* ===========================================================
+   DEFAULT BORDER COLORS (MATCH YOUR SCREENSHOT)
+=========================================================== */
+.blueBorder { border-bottom: 6px solid #0057ff; }
+.greenBorder { border-bottom: 6px solid #18b700; }
+.pinkBorder { border-bottom: 6px solid #ff1aff; }
+.darkGreenBorder { border-bottom: 6px solid #009b2c; }
+.redBorder { border-bottom: 6px solid #ff2d2d; }
+
+/* Title Colors to match borders */
+.blueBorder h3 { color: #0044d1; }
+.greenBorder h3 { color: #118600; }
+.pinkBorder h3 { color: #d900d9; }
+.darkGreenBorder h3 { color: #007c22; }
+.redBorder h3 { color: #cc0000; }
+
+
+
+
+
+
+
+
+
+/* ===========================================
+   FAQ FOOTER — EXACT PIXEL-PERFECT DESIGN
+=========================================== */
+
+.faq-footer-container {
+  width: 100%;
+  background: #071524;
+  padding: 1rem 0 0 0;
+  color: white;
+  position:absolute;
+  left: 0;
+  margin-top: 145rem;
+}
+
+/* ======= MAIN HORIZONTAL FOOTER LAYOUT ======= */
+.faq-footer-content {
+  max-width: 1400px;
+  margin: auto;
+  padding: 0 4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 3rem;
+}
+
+/* Each column takes equal width */
+.faq-footer-content > * {
+  flex: 1;
+}
+
+/* ===========================================
+   LEFT BRAND SECTION
+=========================================== */
+
+.faq-footer-brand {
+  position: relative;
+  max-width: 320px;
+}
+
+.faq-footer-brand img {
+  width: 150px;
+  margin-bottom: 1.5rem;
+}
+
+.faq-footer-brand p {
+  font-size: 1.05rem;
+  color: #b9c6d8;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  max-width: 280px;
+}
+
+/* Social Icons Row */
+.faq-social-icons {
+  display: flex;
+  gap: 18px;
+}
+
+.faq-social-icons a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #0d1b2b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #c4d2e5;
+  font-size: 1rem;
+  transition: 0.25s ease;
+}
+
+.faq-social-icons a:hover {
+  background: #173357;
+  color: white;
+}
+
+/* Blue glow above icons */
+.faq-footer-brand::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, rgba(0, 110, 255, 0.45), transparent 70%);
+  border-radius: 50%;
+  top: -20px;
+  left: 160px;
+  filter: blur(12px);
+}
+
+/* ===========================================
+   FOOTER LINK SECTIONS
+=========================================== */
+
+.faq-footer-links {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* Each link group */
+.faq-footer-links-group {
+  min-width: 220px;
+}
+
+/* Column Titles */
+.faq-footer-links-group h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: white;
+  font-weight: 600;
+  position: relative;
+}
+
+/* Blue underline */
+.faq-footer-links-group h3::after {
+  content: "";
+  width: 45px;
+  height: 3px;
+  background: #0b56c6;
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  border-radius: 5px;
+}
+
+/* Links */
+.faq-footer-links-group a {
+  display: block;
+  font-size: 1rem;
+  color: #b9c6d8;
+  margin: 0.7rem 0;
+  text-decoration: none;
+  line-height: 1.6;
+  transition: 0.25s ease;
+}
+
+.faq-footer-links-group a svg {
+  margin-right: 8px;
+  color: #0b56c6;
+}
+
+/* Hover */
+.faq-footer-links-group a:hover {
+  color: #ffffff;
+  padding-left: 6px;
+}
+
+/* Contact lines */
+.faq-footer-links-group p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #b9c6d8;
+}
+
+/* ===========================================
+   BOTTOM COPYRIGHT BAR
+=========================================== */
+
+.faq-footer-bottom {
+  width: 100%;
+  background: #020a14;
+  padding: 1.2rem 0;
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  color: #8ea0bd;
+  font-size: 1rem;
+}
+
+.faq-footer-bottom p:hover {
+  color: #0b56c6;
+  cursor: pointer;
+}
+
+/* ===========================================
+   RESPONSIVE
+=========================================== */
+
+@media (max-width: 1100px) {
+  .faq-footer-content {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .faq-footer-links {
+    flex-direction: column;
+    gap: 3rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* ================================================
+   MOBILE RESPONSIVE DESIGN FOR SCREENS < 420px
+================================================= */
+
+@media (max-width: 419px) {
   
-}
-/* 
-.footerr{
-    position:relative;
-    top:400px;
-}
-
-.lastt{
-    position:relative;
-    top:400px;
-}
-
-
-
-
-
-
-#sevenn h2{
-  opacity:0;
-}
- */
-.footerr .line1{
-  position:relative !important;
-  top:0px !important;
-}
-.footerr .footer{
-  margin-top:30px;
-}
-.footerr .line1 p{
-  position:relative;
-  top:40px;
-}
-.footerr #footer-dup .line1 img{
- 
-  width:250px !important;
-  height:150px !important;
-  margin-top:0px !important;
-    margin-bottom:-60px !important;
-
-}
-
-
-
-
-
-.footerr #footer-dup .line1 .icn{
-  position:relative;
-  top:60px;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 768px) {
-  /* General: Prevent overflow and ensure consistent sizing */
-  body {
-    overflow-x: hidden !important;
+  /* ===============================
+     ABOUT PAGE CONTAINER
+  =============================== */
+  .aboutPage {
+    top: 40rem !important;
+    padding: 10px !important;
+    min-height: auto !important;
   }
 
-  * {
-    box-sizing: border-box !important;
-  }
-
-  /* TT Container: Reset for natural flow if needed */
-  .tt {
-    width: 100% !important;
-    height: auto !important;
-  }
-
-  #sevenn h1 {
-    opacity: 1 !important;
-    color: white !important;
-    font-size: 4.5rem !important; /* Larger for tablet */
-    position: relative !important;
-    left: 120px !important; /* Adjusted for tablet */
-  }
-
-  /* FAQ Section: Reset positioning, full width, auto height with padding */
-  .faq {
-    position: relative !important; /* Changed to relative for better flow */
-    top: 0 !important; /* Reset top */
-    width: 100% !important;
-    height: auto !important; /* Auto height to fit content */
-    background-color: rgba(62, 83, 138) !important;
-    padding: 60px 30px !important; /* Increased padding */
-    display: flex !important;
-    flex-direction: column !important; /* Stack title, questions, image */
-    align-items: center !important;
-    justify-content: flex-start !important;
-    margin-top: 0px !important; /* Adjusted margin */
-  }
-
-  /* FAQ Title Container: Centered, no offset */
-  .dup-from-faq {
-    position: relative !important;
-    width: 100% !important;
-    text-align: center !important;
-  }
-
-  .dup-from-faq h1 {
-    position: absolute !important;
-    color: white !important;
-    font-size: 2.5rem !important; /* Larger for tablet */
+  /* ===============================
+     FAQ SECTION
+  =============================== */
+  .faqSection {
+    padding: 15px !important;
     margin: 0 !important;
-    line-height: 1.3 !important;
-    opacity: 0 !important;
-  }
-
-  .block7,
-  #sevenn {
-    position: relative !important;
-    top: 0 !important; /* Reset top */
-    width: 100% !important; 
-    max-width: 100% !important;
-    background-image: none !important; /* Preserve if needed */
-    margin-bottom: 40px !important; /* Space before image */
-    text-align: center !important;
-  }
-
-  #business {
-    font-size: 2rem !important; /* Larger heading */
-    color: inherit !important; /* Preserve color */
-    margin: 0 0 30px 0 !important; /* More margin */
-    line-height: 1.3 !important;
-  }
-
-  .block7,
-  .paras {
-    width: 100% !important;
-    margin: 15px !important; /* More margin */
-    display: flex !important;
-    flex-direction: column !important; /* Stack questions vertically */
-    gap: 20px !important; /* More gap */
-    align-items: flex-start !important; /* Left-align for readability */
-  }
-
-  #parass p {
-    width: 100% !important; /* Full width (override 1000px) */
-    font-size: 18px !important; /* Larger font */
-    margin: 0 !important;
-    line-height: 1.5 !important; /* Better line height */
-    color: white !important; /* Preserve on blue bg */
-    display: flex !important; /* Flex for question + icon alignment */
-    justify-content: space-between !important; /* Question left, icon right */
-    align-items: center !important;
-    padding: 20px !important; /* More padding */
-    background-color: rgba(255, 255, 255, 0.1) !important; /* Subtle bg for each question */
-    border-radius: 10px !important; /* Larger radius */
-    border: 1px solid rgba(255, 255, 255, 0.2) !important; /* Subtle border */
-    cursor: pointer !important; /* Indicate tappable (for JS expand/collapse) */
-  }
-
-  /* FAQ Icons: Position at end of each question, smaller size */
-  #parass #ic {
-    margin-left: 0 !important; /* Reset large margin */
-    font-size: 20px !important; /* Larger icon */
-    color: white !important;
-    flex-shrink: 0 !important; /* Don't shrink */
-    transition: transform 0.3s ease !important; /* Rotate on click if JS handles */
-  }
-
-  /* Background Image Copy: Responsive, stacked below questions, centered */
-  .bgimgcopy {
-    width: 100% !important;
-    max-width: 400px !important; /* Larger cap */
-    margin: 0 auto !important; /* Center */
-  }
-
-  .faq .chooseus {
-    position: relative !important; /* Changed to relative */
-    top: 0 !important; /* Reset top */
-    width: 120% !important; /* Full width (override 200%) */
-    margin-top: 20px !important; /* Gap from FAQ */
-    padding: 30px !important; /* More padding */
-    text-align: center !important;
-  }
-
-  .block8,
-  #dup3 {
-    position: relative !important;
-    top: 0 !important;
-    width: 100% !important;
-    margin-top: 120px !important; /* Adjusted margin */
-  }
-
-  .dup3-h2,
-  #block8-h2-p {
-    font-size: 2rem !important; /* Larger headings */
-    margin: 0 0 25px 0 !important; /* More margin */
-    line-height: 1.3 !important;
-    color: inherit !important;
-  }
-
-  /* Cards2 / FAQ Cards: Stack vertically, full width */
-  .cards2,
-  #faq-cards {
-    display: grid !important; /* Grid for multiple columns */
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important; /* Responsive columns */
-    gap: 30px !important; /* More gap */
-    width: 100% !important;
-    align-items: start !important; /* Align to start */
-    justify-items: center !important; /* Center items */
-  }
-
-  .block8 > #faq-cards {
-    gap: 30px !important;
-  }
-
-  .card1,
-  .card2,
-  .card3,
-  .card4,
-  .card5 {
-    width: 100% !important;
-    max-width: 350px !important; /* Larger cap */
-    padding: 25px !important; /* More padding */
-    text-align: center !important;
-    border: 1px solid #ddd !important; /* Subtle border */
-    border-radius: 10px !important; /* Larger radius */
-    background-color: white !important; /* White bg for contrast */
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1) !important; /* Stronger shadow */
-    transition: transform 0.3s ease !important; /* Hover lift */
-  }
-
-  .card1:hover,
-  .card2:hover,
-  .card3:hover,
-  .card4:hover,
-  .card5:hover {
-    transform: translateY(-5px) !important; /* Subtle lift on hover/tap */
-  }
-
-  #userr-dup1,
-  #bag-dup1,
-  #time-dup1,
-  #calculator-dup1,
-  #notes-dup1 {
-    width: 60px !important; /* Larger icons */
-    height: 60px !important;
-    position: relative !important; /* Reset absolute */
-    top: 0 !important;
-    left: 0 !important;
-    margin: 0 auto 20px auto !important; /* Center above text */
-    display: block !important;
-    animation: float 3s ease-in-out infinite alternate !important;
-  }
-
-  .card1 h2,
-  .card2 h2,
-  .card3 h2,
-  .card4 h2,
-  .card5 h2 {
-    font-size: 1.4rem !important; /* Larger */
-    margin: 0 0 15px 0 !important; /* More margin */
-    color: #333 !important;
-  }
-
-  .card1 p,
-  .card2 p,
-  .card3 p,
-  .card4 p,
-  .card5 p {
-    font-size: 16px !important; /* Larger */
-    line-height: 1.5 !important; /* Better line height */
-    margin: 0 !important;
-    color: #666 !important;
-  }
-
-  .faq .footerr {
-    position: relative !important; /* Changed to relative */
-    top: 0 !important; /* Reset top */
-    width: 100% !important;
-    margin-top: 0px !important; /* More margin */
-  }
-
-  .faq #footer-dup {
-    position: relative !important;
-    top: 350px !important; /* Reset top */
-  }
-
-  .footer {
-    position: relative !important;
-    top: 0 !important;
-    width: 100% !important;
-    height: auto !important;
-    background-color: rgb(0, 0, 0) !important;
-    color: white !important;
-    padding: 60px 30px 30px 30px !important; /* Increased padding */
-    margin-bottom: 0 !important;
-  }
-
-  .footer img {
-    width: 250px !important; /* Larger */
-    height: 60px !important; /* Larger */
-    margin: 0 auto 30px auto !important; /* More margin */
-    display: block !important;
-  }
-
-  .line1 {
-    margin-left: 0 !important;
-    text-align: center !important;
-    width: 100% !important;
-  }
-
-  .line1 p {
-    white-space: normal !important;
-    width: 100% !important;
-    position: relative !important;
-    top: 0 !important;
-    left: 0 !important;
-    margin: 0 auto 30px auto !important; /* More margin */
-    font-size: 16px !important; /* Larger */
-    padding: 0 20px !important; /* More padding */
-  }
-
-  .icn {
-    position: relative !important;
-    left: 0 !important;
-    display: flex !important;
-    justify-content: center !important;
-    gap: 20px !important; /* More gap */
-    margin-bottom: 40px !important; /* More margin */
-  }
-
-  .icn svg {
-    font-size: 24px !important; /* Larger */
-    color: white !important;
-    cursor: pointer;
-  }
-
-  .icn svg:hover {
-    color: #007BFF !important;
-  }
-
-  .links {
-    display: grid !important; /* Grid for multiple columns */
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important; /* Responsive columns */
-    gap: 40px !important; /* More gap */
-    position: relative !important;
-    top: 0 !important;
-    left: 0 !important;
-    width: 100% !important;
-    align-items: start !important;
-    text-align: left !important; /* Left align for readability */
-    justify-items: center !important;
-  }
-
-  .links1 {
-    display: flex !important;
-    flex-direction: column !important;
-    width: 100% !important;
-    max-width: 350px !important; /* Larger max-width */
-  }
-
-  .links1 h3 {
-    margin-bottom: 20px !important; /* More margin */
-    text-decoration: underline !important;
-    font-size: 18px !important; /* Larger */
-  }
-
-  .links1 a {
-    text-decoration: none !important;
-    position: relative !important;
-    left: 0 !important;
-    color: white !important;
-    margin-bottom: 15px !important; /* More margin */
-    font-size: 16px !important; /* Larger */
-    line-height: 1.5 !important; /* Better line height */
-    font-weight: 500 !important;
-    text-align: left !important; /* Left align */
-    display: block !important;
-  }
-
-  .links1 a:hover {
-    color: #007BFF !important;
-  }
-
-  .links1 a[href*="location"],
-  .links1 a[href*="envelope"],
-  .links1 a[href*="phone"] {
-    text-align: left !important;
-    left: 0 !important;
-    padding-left: 30px !important; /* More padding */
-  }
-
-  .faq .lastt {
-    position: relative !important;
-    top: -220px !important;
-    left:-10px !important;
-    width: 120% !important;
-    margin-top: 200px !important; /* More margin */
-  }
-
-  .faq #dup-last {
-    position: relative !important; /* Changed to relative */
-    top: 0 !important; /* Reset top */
-    width: 100% !important;
-    height: auto !important;
-    background-color: rgb(54, 127, 192) !important;
-    display: flex !important;
-    flex-direction: column !important;
-    padding: 30px !important; /* More padding */
-    text-align: center !important;
-    align-items: center !important;
-    gap: 15px !important; /* More gap */
-  }
-
-  #ii {
-    position: relative !important;
-    left: 0 !important;
-  }
-
-  .last-line i {
-    position: relative !important;
-    left: 0 !important;
-    top: 0 !important;
-    font-weight: 500 !important;
-    font-size: 14px !important; /* Larger */
-    margin: 0 !important;
-    text-align: center !important;
-  }
-
-  @keyframes float {
-    from { transform: translateY(0px); }
-    to { transform: translateY(-10px); }
-  }
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 576px) {
-  /* General: Prevent overflow and ensure consistent sizing */
-  body {
-    overflow-x: hidden !important;
-  }
-
-  * {
-    box-sizing: border-box !important;
-  }
-
-  /* TT Container: Reset for natural flow if needed */
-  .tt {
-    width: 100% !important;
-    height: auto !important;
-  }
-  /* #sevenn h1{
-    opacity:1;
-    color:white;
-    font-size:4rem !important;
-    position: relative !important;
-    left:100px !important;
-  } */
-
-  /* FAQ Section: Reset positioning, full width, auto height with padding */
-    .faq {
-    position: absolute !important;
-    top: -600px !important;
-    width: 100% !important;
-    height: auto !important;
-    background-color: rgba(62, 83, 138) !important; /* Preserve if blue bg */
-    padding: 40px 20px !important; /* Mobile padding */
-    display: flex !important;
-    flex-direction: column !important; /* Stack title, image, form */
-    align-items: center !important;
-  }
-
-
-  /* FAQ Title Container: Centered, no offset */
-  .dup-from-faq {
-    position: relative !important;
-    width: 100% !important;
-    text-align: center !important;
-  }
-
-   .dup-from-faq h1 {
-    position: absolute !important;
-    color: white !important;
-    font-size: 2rem !important; 
-    margin: 0 !important;
-    line-height: 1.3 !important; opacity:0 !important;
-  }
-
-  .block7,
-  #sevenn {
-    position: relative !important;
-    top: 0 !important; /* Reset top */
-    width: 100% !important; 
-    max-width: 100% !important;
-    background-image: none !important; /* Preserve if needed */
-    margin-bottom: 30px !important; /* Space before image */
-    text-align: center !important;
-  }
-
-  #business {
-    font-size: 1.5rem !important; /* Smaller heading */
-    color: inherit !important; /* Preserve color */
-    margin: 0 0 20px 0 !important;
-    line-height: 1.3 !important;
-  }
-
-  .block7,
-  .paras {
-    width: 100% !important;
-    margin: 10px !important;
-    display: flex !important;
-    flex-direction: column !important; /* Stack questions vertically */
-    gap: 15px !important; /* Space between questions */
-    align-items: flex-start !important; /* Left-align for readability */
-  }
-
-  #parass p {
-    width: 100% !important; /* Full width (override 1000px) */
-    font-size: 16px !important; /* Smaller, readable font */
-    margin: 0 !important;
-    line-height: 1.4 !important;
-    color: white !important; /* Preserve on blue bg */
-    display: flex !important; /* Flex for question + icon alignment */
-    justify-content: space-between !important; /* Question left, icon right */
-    align-items: center !important;
-    padding: 15px !important; /* Padding for touch-friendly "accordion" feel */
-    background-color: rgba(255, 255, 255, 0.1) !important; /* Subtle bg for each question */
-    border-radius: 8px !important; /* Rounded corners */
-    border: 1px solid rgba(255, 255, 255, 0.2) !important; /* Subtle border */
-    cursor: pointer !important; /* Indicate tappable (for JS expand/collapse) */
-  }
-
-  /* FAQ Icons: Position at end of each question, smaller size */
-  #parass #ic {
-    margin-left: 0 !important; /* Reset large margin */
-    font-size: 18px !important; /* Smaller icon */
-    color: white !important;
-    flex-shrink: 0 !important; /* Don't shrink */
-    transition: transform 0.3s ease !important; /* Rotate on click if JS handles */
-  }
-
- 
-
-  /* Background Image Copy: Responsive, stacked below questions, centered */
-  .bgimgcopy {
-    width: 100% !important;
-    max-width: 300px !important; /* Cap for mobile */
-    margin: 0 auto !important; /* Center */
-  }
-
-  /* .bgimgcopy img {
-    position: relative !important; 
-    width: 100% !important;
-    height: auto !important;
-    left: 0 !important; 
-    bottom: auto !important;
-    display: block !important;
-    border-radius: 8px !important;
-    z-index:-1;
-  } */
-
-  /* Choose Us Section: Reset positioning, full width, stack cards vertically */
-  .faq .chooseus {
-    position: absolute !important;
-    top: 1300px !important; /* Reset top */
-    width: 100% !important; /* Full width (override 200%) */
-    margin-top: 20px !important; /* Gap from FAQ */
-    padding: 20px !important; /* Internal padding */
-    text-align: center !important;
-  }
-
-  .block8,
-  #dup3 {
-    position: relative !important;
-    top: 0 !important;
-    width: 100% !important;
-    margin-top:100px !important;
-  }
-
-  .dup3-h2,
-  #block8-h2-p {
-    font-size: 1.5rem !important; /* Smaller headings */
-    margin: 0 0 20px 0 !important;
-    line-height: 1.3 !important;
-    color: inherit !important;
-  }
-
-  /* Cards2 / FAQ Cards: Stack vertically, full width */
-  .cards2,
-  #faq-cards {
-    display: flex !important;
-    flex-direction: column !important; /* Stack cards vertically */
-    gap: 20px !important; /* Vertical gap */
-    width: 100% !important;
-    align-items: center !important; /* Center cards */
-    justify-content: flex-start !important;
-  }
-
-  .block8 > #faq-cards {
-    gap: 20px !important;
-  }
-
-  .card1,
-  .card2,
-  .card3,
-  .card4,
-  .card5 {
-    width: 100% !important;
-    max-width: 300px !important; /* Cap width for readability */
-    padding: 20px !important;
-    text-align: center !important;
-    border: 1px solid #ddd !important; /* Subtle border */
-    border-radius: 8px !important;
-    background-color: white !important; /* White bg for contrast */
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important; /* Light shadow */
-    transition: transform 0.3s ease !important; /* Hover lift */
-  }
-
-  .card1:hover,
-  .card2:hover,
-  .card3:hover,
-  .card4:hover,
-  .card5:hover {
-    transform: translateY(-5px) !important; /* Subtle lift on hover/tap */
-  }
-
-  #userr-dup1,
-  #bag-dup1,
-  #time-dup1,
-  #calculator-dup1,
-  #notes-dup1 {
-    width: 50px !important; /* Smaller icons */
-    height: 50px !important;
-    position: relative !important; /* Reset absolute */
-    top: 0 !important;
-    left: 0 !important;
-    margin: 0 auto 15px auto !important; /* Center above text */
-    display: block !important;
-    animation: float 3s ease-in-out infinite alternate !important;
-  }
-
-  .card1 h2,
-  .card2 h2,
-  .card3 h2,
-  .card4 h2,
-  .card5 h2 {
-    font-size: 1.2rem !important; 
-    margin: 0 0 10px 0 !important;
-    color: #333 !important;
-  }
-
-  .card1 p,
-  .card2 p,
-  .card3 p,
-  .card4 p,
-  .card5 p {
-    font-size: 14px !important; 
-    line-height: 1.4 !important;
-    margin: 0 !important;
-    color: #666 !important;
-  }
-
-  .footerr #footer-dup {
-    position: absolute !important;
-    top: 1650px !important;  /* Increased from 1700px to move footer down a bit */
-    width: 100% !important;
-    margin-top: 0px !important;
-  }
-
-  .faq #footer-dup {
-    position: relative !important;
-    top: 280px !important;
     
   }
 
-  /* .footer {
-    position: relative !important;
-    top: 0 !important;
-    width: 100% !important;
-    height: auto !important;
-    background-color: rgb(0, 0, 0) !important;
-    color: white !important;
-    padding: 40px 20px 20px 20px !important;
-    margin-bottom: 0 !important;
-  } */
-
-  .footer img {
-    width: 200px !important;
-    height: 50px !important;
-    margin: 0 auto 20px auto !important;
-    display: block !important;
+  .faqHeader {
+    padding: 60px 15px !important;
+    margin-bottom: 20px !important;
   }
 
-  .line1 {
-    margin-left: 0 !important;
-    text-align: center !important;
-    width: 100% !important;
+  .faqHeader h1 {
+    font-size: 1.8rem !important;
   }
 
-  .line1 p {
-    white-space: normal !important;
-    width: 100% !important;
-    position: relative !important;
-    top: 0 !important;
-    left: 0 !important;
-    margin: 0 auto 20px auto !important;
-    font-size: 14px !important;
+  .faqHeader h2 {
+    font-size: 0.9rem !important;
+    margin-top: 8px !important;
+  }
+
+  .faqQuestion {
+    font-size: 0.9rem !important;
+    padding: 15px !important;
+  }
+
+  .faqAnswer {
+    font-size: 0.85rem !important;
+    padding: 0 15px 15px !important;
+    line-height: 1.5 !important;
+  }
+
+  .faqIcon {
+    font-size: 0.8rem !important;
+  }
+
+  /* Reduce floating elements for mobile */
+  .floatingElement {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  .floatingElement:nth-child(2) {
+    width: 35px !important;
+    height: 35px !important;
+  }
+
+  .floatingElement:nth-child(4) {
+    width: 25px !important;
+    height: 25px !important;
+  }
+
+  /* ===============================
+     FEATURES SECTION
+  =============================== */
+  .featuresSection {
+    position:absolute !important;
+   top:128rem !important;
+    padding: 40px 0 !important;
+    width:100% !important;;
+  }
+
+  .featuresHeader {
+    margin-bottom: 30px !important;
+    padding: 0 15px !important;
+  }
+
+  .featuresHeader h2 {
+    font-size: 1.8rem !important;
+  }
+
+  .featuresHeader h2::after {
+    width: 60px !important;
+    height: 3px !important;
+    margin: 8px auto 0 !important;
+  }
+
+  .featuresHeader p {
+    font-size: 0.9rem !important;
     padding: 0 10px !important;
   }
 
-  .icn {
-    position: relative !important;
-    left: 0 !important;
-    display: flex !important;
+  .featuresGrid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+    width: 100% !important;
+    padding-top: 0 !important;
+  }
+
+  .featureCard {
+    padding: 20px 15px !important;
+    margin: 0 auto !important;
+    max-width: 280px !important;
+  }
+
+  .featureCard:hover {
+    transform: translateY(-8px) !important;
+  }
+
+  .featureCard img {
+    width: 60px !important;
+    margin-bottom: 15px !important;
+  }
+
+  .featureCard h3 {
+    font-size: 1.1rem !important;
+    margin-bottom: 10px !important;
+  }
+
+  .featureCard p {
+    font-size: 0.85rem !important;
+    line-height: 1.4 !important;
+    padding: 0 !important;
+  }
+
+  /* Remove hover effects for touch devices */
+  .featureCard:hover h3 {
+    letter-spacing: normal !important;
+    transform: none !important;
+  }
+
+  /* ===============================
+     FOOTER SECTION
+  =============================== */
+  .faq-footer-container {
+    margin-top: 166rem !important;
+    padding: 1rem 0 0 0 !important;
+  }
+
+  .faq-footer-content {
+    flex-direction: column !important;
+    gap: 2.5rem !important;
+    padding: 0 1.5rem !important;
+  }
+
+  .faq-footer-brand {
+    max-width: 100% !important;
+    text-align: center !important;
+  }
+
+  .faq-footer-brand img {
+    width: 120px !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .faq-footer-brand p {
+    font-size: 0.9rem !important;
+    max-width: 100% !important;
+    margin-bottom: 1.5rem !important;
+    padding: 0 1rem !important;
+  }
+
+  .faq-footer-brand::after {
+    display: none !important;
+  }
+
+  .faq-social-icons {
     justify-content: center !important;
     gap: 15px !important;
-    margin-bottom: 30px !important;
   }
 
-  .icn svg {
-    font-size: 20px !important;
-    color: white !important;
-    cursor: pointer;
+  .faq-social-icons a {
+    width: 35px !important;
+    height: 35px !important;
+    font-size: 0.9rem !important;
   }
 
-  .icn svg:hover {
-    color: #007BFF !important;
-  }
-
-  .links {
-    display: flex !important;
+  .faq-footer-links {
     flex-direction: column !important;
-    gap: 30px !important;
-    position: relative !important;
-    top: 0 !important;
-    left: 0 !important;
+    gap: 2.5rem !important;
     width: 100% !important;
-    align-items: center !important;
+  }
+
+  .faq-footer-links-group {
+    min-width: 100% !important;
     text-align: center !important;
   }
 
-  .links1 {
-    display: flex !important;
-    flex-direction: column !important;
-    width: 100% !important;
-    max-width: 300px !important;
+  .faq-footer-links-group h3 {
+    font-size: 1.1rem !important;
+    margin-bottom: 1rem !important;
   }
 
-  .links1 h3 {
-    margin-bottom: 15px !important;
-    text-decoration: underline !important;
-    font-size: 16px !important;
+  .faq-footer-links-group h3::after {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 40px !important;
   }
 
-  .links1 a {
-    text-decoration: none !important;
-    position: relative !important;
-    left: 0 !important;
-    color: white !important;
-    margin-bottom: 10px !important;
-    font-size: 14px !important;
-    line-height: 1.4 !important;
-    font-weight: 500 !important;
-    text-align: center !important;
+  .faq-footer-links-group a {
+    font-size: 0.9rem !important;
+    margin: 0.6rem 0 !important;
     display: block !important;
   }
 
-  .links1 a:hover {
-    color: #007BFF !important;
+  .faq-footer-links-group a svg {
+    margin-right: 6px !important;
   }
 
-  .links1 a[href*="location"],
-  .links1 a[href*="envelope"],
-  .links1 a[href*="phone"] {
-    text-align: left !important;
-    left: 0 !important;
-    padding-left: 25px !important;
-  }
-
-  .faq .lastline {
-    position: relative !important;
-    top: 0 !important;
-    width: 100% !important;
-    margin-top: 150px !important;    margin-top:-300px !important;
-
-  }
-
-  .faq #dup-last {
-    position: absolute !important;
-    top: 2150px !important;
-    width: 100% !important;
-    height: auto !important;
-    background-color: rgb(54, 127, 192) !important;
-    display: flex !important;
+  .faq-footer-bottom {
     flex-direction: column !important;
-    padding: 20px !important;
+    gap: 0.8rem !important;
+    padding: 1rem 0 !important;
     text-align: center !important;
-    align-items: center !important;
-    gap: 10px !important;
+    margin-top: 2rem !important;
   }
 
-  #ii {
-    position: relative !important;
-    left: 0 !important;
-  }
-
-  .last-line i {
-    position: relative !important;
-    left: 0 !important;
-    top: 0 !important;
-    font-weight: 500 !important;
-    font-size: 12px !important;
+  .faq-footer-bottom p {
+    font-size: 0.8rem !important;
     margin: 0 !important;
-    text-align: center !important;
   }
 
-  @keyframes float {
-    from { transform: translateY(0px); }
-    to { transform: translateY(-10px); }
+  /* ===============================
+     ANIMATION ADJUSTMENTS FOR MOBILE
+  =============================== */
+  
+  /* Reduce animation intensity for better mobile performance */
+  .featureCard,
+  .faqItem,
+  .floatingElement {
+    animation-duration: 0.5s !important;
   }
+
+  .featureCard:hover::before,
+  .featureCard:hover::after {
+    display: none !important;
+  }
+
+  /* Disable complex animations on hover for touch devices */
+  @media (hover: none) {
+    .featureCard:hover {
+      transform: none !important;
+    }
+    
+    .featureCard:hover img {
+      transform: none !important;
+    }
+    
+    .faq-footer-links-group a:hover {
+      padding-left: 0 !important;
+    }
+  }
+
+  /* Staggered animation delays for mobile */
+  .faqItem:nth-child(1) { animation-delay: 0.1s; }
+  .faqItem:nth-child(2) { animation-delay: 0.2s; }
+  .faqItem:nth-child(3) { animation-delay: 0.3s; }
+  .faqItem:nth-child(4) { animation-delay: 0.4s; }
+  .faqItem:nth-child(5) { animation-delay: 0.5s; }
+  .faqItem:nth-child(6) { animation-delay: 0.6s; }
+  .faqItem:nth-child(7) { animation-delay: 0.7s; }
+  .faqItem:nth-child(8) { animation-delay: 0.8s; }
+  .faqItem:nth-child(9) { animation-delay: 0.9s; }
+  .faqItem:nth-child(10) { animation-delay: 1.0s; }
+
+  .featuresGrid .featureCard:nth-child(1) { animation-delay: 0.1s; }
+  .featuresGrid .featureCard:nth-child(2) { animation-delay: 0.2s; }
+  .featuresGrid .featureCard:nth-child(3) { animation-delay: 0.3s; }
+  .featuresGrid .featureCard:nth-child(4) { animation-delay: 0.4s; }
+  .featuresGrid .featureCard:nth-child(5) { animation-delay: 0.5s; }
 }
 
 
@@ -919,447 +958,914 @@
 
 
 
+/* ================================================
+   MOBILE RESPONSIVE DESIGN FOR SCREENS 420px - 575px
+================================================= */
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-@media (max-width: 1024px) {
-  /* General: Prevent overflow and ensure consistent sizing */
-  body {
-    overflow-x: hidden !important;
+@media (min-width: 420px) and (max-width: 575px) {
+  
+  /* ===============================
+     ABOUT PAGE CONTAINER
+  =============================== */
+  .aboutPage {
+    top: 38rem !important;
+    padding: 20px !important;
+    min-height: auto !important;
   }
 
-  * {
-    box-sizing: border-box !important;
-  }
-
-  /* TT Container: Reset for natural flow if needed */
-  .tt {
-    width: 100% !important;
-    height: auto !important;
-  }
-  #sevenn h1{
-    opacity:1;
-    color:white;
-    font-size:4rem !important;
-    position: relative !important;
-    left:100px !important;
-  }
-
-
-  .faq {
-    position: absolute !important; /* Change to relative for flow */
-    top: 0 !important; /* Reset top */
-    width: 100% !important;
-    height: auto !important; /* Auto height to fit content */
-    background-color: rgba(62, 83, 138) !important;
-    padding: 40px 20px !important; 
-    display: flex !important;
-    flex-direction: column !important; 
-    align-items: center !important;
-    justify-content: flex-start !important;
-  }
-
-  .dup-from-faq {
-    position: relative !important;
-    width: 100% !important;
-    text-align: center !important;
-    margin-bottom: 0px !important; 
-    top:0 !important;
-  }
-
-  .faq .dup-from-faq h1 {
-    position: relative !important;
-    top: 0px !important; 
-    color: white !important;
-    font-size: 2rem !important; 
+  /* ===============================
+     FAQ SECTION
+  =============================== */
+  .faqSection {
+    padding: 25px !important;
     margin: 0 !important;
-    line-height: 1.3 !important; 
-    opacity:0;
   }
 
-  .block7,
-  #sevenn {
-    position: relative !important;
-    top: 0 !important; /* Reset top */
-    width: 100% !important; 
+  .faqHeader {
+   
+    padding: 80px 25px !important;
+    margin-bottom: 30px !important;
+  }
+
+  .faqHeader h1 {
+    font-size: 2.2rem !important;
+  }
+
+  .faqHeader h2 {
+    font-size: 1.1rem !important;
+    margin-top: 12px !important;
+  }
+
+  .faqQuestion {
+    font-size: 1rem !important;
+    padding: 20px !important;
+  }
+
+  .faqAnswer {
+    font-size: 0.95rem !important;
+    padding: 0 20px 20px !important;
+    line-height: 1.6 !important;
+  }
+
+  .faqIcon {
+    font-size: 0.9rem !important;
+  }
+
+  /* Adjust floating elements for 576px */
+  .floatingElement {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .floatingElement:nth-child(2) {
+    width: 45px !important;
+    height: 45px !important;
+  }
+
+  .floatingElement:nth-child(4) {
+    width: 35px !important;
+    height: 35px !important;
+  }
+
+  /* ===============================
+     FEATURES SECTION
+  =============================== */
+  .featuresSection {
+    /* position:relative !important;
+    top: 144rem !important; */
+    margin-top:90rem !important;
+    padding: 60px 0 !important;
+    width: 100% !important;
+  }
+
+  .featuresHeader {
+    margin-bottom: 40px !important;
+    padding: 0 25px !important;
+  }
+
+  .featuresHeader h2 {
+    font-size: 2.2rem !important;
+  }
+
+  .featuresHeader h2::after {
+    width: 80px !important;
+    height: 4px !important;
+    margin: 12px auto 0 !important;
+  }
+
+  .featuresHeader p {
+    font-size: 1.1rem !important;
+    padding: 0 20px !important;
+  }
+
+  .featuresGrid {
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+    width: 95% !important;
+    padding-top: 0 !important;
+  }
+
+  .featureCard {
+    padding: 30px 25px !important;
+    margin: 0 auto !important;
+    max-width: 380px !important;
+  }
+
+  .featureCard:hover {
+    transform: translateY(-12px) !important;
+  }
+
+  .featureCard img {
+    width: 80px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .featureCard h3 {
+    font-size: 1.3rem !important;
+    margin-bottom: 15px !important;
+  }
+
+  .featureCard p {
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+    padding: 0 !important;
+  }
+
+  /* Enable some hover effects for larger mobile */
+  .featureCard:hover h3 {
+    letter-spacing: 0.5px !important;
+    transform: scale(1.02) !important;
+  }
+
+  /* ===============================
+     FOOTER SECTION
+  =============================== */
+  .faq-footer-container {
+    margin-top: 205rem !important;
+    padding: 2rem 0 0 0 !important;
+  }
+
+  .faq-footer-content {
+    flex-direction: column !important;
+    gap: 3.5rem !important;
+    padding: 0 2.5rem !important;
+  }
+
+  .faq-footer-brand {
     max-width: 100% !important;
-    background-image: none !important; /* Preserve if needed */
-    margin-bottom: 30px !important; /* Space before image */
     text-align: center !important;
   }
 
-  #business {
-    font-size: 1.5rem !important; /* Smaller heading */
-    color: inherit !important; /* Preserve color */
-    margin: 0 0 20px 0 !important;
-    line-height: 1.3 !important;
+  .faq-footer-brand img {
+    width: 150px !important;
+    margin-bottom: 1.5rem !important;
   }
 
-  .block7,
-  .paras {
-    width: 100% !important;
-    margin: 10px !important;
-    display: flex !important;
-    flex-direction: column !important; /* Stack questions vertically */
-    gap: 15px !important; /* Space between questions */
-    align-items: flex-start !important; /* Left-align for readability */
+  .faq-footer-brand p {
+    font-size: 1rem !important;
+    max-width: 90% !important;
+    margin: 0 auto 2rem !important;
+    padding: 0 !important;
   }
 
-  #parass p {
-    width: 100% !important; /* Full width (override 1000px) */
-    font-size: 16px !important; /* Smaller, readable font */
-    margin: 0 !important;
-    line-height: 1.4 !important;
-    color: white !important; /* Preserve on blue bg */
-    display: flex !important; /* Flex for question + icon alignment */
-    justify-content: space-between !important; /* Question left, icon right */
-    align-items: center !important;
-    padding: 15px !important; /* Padding for touch-friendly "accordion" feel */
-    background-color: rgba(255, 255, 255, 0.1) !important; /* Subtle bg for each question */
-    border-radius: 8px !important; /* Rounded corners */
-    border: 1px solid rgba(255, 255, 255, 0.2) !important; /* Subtle border */
-    cursor: pointer !important; /* Indicate tappable (for JS expand/collapse) */
-  }
-
-  /* FAQ Icons: Position at end of each question, smaller size */
-  #parass #ic {
-    margin-left: 0 !important; /* Reset large margin */
-    font-size: 18px !important; /* Smaller icon */
-    color: white !important;
-    flex-shrink: 0 !important; /* Don't shrink */
-    transition: transform 0.3s ease !important; /* Rotate on click if JS handles */
-  }
-
-  /* Specific classes for last two questions (if styled differently) */
-  .eight {
-    /* Inherit from p; add if needed */
-  }
-
-  /* Background Image Copy: Responsive, stacked below questions, centered */
-  .bgimgcopy {
-    width: 100% !important;
-    max-width: 300px !important; /* Cap for mobile */
-    margin: 0 auto !important; /* Center */
-  }
-
-  /* .bgimgcopy img {
-    position: relative !important; 
-    width: 100% !important;
-    height: auto !important;
-    left: 0 !important; 
-    bottom: auto !important;
+  .faq-footer-brand::after {
     display: block !important;
-    border-radius: 8px !important;
-    z-index:-1;
-  } */
-
-  /* Choose Us Section: Reset positioning, full width, stack cards vertically */
-  .faq .chooseus {
-    position: absolute !important;
-    top: 1350px !important; /* Reset top */
-    width: 100% !important; /* Full width (override 200%) */
-    margin-top: 120px !important; /* Gap from FAQ */
-    padding: 20px !important; /* Internal padding */
-    text-align: center !important;
-  }
-
-  .block8,
-  #dup3 {
+    content: '' !important;
+    width: 80% !important;
+    height: 1px !important;
+    background: #2d3748 !important;
     position: relative !important;
-    top: 0 !important;
-    width: 100% !important;    margin-top:50px !important;
-    padding:50px !important ;
-
+    margin: 2rem auto !important;
   }
 
-  .dup3-h2 {
-    font-size: 1rem !important; /* Smaller headings */
-    margin: 0 0 20px 0 !important;
-    line-height: 1.3 !important;
-    color: inherit !important;
-  }
- #block8-h2-p {
-    font-size: 1rem !important; 
-    margin: 0 0 20px 0 !important;
-    line-height: 1.3 !important;
-    width:90% !important;
-    left:15%;
-    color: inherit !important;
-  }
-  /* Cards2 / FAQ Cards: Stack vertically, full width */
-  .cards2,
-  #faq-cards {
-    display: flex !important;
-    flex-direction: column !important; /* Stack cards vertically */
-    gap: 20px !important; /* Vertical gap */
-    width: 100% !important;
-    align-items: center !important; /* Center cards */
-    justify-content: flex-start !important;
-  }
-
-  .block8 > #faq-cards {
+  .faq-social-icons {
+    justify-content: center !important;
     gap: 20px !important;
   }
 
-  .card1,
-  .card2,
-  .card3,
-  .card4,
-  .card5 {
+  .faq-social-icons a {
+    width: 42px !important;
+    height: 42px !important;
+    font-size: 1rem !important;
+  }
+
+  .faq-footer-links {
+    flex-direction: row !important;
+    gap: 2.5rem !important;
     width: 100% !important;
-    max-width: 300px !important; /* Cap width for readability */
-    padding: 20px !important;
+    justify-content: space-around !important;
+    flex-wrap: wrap !important;
+  }
+
+  .faq-footer-links-group {
+    min-width: 180px !important;
+    flex: 1 !important;
     text-align: center !important;
-    border: 1px solid #ddd !important; /* Subtle border */
-    border-radius: 8px !important;
-    background-color: white !important; /* White bg for contrast */
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1) !important; /* Light shadow */
-    transition: transform 0.3s ease !important; /* Hover lift */
+    margin-bottom: 1rem !important;
   }
 
-  .card1:hover,
-  .card2:hover,
-  .card3:hover,
-  .card4:hover,
-  .card5:hover {
-    transform: translateY(-5px) !important; /* Subtle lift on hover/tap */
+  .faq-footer-links-group h3 {
+    font-size: 1.2rem !important;
+    margin-bottom: 1.5rem !important;
   }
 
-  #userr-dup1,
-  #bag-dup1,
-  #time-dup1,
-  #calculator-dup1,
-  #notes-dup1 {
-    width: 50px !important; /* Smaller icons */
-    height: 50px !important;
-    position: relative !important; /* Reset absolute */
-    top: 0 !important;
-    left: 0 !important;
-    margin: 0 auto 15px auto !important; /* Center above text */
+  .faq-footer-links-group h3::after {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 50px !important;
+  }
+
+  .faq-footer-links-group a {
+    font-size: 1rem !important;
+    margin: 0.8rem 0 !important;
     display: block !important;
-    animation: float 3s ease-in-out infinite alternate !important;
-  }
-
-  .card1 h2,
-  .card2 h2,
-  .card3 h2,
-  .card4 h2,
-  .card5 h2 {
-    font-size: 1.2rem !important; 
-    margin: 0 0 10px 0 !important;
-    color: #333 !important;
-  }
-
-  .card1 p,
-  .card2 p,
-  .card3 p,
-  .card4 p,
-  .card5 p {
-    font-size: 14px !important; 
-    line-height: 1.4 !important;
-    margin: 0 !important;
-    color: #666 !important;
-  }
-
-  .faq .footerr {
-    position: relative !important;
-    top: 1900px !important; 
-    width: 120% !important;
-    margin-top: 0px !important;
-  }
-
-  #footer-dup {
-    position: relative !important;
-    top: 400px !important;
-  }
-
-  /* .footer {
-    position: relative !important;
-    top: 0 !important;
-    width: 100% !important;
-    height: auto !important;
-    background-color: rgb(0, 0, 0) !important;
-    color: white !important;
-    padding: 40px 20px 20px 20px !important;
-    margin-bottom: 0 !important;
-  } */
-
-  .footer img {
-    width: 200px !important;
-    height: 50px !important;
-    margin: 0 auto 20px auto !important;
-    display: block !important;
-  }
-
-  .line1 {
-    margin-left: 0 !important;
     text-align: center !important;
-    width: 100% !important;
   }
 
-  .line1 p {
-    white-space: normal !important;
-    width: 100% !important;
-    position: relative !important;
-    top: 0 !important;
-    left: 0 !important;
-    margin: 0 auto 20px auto !important;
-    font-size: 14px !important;
-    padding: 0 10px !important;
+  .faq-footer-links-group a svg {
+    margin-right: 8px !important;
   }
 
-  .icn {
-    position: relative !important;
-    left: 0 !important;
-    display: flex !important;
+  .faq-footer-bottom {
+    flex-direction: row !important;
+    gap: 2rem !important;
+    padding: 1.5rem 0 !important;
+    text-align: center !important;
+    margin-top: 3rem !important;
     justify-content: center !important;
-    gap: 15px !important;
-    margin-bottom: 30px !important;
   }
 
-  .icn svg {
-    font-size: 20px !important;
-    color: white !important;
-    cursor: pointer;
+  .faq-footer-bottom p {
+    font-size: 0.9rem !important;
+    margin: 0 !important;
   }
 
-  .icn svg:hover {
-    color: #007BFF !important;
+  /* ===============================
+     ANIMATION ADJUSTMENTS FOR 576px
+  =============================== */
+  
+  /* Adjust animation intensity for better performance */
+  .featureCard,
+  .faqItem,
+  .floatingElement {
+    animation-duration: 0.7s !important;
   }
 
-  .links {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 30px !important;
-    position: relative !important;
-    top: 0 !important;
-    left: 0 !important;
-    width: 100% !important;
-    align-items: center !important;
-    text-align: center !important;
-  }
-
-  .links1 {
-    display: flex !important;
-    flex-direction: column !important;
-    width: 100% !important;
-    max-width: 300px !important;
-  }
-
-  .links1 h3 {
-    margin-bottom: 15px !important;
-    text-decoration: underline !important;
-    font-size: 16px !important;
-  }
-
-  .links1 a {
-    text-decoration: none !important;
-    position: relative !important;
-    left: 0 !important;
-    color: white !important;
-    margin-bottom: 10px !important;
-    font-size: 14px !important;
-    line-height: 1.4 !important;
-    font-weight: 500 !important;
-    text-align: center !important;
+  /* Enable some hover effects for larger mobile */
+  .featureCard:hover::before {
     display: block !important;
   }
 
-  .links1 a:hover {
-    color: #007BFF !important;
-  }
+  /* Staggered animation delays for 576px */
+  .faqItem:nth-child(1) { animation-delay: 0.1s; }
+  .faqItem:nth-child(2) { animation-delay: 0.2s; }
+  .faqItem:nth-child(3) { animation-delay: 0.3s; }
+  .faqItem:nth-child(4) { animation-delay: 0.4s; }
+  .faqItem:nth-child(5) { animation-delay: 0.5s; }
+  .faqItem:nth-child(6) { animation-delay: 0.6s; }
+  .faqItem:nth-child(7) { animation-delay: 0.7s; }
+  .faqItem:nth-child(8) { animation-delay: 0.8s; }
+  .faqItem:nth-child(9) { animation-delay: 0.9s; }
+  .faqItem:nth-child(10) { animation-delay: 1.0s; }
 
-  .links1 a[href*="location"],
-  .links1 a[href*="envelope"],
-  .links1 a[href*="phone"] {
-    text-align: left !important;
-    left: 0 !important;
-    padding-left: 25px !important;
-  }
-
-  .lastt {
-    position: relative !important;
-    top: 0 !important;
-    width: 100% !important;
-    margin-top: 0 !important;
-    left:-20px !important;
-  }
-
-  .faq #dup-last {
-    position: absolute !important;
-    top: 2200px !important;
-    left:-10px !important;
-    width: 115% !important;
-    height: auto !important;
-    background-color: rgb(54, 127, 192) !important;
-    display: flex !important;
-    flex-direction: column !important;
-    padding: 20px !important;
-    text-align: center !important;
-    align-items: center !important;
-    gap: 10px !important;
-  }
-
-  #ii {
-    position: relative !important;
-    left: 0 !important;
-  }
-
-  .last-line i {
-    position: relative !important;
-    left: 0 !important;
-    top: 0 !important;
-    font-weight: 500 !important;
-    font-size: 12px !important;
-    margin: 0 !important;
-    text-align: center !important;
-  }
-
-  @keyframes float {
-    from { transform: translateY(0px); }
-    to { transform: translateY(-10px); }
-  }
+  .featuresGrid .featureCard:nth-child(1) { animation-delay: 0.1s; }
+  .featuresGrid .featureCard:nth-child(2) { animation-delay: 0.2s; }
+  .featuresGrid .featureCard:nth-child(3) { animation-delay: 0.3s; }
+  .featuresGrid .featureCard:nth-child(4) { animation-delay: 0.4s; }
+  .featuresGrid .featureCard:nth-child(5) { animation-delay: 0.5s; }
 }
 
 
- .footerr{
-  position:relative;
-  top:430px !important;
- }
- .lastt{
-  position:relative;
-  top:400px !important;
- }
-  .footerr img{
-    position:relative;
-    left:0px !important;
-  }
 
 
+
+
+
+
+
+
+
+/* ================================================
+   TABLET RESPONSIVE DESIGN FOR SCREENS 576px - 767px
+================================================= */
+
+@media (min-width: 576px) and (max-width: 767px) {
   
- .footer-contact-2-con .footerr{
-  position:relative;
-  top:30px !important;
- }
- .footer-contact-2-con .lastt{
-  position:relative;
-  top:40px !important;
- }
- .footer-contact-2-con  .footerr img{
-    position:relative;
-    left:0px !important;
+  /* ===============================
+     ABOUT PAGE CONTAINER
+  =============================== */
+  .aboutPage {
+    top: 36rem !important;
+    padding: 25px !important;
+    min-height: auto !important;
   }
+
+  /* ===============================
+     FAQ SECTION
+  =============================== */
+  .faqSection {
+     position:relative !important;
+    top:0rem !important;
+    padding: 35px !important;
+    margin: 0 !important;
+  }
+
+  .faqHeader {
+    
+    padding: 90px 35px !important;
+    margin-bottom: 35px !important;
+  }
+
+  .faqHeader h1 {
+    font-size: 2.4rem !important;
+  }
+
+  .faqHeader h2 {
+    font-size: 1.2rem !important;
+    margin-top: 15px !important;
+  }
+
+  .faqQuestion {
+    font-size: 1.1rem !important;
+    padding: 22px !important;
+  }
+
+  .faqAnswer {
+    font-size: 1rem !important;
+    padding: 0 22px 22px !important;
+    line-height: 1.6 !important;
+  }
+
+  .faqIcon {
+    font-size: 1rem !important;
+  }
+
+  /* Adjust floating elements for 768px */
+  .floatingElement {
+    width: 45px !important;
+    height: 45px !important;
+  }
+
+  .floatingElement:nth-child(2) {
+    width: 50px !important;
+    height: 50px !important;
+  }
+
+  .floatingElement:nth-child(4) {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  /* ===============================
+     FEATURES SECTION
+  =============================== */
+  .featuresSection {
+    margin-top: 92rem !important;
+    padding: 70px 0 !important;
+    width: 100% !important;
+  }
+
+  .featuresHeader {
+    margin-bottom: 45px !important;
+    padding: 0 30px !important;
+  }
+
+  .featuresHeader h2 {
+    font-size: 2.5rem !important;
+  }
+
+  .featuresHeader h2::after {
+    width: 90px !important;
+    height: 4px !important;
+    margin: 15px auto 0 !important;
+  }
+
+  .featuresHeader p {
+    font-size: 1.2rem !important;
+    padding: 0 25px !important;
+  }
+
+  .featuresGrid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 35px !important;
+    width: 95% !important;
+    padding-top: 0 !important;
+  }
+
+  .featureCard {
+    padding: 35px 30px !important;
+    margin: 0 auto !important;
+    max-width: 100% !important;
+  }
+
+  .featureCard:hover {
+    transform: translateY(-15px) !important;
+  }
+
+  .featureCard img {
+    width: 85px !important;
+    margin-bottom: 25px !important;
+  }
+
+  .featureCard h3 {
+    font-size: 1.4rem !important;
+    margin-bottom: 18px !important;
+  }
+
+  .featureCard p {
+    font-size: 1.05rem !important;
+    line-height: 1.6 !important;
+    padding: 0 !important;
+  }
+
+  /* ===============================
+     FOOTER SECTION - TABLET LAYOUT
+  =============================== */
+  .faq-footer-container {
+    margin-top: 190rem !important;
+    padding: 2.5rem 0 0 0 !important;
+  }
+
+  .faq-footer-content {
+    flex-direction: row !important;
+    gap: 4rem !important;
+    padding: 0 3rem !important;
+    align-items: flex-start !important;
+  }
+
+  .faq-footer-brand {
+    max-width: 35% !important;
+    text-align: left !important;
+    width: auto !important;
+  }
+
+  .faq-footer-brand img {
+    width: 170px !important;
+    margin-bottom: 1.8rem !important;
+  }
+
+  .faq-footer-brand p {
+    font-size: 1.05rem !important;
+    max-width: 100% !important;
+    margin: 0 0 2.5rem !important;
+    padding: 0 !important;
+  }
+
+  .faq-footer-brand::after {
+    display: block !important;
+    content: '' !important;
+    width: 1px !important;
+    height: 200px !important;
+    background: #2d3748 !important;
+    position: absolute !important;
+    right: -2rem !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    margin: 0 !important;
+  }
+
+  .faq-social-icons {
+    justify-content: flex-start !important;
+    gap: 22px !important;
+    margin-top: 1.5rem !important;
+  }
+
+  .faq-social-icons a {
+    width: 45px !important;
+    height: 45px !important;
+    font-size: 1.1rem !important;
+  }
+
+  .faq-footer-links {
+    flex-direction: row !important;
+    gap: 3rem !important;
+    width: 65% !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+  }
+
+  .faq-footer-links-group {
+    min-width: auto !important;
+    flex: 1 !important;
+    text-align: left !important;
+    margin-bottom: 0 !important;
+  }
+
+  .faq-footer-links-group h3 {
+    font-size: 1.3rem !important;
+    margin-bottom: 1.8rem !important;
+  }
+
+  .faq-footer-links-group h3::after {
+    left: 0 !important;
+    transform: none !important;
+    width: 55px !important;
+  }
+
+  .faq-footer-links-group a {
+    font-size: 1.05rem !important;
+    margin: 0.9rem 0 !important;
+    display: block !important;
+    text-align: left !important;
+    justify-content: flex-start !important;
+  }
+
+  .faq-footer-links-group a svg {
+    margin-right: 10px !important;
+  }
+
+  /* Contact section specific adjustments */
+  .faq-footer-links-group:last-child {
+    min-width: auto !important;
+  }
+
+  .faq-footer-links-group:last-child a {
+    text-align: left !important;
+    justify-content: flex-start !important;
+  }
+
+  .faq-footer-bottom {
+    flex-direction: row !important;
+    gap: 3rem !important;
+    padding: 2rem 0 !important;
+    text-align: center !important;
+    margin-top: 4rem !important;
+    justify-content: center !important;
+  }
+
+  .faq-footer-bottom p {
+    font-size: 1rem !important;
+    margin: 0 !important;
+  }
+
+  /* ===============================
+     ANIMATION ADJUSTMENTS FOR 768px
+  =============================== */
+  
+  /* Adjust animation intensity for better performance */
+  .featureCard,
+  .faqItem,
+  .floatingElement {
+    animation-duration: 0.8s !important;
+  }
+
+  /* Enable hover effects for tablet */
+  .featureCard:hover::before {
+    display: block !important;
+  }
+
+  .featureCard:hover::after {
+    display: block !important;
+  }
+
+  /* Enhanced hover effects for tablet */
+  .faq-footer-links-group a:hover {
+    transform: translateX(8px) !important;
+    color: white !important;
+  }
+
+  .faq-social-icons a:hover {
+    transform: translateY(-5px) !important;
+    background: var(--blue) !important;
+  }
+
+  /* Staggered animation delays for 768px */
+  .faqItem:nth-child(1) { animation-delay: 0.08s; }
+  .faqItem:nth-child(2) { animation-delay: 0.16s; }
+  .faqItem:nth-child(3) { animation-delay: 0.24s; }
+  .faqItem:nth-child(4) { animation-delay: 0.32s; }
+  .faqItem:nth-child(5) { animation-delay: 0.4s; }
+  .faqItem:nth-child(6) { animation-delay: 0.48s; }
+  .faqItem:nth-child(7) { animation-delay: 0.56s; }
+  .faqItem:nth-child(8) { animation-delay: 0.64s; }
+  .faqItem:nth-child(9) { animation-delay: 0.72s; }
+  .faqItem:nth-child(10) { animation-delay: 0.8s; }
+
+  .featuresGrid .featureCard:nth-child(1) { animation-delay: 0.08s; }
+  .featuresGrid .featureCard:nth-child(2) { animation-delay: 0.16s; }
+  .featuresGrid .featureCard:nth-child(3) { animation-delay: 0.24s; }
+  .featuresGrid .featureCard:nth-child(4) { animation-delay: 0.32s; }
+  .featuresGrid .featureCard:nth-child(5) { animation-delay: 0.4s; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ============================================================
+   RESPONSIVE (769px – 1024px)
+============================================================ */
+@media (max-width: 1024px) and (min-width: 769px) {
+  
+  /* ===============================
+     ABOUT PAGE CONTAINER
+  =============================== */
+  .aboutPage {
+    top: 36rem !important;
+    padding: 30px !important; /* Increased for 1024px */
+    min-height: auto !important;
+  }
+
+  /* ===============================
+     FAQ SECTION
+  =============================== */
+  .faqSection {
+    position: relative !important;
+    top: 0rem !important;
+    padding: 40px !important; /* Increased for 1024px */
+    margin: 0 !important;
+  }
+
+  .faqHeader {
+    padding: 100px 40px !important; /* Increased for 1024px */
+    margin-bottom: 40px !important; /* Increased for 1024px */
+  }
+
+  .faqHeader h1 {
+    font-size: 2.8rem !important; /* Increased for 1024px */
+  }
+
+  .faqHeader h2 {
+    font-size: 1.4rem !important; /* Increased for 1024px */
+    margin-top: 18px !important; /* Increased for 1024px */
+  }
+
+  .faqQuestion {
+    font-size: 1.3rem !important; /* Increased for 1024px */
+    padding: 26px !important; /* Increased for 1024px */
+  }
+
+  .faqAnswer {
+    font-size: 1.2rem !important; /* Increased for 1024px */
+    padding: 0 26px 26px !important; /* Increased for 1024px */
+    line-height: 1.6 !important;
+  }
+
+  .faqIcon {
+    font-size: 1.2rem !important; /* Increased for 1024px */
+  }
+
+  /* Adjust floating elements for 1024px */
+  .floatingElement {
+    width: 55px !important; /* Increased for 1024px */
+    height: 55px !important; /* Increased for 1024px */
+  }
+
+  .floatingElement:nth-child(2) {
+    width: 60px !important; /* Increased for 1024px */
+    height: 60px !important; /* Increased for 1024px */
+  }
+
+  .floatingElement:nth-child(4) {
+    width: 50px !important; /* Increased for 1024px */
+    height: 50px !important; /* Increased for 1024px */
+  }
+
+  /* ===============================
+     FEATURES SECTION
+  =============================== */
+  .featuresSection {
+    margin-top: 98rem !important;
+    padding: 80px 0 !important; /* Increased for 1024px */
+    width: 100% !important;
+  }
+
+  .featuresHeader {
+    margin-bottom: 50px !important; /* Increased for 1024px */
+    padding: 0 35px !important; /* Increased for 1024px */
+  }
+
+  .featuresHeader h2 {
+    font-size: 2.9rem !important; /* Increased for 1024px */
+  }
+
+  .featuresHeader h2::after {
+    width: 100px !important; /* Increased for 1024px */
+    height: 5px !important; /* Increased for 1024px */
+    margin: 18px auto 0 !important; /* Increased for 1024px */
+  }
+
+  .featuresHeader p {
+    font-size: 1.4rem !important; /* Increased for 1024px */
+    padding: 0 30px !important; /* Increased for 1024px */
+  }
+
+  .featuresGrid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 40px !important; /* Increased for 1024px */
+    width: 95% !important;
+    padding-top: 0 !important;
+  }
+
+  .featureCard {
+    padding: 40px 35px !important; /* Increased for 1024px */
+    margin: 0 auto !important;
+    max-width: 100% !important;
+  }
+
+  .featureCard:hover {
+    transform: translateY(-18px) !important; /* More lift for 1024px */
+  }
+
+  .featureCard img {
+    width: 95px !important; /* Increased for 1024px */
+    margin-bottom: 28px !important; /* Increased for 1024px */
+  }
+
+  .featureCard h3 {
+    font-size: 1.6rem !important; /* Increased for 1024px */
+    margin-bottom: 20px !important; /* Increased for 1024px */
+  }
+
+  .featureCard p {
+    font-size: 1.2rem !important; /* Increased for 1024px */
+    line-height: 1.6 !important;
+    padding: 0 !important;
+  }
+
+  /* ===============================
+     FOOTER SECTION - TABLET LAYOUT
+  =============================== */
+  .faq-footer-container {
+    margin-top: 202rem !important;
+    padding: 3rem 0 0 0 !important; /* Increased for 1024px */
+  }
+
+  .faq-footer-content {
+    flex-direction: row !important;
+    gap: 5rem !important; /* Increased for 1024px */
+    padding: 0 3.5rem !important; /* Increased for 1024px */
+    align-items: flex-start !important;
+  }
+
+  .faq-footer-brand {
+    max-width: 35% !important;
+    text-align: left !important;
+    width: auto !important;
+  }
+
+  .faq-footer-brand img {
+    width: 190px !important; /* Increased for 1024px */
+    margin-bottom: 2rem !important; /* Increased for 1024px */
+  }
+
+  .faq-footer-brand p {
+    font-size: 1.2rem !important; /* Increased for 1024px */
+    max-width: 100% !important;
+    margin: 0 0 3rem !important; /* Increased for 1024px */
+    padding: 0 !important;
+  }
+
+  .faq-footer-brand::after {
+    display: block !important;
+    content: '' !important;
+    width: 1px !important;
+    height: 220px !important; /* Increased for 1024px */
+    background: #2d3748 !important;
+    position: absolute !important;
+    right: -2.5rem !important; /* Increased for 1024px */
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    margin: 0 !important;
+  }
+
+  .faq-social-icons {
+    justify-content: flex-start !important;
+    gap: 26px !important; /* Increased for 1024px */
+    margin-top: 2rem !important; /* Increased for 1024px */
+  }
+
+  .faq-social-icons a {
+    width: 50px !important; /* Increased for 1024px */
+    height: 50px !important; /* Increased for 1024px */
+    font-size: 1.2rem !important; /* Increased for 1024px */
+  }
+
+  .faq-footer-links {
+    flex-direction: row !important;
+    gap: 3.5rem !important; /* Increased for 1024px */
+    width: 65% !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+  }
+
+  .faq-footer-links-group {
+    min-width: auto !important;
+    flex: 1 !important;
+    text-align: left !important;
+    margin-bottom: 0 !important;
+  }
+
+  .faq-footer-links-group h3 {
+    font-size: 1.5rem !important; /* Increased for 1024px */
+    margin-bottom: 2rem !important; /* Increased for 1024px */
+  }
+
+  .faq-footer-links-group h3::after {
+    left: 0 !important;
+    transform: none !important;
+    width: 60px !important; /* Increased for 1024px */
+  }
+
+  .faq-footer-links-group a {
+    font-size: 1.2rem !important; /* Increased for 1024px */
+    margin: 1rem 0 !important; /* Increased for 1024px */
+    display: block !important;
+    text-align: left !important;
+    justify-content: flex-start !important;
+  }
+
+  .faq-footer-links-group a svg {
+    margin-right: 12px !important; /* Increased for 1024px */
+  }
+
+  /* Contact section specific adjustments */
+  .faq-footer-links-group:last-child {
+    min-width: auto !important;
+  }
+
+  .faq-footer-links-group:last-child a {
+    text-align: left !important;
+    justify-content: flex-start !important;
+  }
+
+  .faq-footer-bottom {
+    flex-direction: row !important;
+    gap: 3.5rem !important; /* Increased for 1024px */
+    padding: 2.5rem 0 !important; /* Increased for 1024px */
+    text-align: center !important;
+    margin-top: 5rem !important; /* Increased for 1024px */
+    justify-content: center !important;
+  }
+
+  .faq-footer-bottom p {
+    font-size: 1.1rem !important; /* Increased for 1024px */
+    margin: 0 !important;
+  }
+
+  /* ===============================
+     ANIMATION ADJUSTMENTS FOR 1024px
+  =============================== */
+  
+  /* Adjust animation intensity for better performance */
+  .featureCard,
+  .faqItem,
+  .floatingElement {
+    animation-duration: 0.9s !important; /* Slightly longer for 1024px */
+  }
+
+  /* Enable hover effects for tablet */
+  .featureCard:hover::before {
+    display: block !important;
+  }
+
+  .featureCard:hover::after {
+    display: block !important;
+  }
+
+  /* Enhanced hover effects for tablet */
+  .faq-footer-links-group a:hover {
+    transform: translateX(10px) !important; /* More shift for 1024px */
+    color: white !important;
+  }
+
+  .faq-social-icons a:hover {
+    transform: translateY(-6px) !important; /* More lift for 1024px */
+    background: var(--blue) !important;
+  }
+
+  /* Staggered animation delays for 1024px */
+  .faqItem:nth-child(1) { animation-delay: 0.09s; }
+  .faqItem:nth-child(2) { animation-delay: 0.18s; }
+  .faqItem:nth-child(3) { animation-delay: 0.27s; }
+  .faqItem:nth-child(4) { animation-delay: 0.36s; }
+  .faqItem:nth-child(5) { animation-delay: 0.45s; }
+  .faqItem:nth-child(6) { animation-delay: 0.54s; }
+  .faqItem:nth-child(7) { animation-delay: 0.63s; }
+  .faqItem:nth-child(8) { animation-delay: 0.72s; }
+  .faqItem:nth-child(9) { animation-delay: 0.81s; }
+  .faqItem:nth-child(10) { animation-delay: 0.9s; }
+
+  .featuresGrid .featureCard:nth-child(1) { animation-delay: 0.09s; }
+  .featuresGrid .featureCard:nth-child(2) { animation-delay: 0.18s; }
+  .featuresGrid .featureCard:nth-child(3) { animation-delay: 0.27s; }
+  .featuresGrid .featureCard:nth-child(4) { animation-delay: 0.36s; }
+  .featuresGrid .featureCard:nth-child(5) { animation-delay: 0.45s; }
+}
+

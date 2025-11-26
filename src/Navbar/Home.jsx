@@ -1,7 +1,13 @@
 import React, { useRef,useState } from "react";
 import "./cssfiles/Home.css"
-import img1 from "../firstpage-images/img1.png"
-import img2 from "../firstpage-images/img2.png"
+// import img1 from "../firstpage-images/img1.png"
+// import img66 from "../firstpage-images/img66.png"
+
+// import img2 from "../firstpage-images/img2.png"
+import img77 from "../firstpage-images/img77.png"
+import img55 from "../firstpage-images/img55.png"
+
+
 
 import img3 from "../block1-images/img3.jpg"
 import img4 from "../block1-images/img4.jpeg"
@@ -120,6 +126,11 @@ export default function Home() {
     { question: "What Technologies Do You Use For Web Development?", answer: "We utilize a range of technologies, including HTML, CSS, JavaScript, and popular frameworks like React and Angular, to build robust, scalable, and secure websites." },
     { question: "How Is Future Invo Solutions Different From Other Coaching Centers?", answer: "At InfoZ IT Solutions, you're not just learning theory-you're training with a digital marketing agency actively working in the industry. Our courses are led by industry experts and focus on hands-on, real-world experience, including live projects and advanced Al-driven tools. Unlike other centers, we offer internships within our digital marketing course, allowing students to gain practical experience that enhances both their skills and employability in today's competitive job market." },
     { question: "Are There Any Internship Opportunities Available During The Digital Marketing Course?", answer: "Yes, students begin 3 Months internships from the fourth month of the program, allowing them to gain practical experience and apply their learning in real-world scenarios." },
+    { question: "Does Future Invo Provide services remotely, on-site, or both?", answer: "We provide services both remotely and on-site, based on client needs and project requirements." },
+     { question: "How can I Enroll In A Training Program At Future Invo Solutions?", answer: "You can sign up through our website or contact our support team for assistance. We'll guide you through the process and answer any questions about course details or enrollment steps." },
+    { question: "What Technologies Do You Use For Web Development?", answer: "We utilize a range of technologies, including HTML, CSS, JavaScript, and popular frameworks like React and Angular, to build robust, scalable, and secure websites." },
+    { question: "How Is Future Invo Solutions Different From Other Coaching Centers?", answer: "At InfoZ IT Solutions, you're not just learning theory-you're training with a digital marketing agency actively working in the industry. Our courses are led by industry experts and focus on hands-on, real-world experience, including live projects and advanced Al-driven tools. Unlike other centers, we offer internships within our digital marketing course, allowing students to gain practical experience that enhances both their skills and employability in today's competitive job market." },
+    { question: "Are There Any Internship Opportunities Available During The Digital Marketing Course?", answer: "Yes, students begin 3 Months internships from the fourth month of the program, allowing them to gain practical experience and apply their learning in real-world scenarios." },
     { question: "Does Future Invo Provide services remotely, on-site, or both?", answer: "We provide services both remotely and on-site, based on client needs and project requirements." }
   ];
   
@@ -142,403 +153,927 @@ export default function Home() {
   };
 
   return (
-    <div className="parent">
-      <div className="child">
-<p id="p1">
-  <button id="b1" class="toggle-btn"></button>
-  BEST IT SOLUTION PROVIDER
-</p>
-           <h1>Futureinvo IT Solutions - Shaping Your<br></br>Digital Future with AI & IT Excellence</h1>
-           <p id="p2">At Futureinvo Solutions, we empower businesses to grow and succeed in the digital world through smart, Al-driven IT solutions. Whether it's building intelligent websites, designing stunning user interfaces, creating powerful mobile apps or delivering impactful digital marketing and training—we do it all with innovation at the core. 
-              Our mission is to turn your ideas into real, results-driven digital experiences.</p>
-            <p id="p2" >We help future-proof your business and drive meaningful transformation. With a team of experienced professionals, 
-                we're here to guide your journey every step of the way-making your digital goals not just possible, but unstoppable
-          </p>
-          
-          {loading && (
-        <div className="top-loader-container">
-          <div className="top-circle-loader"></div>
-        </div>
-      )}
 
-      <button onClick={handleExplore} className="explore-btn-999" disabled={loading}>
-        Explore More <FontAwesomeIcon icon={faArrowRight} id="iicon" />
+<>
+{/* HERO SECTION */}
+<div className="mainn">
+<div className="hero">
+
+  {/* ✨ FLOATING BACKGROUND OBJECTS (NEW) */}
+  <div className="floating-objects">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div className="hero-inner">
+
+    <div className="hero-left">
+      <p className="tagline">
+        <button className="toggle-btn"></button>
+Businesses with AI & IT Services      </p>
+
+      <h1 className="hero-title">
+        Futureinvo IT Solutions – Transforming  <br />
+        Digital Future with AI & IT Excellence
+      </h1>
+
+      <p className="hero-text">
+       At Future Invo Solutions, we help businesses grow smarter and faster with modern AI & IT services that enhance performance, automate processes,
+        and power digital transformation. Our mission is to deliver technology that creates real business value—through innovation, intelligence, and IT excellence.
+      </p>
+
+      {/* <p className="hero-text">
+        We help future-proof your business and drive meaningful transformation. With a team of experienced professionals, 
+        we're here to guide your journey every step of the way—making your digital goals not just possible, but unstoppable.
+      </p> */}
+
+     
+      <button onClick={handleExplore}  className="hero-btn" >
+        Explore More <FontAwesomeIcon icon={faArrowRight} />
       </button>
-      </div>
+    </div>
 
+    <div className="hero-right">
+      <img src={img55} className="blob" loading="lazy" />
+      <img src={img77} className="man" loading="lazy" />
+    </div>
 
-      <div className="right-content">
-         <img src={img2} id="img2"/>
-        <img src={img1} id="img2-1"/>
-      </div>
-
-      <div className="words-slider">
-           <div className="slider">
-             <h2>Digital Marketing *</h2>
-             <h2>Web Development *</h2>
-             <h2>App Development *</h2>
-             <h2>Trainings *</h2>
-             <h2>Application Development *</h2>
-   
-              <h2>Digital Marketing *</h2>
-              <h2>Web Development *</h2>
-              <h2>App Development *</h2>
-              <h2>Trainings *</h2>
-              <h2>Application Development *</h2>
-           </div>
-      </div>     
-
-           <div className="block1">
-                <div className="content-leftt1">
-                    <img src={img3}/>
-                    {/* <img src={img4} id="img4"/> */}
-                 </div>
-
-                <div className="content-rightt1">
-                      <h2 id="h21">ABOUT US</h2>
-                       <h2 id="h22">Empowering Business Growth<br></br>Through Innovative <span>Technology</span></h2>
-                          <p id="ss">Futureinvo IT Solutions is an IT company based in Hyderabad, specializing in web
-                            development, Web design, mobile application development, digital marketing services
-                            and trainings. As a subsidiary of knowledge,we are commited to delivering
-                            innovative and effective digital solutions tailored to meet the needs of our clients.Our 
-                            team of experts is dedicated to helping businesses succeed in the digital landscape
-                            through high quality services and personalized support.</p>
-                     <div className="right-subs">
-                             <div className="right-sub1">
-                                 <img src={img5}/>
-                                   <p id="heads">Vision</p>
-                                  <p>Innovating Features<br></br>Through Technology</p>
-                              </div>
-
-                              <div className="right-sub2">
-                                  <img src={img6}/>
-                                  <p id="heads">Mission</p>
-                                  <p>Empowering with<br></br>Digital Solutions</p>
-                               </div>
-                       </div>
-                 </div>
- 
-             </div>
-
-
-       <div className="block2">
-            <i id="i1"></i>
-            <h2 >Brand Trust Us</h2>
-            <i id="i2"></i>
-            <div className="names-scroll">
-              <em>Swgruha sweets</em>
-              <em>Branic</em>
-              <em>Aravind Realotrs</em>
-              <em>Akshaya chits</em>
-              <em>Flexi works</em>
-              <em>Navajyothi</em>
-              <em>And many more</em>
-
-              <em>Swgruha sweets</em>
-              <em>Branic</em>
-              <em>Aravind Realotrs</em>
-              <em>Akshaya chits</em>
-              <em>Flexi works</em>
-              <em>Navajyothi</em>
-              <em>And many more</em>
-            </div>
-         </div>
-         <div className="block3">
-          <h2 id="h2"><span>IT Services & Solutions</span></h2>
-            <h2 id="h22">Our Services</h2>
-                         
-            <div className="block5">
-                  <div className="box-18">
-                    <img src={it}/>
-                          <h3>IT Consulting</h3>
-                            <p className="p00">Our IT Consultancy Offers Expert .tailored solutions to stratagically optimize your technology and drive businesss success</p>
-
-                          <Link to="/ItConsulting"><button> View More <FontAwesomeIcon icon={faArrowRight} /></button></Link>
-                  </div>
-                  <div className="box-19">
-                    <img src={develop}/>
-                     <h3>Web Development</h3>
-                      <p className="p00">We build robust, scalable websites to your business needs ensuring a seamless and engaging user experience</p>
-
-
-                 <Link to="/WebDevelopmentService">     <button>View More <FontAwesomeIcon icon={faArrowRight} /></button>
-</Link>     
-             </div>
-                  <div className="box-20">
-                    <img src={web}/>
-                    <h3>Web Design</h3>
-                          <p className="p00">Our Visually appeaing and user friendly designs capitative your audience enhancing overall engagement and satisfaction</p>
-
-<Link to="/WebDesign">                      <button>View More <FontAwesomeIcon icon={faArrowRight} /></button>
-</Link>                  </div>
-                  <div className="box-21">
-                    <img src={app}/>
-                     <h3>App Development</h3>
-                       <p className="p00">We develop Innovative mobile apps focused on delivering exceptional user experiences aligned with your business goals</p>
-                       <Link to="/MobileApplications">                      <button>View More <FontAwesomeIcon icon={faArrowRight} /></button>
-</Link>
-                  </div> 
-                   <div className="box-22">
-                    <img src={digital}/>
-                     <h3>Digital Marketing Service</h3>
-                      <p className="p00">Our Digital Marketing Stratagies boost your online presence and connect you with your target audience effectively</p>
-                      <Link to="/DigitalMarket">                      <button>View More <FontAwesomeIcon icon={faArrowRight} /></button>
-
-                      </Link>
-
-                               </div> 
-                   <div className="box-23">
-                     <h3>For More <br></br>Services</h3>
-                     <Link to="/OurServicesPage">                      <button>Click Here <FontAwesomeIcon icon={faArrowRight} /></button>
-</Link>
-                  </div> 
-                    
-                </div>
-          </div>
-
-           <div className="block8">
-            <h2>Why Choose Us?</h2>
-            <h2 id="block8-h2-p">Your trusted partner for cutting -edge IT Solutions and digital transformation</h2>
-
-            <div className="cards2">
-              <div className="card1">
-                <img src={user} id="userr"/>
-                <h2>Extensive IT Expertise</h2>
-                <p>Access to a team of skilled and certified professionals across technologies like  Node.js,React.js,AWS,Azure, and more</p>
-
-              </div>
-              <div className="card2">
-                <img src={bag} id="bag" />
-                 <h2>Flexible Engagement Models</h2>
-                 <p>Contract, Hire on contact, contract-to-hire, full-time, or offshore/on-site as per your project needs</p>
-              </div>
-              <div className="card3">
-                <img src={time} id="time" />
-                <h2>Quick Turnaround</h2>
-                <p>Fast onboarding and rapid project delivery to keep your business ahead</p>
-
-              </div>
-              <div className="card4">
-                <img src={calculator} id="calculator" />
-                <h2>Cross-Industry Experience</h2>
-                <p>Proven Success across IT consulting, cloud services, digital marketing, and enterprise solutions</p>
-
-              </div>
-              <div className="card5">
-                <img src={notes} id="notes" />
-                <h2>SLA-Driven Delivery</h2>
-                <p>Dedicated account management transparent processes,and efficient digital solutions</p>
-
-              </div>
-            </div>
-          </div>
-
-
-
-
-          {/* <div className="block6">
-            <div className="bg1">
-                <h3 id="testinomial">Testimonials</h3>
-                <h2>What's Clients Say</h2>
-                <p>Future Invo IT Solutions Transformed our digital presence. their team understood our needs and delivered beyond expectations. Truely professional and reliable.</p>
-                <h3 id="name">Rajesh Kumar</h3>
-                <p id="founder">Founder, TechWave Solutions</p>
-            </div>
-            <div className="bg1">
-               <h3 id="testinomial">Testimonials</h3>
-                <h2>What's Clients Say</h2>
-                <p>Working with Future Invo was a game-changer. their solutions increased our operational efficiency and boosted customer engagement significantly.</p>
-                <h3 id="name">Sneha Reddy</h3>
-                <p id="founder">CEO, GreenLeaf Enterprises</p>
-
-            </div>
-             <div className="bg1">
-               <h3 id="testinomial">Testimonials</h3>
-                <h2>What's Clients Say</h2>
-                <p>Working with Future Invo was a game-changer. their solutions increased our operational efficiency and boosted customer engagement significantly.</p>
-                <h3 id="name">Sneha Reddy</h3>
-                <p id="founder">CEO, GreenLeaf Enterprises</p>
-
-            </div>
-             <div className="bg1">
-               <h3 id="testinomial">Testimonials</h3>
-                <h2>What's Clients Say</h2>
-                <p>Working with Future Invo was a game-changer. their solutions increased our operational efficiency and boosted customer engagement significantly.</p>
-                <h3 id="name">Sneha Reddy</h3>
-                <p id="founder">CEO, GreenLeaf Enterprises</p>
-
-            </div>
-          </div> */}
-                        <h2 id="testi">What's Clients Say</h2>
-
-
-         <div className="block6" ref={testimonialRef} > 
-
-  <div className="bg1">
-    <p>"Future Invo IT Solutions Transformed our digital presence. their team understood our needs and delivered beyond expectations. Truely professional and reliable".</p>
-    <h3 id="name">Rajesh Kumar</h3>
-    <p id="founder">Founder, TechWave Solutions</p>
-  </div>
-  
-  <div className="bg1">
-    <p>"Working with Future Invo was a game-changer. their solutions increased our operational efficiency and boosted customer engagement significantly".</p>
-    <h3 id="name">Sneha Reddy</h3>
-    <p id="founder">CEO, GreenLeaf Enterprises</p>
   </div>
 
-  <div className="bg1">
-    <p>"From website development to digital marketing,Future Invo provided to end-to-end solutions.Their team is knowledgeable, friendly, and highly responsive".</p>
-    <h3 id="name">Priya menon</h3>
-    <p id="founder">Owner,Bloom Botique</p>
-  </div>
+  {/* Slider */}
+  <div className="word-slider">
+    <div className="word-track">
+      <span>Digital Marketing *</span>
+      <span>Web Development *</span>
+      <span>App Development *</span>
+      <span>Trainings *</span>
+            <span>Application Development *</span>
+      <span>IT Consulting *</span>
+      <span>Digital Marketing *</span>
+      <span>Web Development *</span>
+      <span>App Development *</span>
+      <span>Trainings *</span>
+            <span>Application Development *</span>
+      <span>IT Consulting *</span>
 
-  <div className="bg1">
-    <p>"The team at Future Invo exceeded our expectations. Their strategy consulting and IT solutions helped us streamline our processes efficiently".</p>
-    <h3 id="name">Vikram Singh</h3>
-    <p id="founder">Co-Founder, Quantum Tech Labs</p>
+    </div>
   </div>
-
-   <div className="bg1">
-    <p>"Future Invo's approach is both innovative and practical. Their creative solutions have given our brand a modern and professional look".</p>
-    <h3 id="name">Anjali Kapoor</h3>
-    <p id="founder">Founder, StyleHive</p>
-  </div>
-  <div className="bg1">
-    <p>"We were struggling with outdated systems, and Future Invo IT Solutions provided modern and scalable solutions that improved our workflow drastically".</p>
-    <h3 id="name">Rohan Metha</h3>
-    <p id="founder">CEO, UrbanEdge Reality</p>
-  </div>
-  <div className="bg1">
-    <p>"exceptional service and results ! Future Invo's Team is always avaliable to support and guide us.Highly recommended for small and growing business".</p>
-    <h3 id="name">Divya lyer</h3>
-    <p id="founder">Owner HealthBites Cafe</p>
-  </div>
-  <div className="bg1">
-    <p>"Future Invo's expertise in technology modernization helped our firm adopt the latest tools seamlessly. Their Professionalism is unmatched ".</p>
-    <h3 id="name">Karan Varma</h3>
-    <p id="founder">Managing Partner , Apex Consultancies</p>
-  </div>
-  <div className="bg1">
-    <p>"Thanks to Future Invo, our online presence is stronger than ever.Their team delivered creative solutions and tailored to our educational platform ".</p>
-    <h3 id="name">Shreya Nair</h3>
-    <p id="founder">Founder , EduSmart Academy</p>
-  </div>
-
-
-  
- 
-
-
-   
-
 
 </div>
-      <div className="cards-arrows">
-         <button onClick={handleScrollLeft}  style={{ position: 'absolute', left: "0.3%", top: '383%' ,width:"50px",height:"50px",borderRadius:"50%",backgroundColor:"rgba(218, 231, 242, 1)",color:"#ffffff",textAlign:"center"}}><FontAwesomeIcon icon={faArrowLeft} id="arr" /></button>
-       <button onClick={handleScrollRight}    style={{ position: 'absolute', right: "0.3%", top: '383%',width:"50px",height:"50px",borderRadius:"50%",backgroundColor:"rgba(218, 231, 242, 1)",color:"#ffffff",textAlign:"center",textAlign:"center" }}><FontAwesomeIcon icon={faArrowRight} id="arr" /></button>
-      </div>
-       
 
 
-            <div className="block9">
-            <h2>Talk To Our Experts</h2>
-            <form onSubmit={handleSubmit}>
-              <label>Name:</label>
-              <input 
-              type="text"
-               name="name"
-          value={formData.name}
-          onChange={handleChange}></input>
-              <label>Phone:</label>
-              <input 
-              type="tel"
-          name="phone"
-          value={formData.phone}
-          onChange={handleChange}
-          maxLength="10"
-          pattern="[0-9]{10}"></input>
-              <label>Email:</label>
-              <input type="email"
-          name="email"
-          value={formData.email}
-          onChange={handleChange}></input>
-              <button id="submitt">Submit</button>
-             </form>
-            <img src={man}/>
-             
+
+
+
+// {/* =========================  
+      BLOCK 1 (ABOUT US)  
+========================= */}
+<section className="block1-wrapper">
+
+  <div className="block1">
+
+    {/* LEFT IMAGE */}
+    <div className="block1-image" >
+      <img src={img3} alt="About Us"  loading="lazy"/>
+    </div>
+
+    {/* RIGHT CONTENT PANEL */}
+    <div className="block1-content">
+
+      {/* 🔥 BACKGROUND ANIMATIONS */}
+      <div className="block1-bg-animations"></div>
+      <div className="block1-rings"></div>
+
+      {/* Floating Dots */}
+      <div className="block1-dot dot1"></div>
+      <div className="block1-dot dot2"></div>
+      <div className="block1-dot dot3"></div>
+      <div className="block1-dot dot4"></div>
+
+      {/* Floating ORB */}
+      <div className="block1-orb"></div>
+
+      {/* LABEL */}
+      <h3 className="block1-tag">ABOUT US</h3>
+
+      {/* HEADING */}
+      <h2 className="block1-heading">
+        Empowering Digital Growth <br />
+       With <span>AI & IT Services
+</span>
+      </h2>
+<h3>Smart AI Solutions for Modern Businesses</h3>
+      {/* PARAGRAPH */}
+      <p className="block1-text">
+       Artificial Intelligence is reshaping how companies operate, and we help you stay ahead with powerful AI solutions. Our team builds custom automation systems, machine learning models, chatbots, analytics tools, and AI-driven business applications.
+ These solutions help you:<br></br>
+ – Reduce operational costs<br></br>
+ – Improve customer experience<br></br>
+ – Make smarter data-driven decisions<br></br>
+ – Automate repetitive work<br></br>
+ With our AI expertise, your business becomes more efficient, accurate, and future-ready.
+        <br /><br />
+        <h3>Intelligent Automation for Efficiency
+</h3>
+       We design automation workflows that eliminate unnecessary manual tasks. This allows your team to focus on what matters most—business growth, customer engagement, and value creation.
+
+      </p>
+
+      {/* VISION + MISSION ROW */}
+      <div className="block1-bottom">
+
+        {/* Vision */}
+        <div className="block1-item">
+          <div className="block1-icon">
+            <img src={img5} alt="vision" loading="lazy" />
           </div>
-
-
-          <div className="block7">
-            <h2 id="keep">Keep Your FAQ</h2>
-            <h2 id="business"> Keep Your Business Safe & <br></br>Ensure High Avaliability</h2><br></br>
-            <div className="paras">
-
-
-
-
-              {faqData.map((item, index) => (
-        <div key={index} className="faq-line">
-          <p onClick={() => toggleFAQ(index)}>
-            {item.question} <FontAwesomeIcon icon={faAnglesDown} id="ic" />
-          </p>
-          {openIndex === index && (
-            <p className="faq-answer">{item.answer}</p>
-          )}
+          <div>
+            <h4>Vision</h4>
+            <p>Innovating Features <br /> Through Technology</p>
+          </div>
         </div>
-              ))}
-            
-            </div>
-          </div>
 
-          <div className="footer">
-             <div className="line1">
-              <img src={footericon} />
-              <p>Join us to gain industry insights and hands-on experience for success in the digital world</p>
-              <div className="icn">
-                 <a href="https://www.facebook.com/people/Future-Invo-Solutions/61580202340169/?rdid=LstbBpV1YxqmLsX3&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19agqq2zMh%2F" ><FontAwesomeIcon icon={faFacebookF}/></a>
-                <a href="https://www.linkedin.com/company/future-invo-solutions/posts/?feedView=all
-                "> <FontAwesomeIcon icon={faLinkedin}  id="ic-links"/></a>
-                <a href="https://www.instagram.com/futureinvosolutions/?igsh=YmZ6anF1dmQ3aDhr#"><FontAwesomeIcon icon={faInstagram} id="ic-links"/></a>
-               </div>
-              <div className="links">
-                <div className="links1">
-                  <h3>Quick Links</h3>
-                <Link to="/"> <FontAwesomeIcon icon={faAngleRight} />Future Invo IT Solutions</Link>
-                <Link to="/OurServicesPage"><FontAwesomeIcon icon={faAngleRight} />Our Services</Link>
-                <Link to="/About"><FontAwesomeIcon icon={faAngleRight} />FAQ'S</Link>
-                <Link to="/Contact"><FontAwesomeIcon icon={faAngleRight} />Contact Us</Link>
-                <Link to="/Trainings"><FontAwesomeIcon icon={faAngleRight} />Careers</Link>
-              </div>
-               <div className="links1">
-                  <h3>IT Services</h3>
-                <Link to="/ItConsulting"><FontAwesomeIcon icon={faAngleRight} /> IT Solutions</Link>
-                <Link to="/ItConsulting"><FontAwesomeIcon icon={faAngleRight} />IT Consulting</Link>
-                <Link to="/WebDevelopment"><FontAwesomeIcon icon={faAngleRight} />Web Development</Link>
-                <Link to="/MobileApplications"><FontAwesomeIcon icon={faAngleRight} />App Development</Link>
-                <Link to="/Trainings"><FontAwesomeIcon icon={faAngleRight} />Trainings</Link>
-              </div>
-               <div className="links1">
-                  <h3 id="contact-address">Contact Us</h3>
-                <a href="https://www.google.com/maps?q=Manjeera+Trinity+Corporate,+Hyderabad"><FontAwesomeIcon icon={faLocationDot} />13th floor, Manjera Trinity corporate,<br></br>
-                         Kphb phase 3, beside LULU mall,<br></br>Hyderabad</a>
-                <Link><FontAwesomeIcon icon={faEnvelope} />info@futureinvo.com</Link>
-                < Link><FontAwesomeIcon icon={faPhone} />91+ 7981107131</Link>
-              
-              </div>
-              </div>
-              
-             </div>
-             
+        {/* Mission */}
+        <div className="block1-item">
+          <div className="block1-icon">
+            <img src={img6} alt="mission" loading="lazy" />
           </div>
-          <div className="last-line">
-            <i>All Copyright 2025 by Futureinvo IT Solutions</i>
-            <i id="ii">Terms & Conditions</i>
-            <i id="iii">Privacy Policy</i>
+          <div>
+            <h4>Mission</h4>
+            <p>Empowering with <br /> Digital Solutions</p>
           </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+
+
+
+
+
+
+{/* ================= BLOCK 2 : BRAND TRUST US ================= */}
+
+<div className="block2">
+    <i id="i1"></i>
+
+    <h2>Brand Trust Us</h2>
+
+    <i id="i2"></i>
+
+    <div className="names-scroll">
+        <em>Swgruha Sweets</em>
+        <em>Branic</em>
+        <em>Aravind Realtors</em>
+        <em>Akshaya Chits</em>
+        <em>Flexi Works</em>
+        <em>Navajyothi</em>
+        <em>And many more</em>
+
+        <em>Swgruha Sweets</em>
+        <em>Branic</em>
+        <em>Aravind Realtors</em>
+        <em>Akshaya Chits</em>
+        <em>Flexi Works</em>
+        <em>Navajyothi</em>
+        <em>And many more</em>
+    </div>
+</div> 
+
+
+
+
+{/* ============================
+      BLOCK 3 : OUR SERVICES
+============================= */}
+
+
+
+<section className="block3">
+  <div className="block3-floating">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  {/* FIXED WIDTH WRAPPER */}
+  <div className="block3-inner">
+
+    {/* Section Title */}
+    <div className="block3-heading">
+      <h2 className="block3-subtitle">Complete IT Services</h2>
+      <h3 className="block3-title"> for Every Business need</h3>
+    </div>
+
+    {/* Services Grid */}
+    <div className="block3-grid">
+
+     
+      {/* Web Development */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={develop} alt="Web Development" loading="lazy" />
+        </div>
+        <h3>Web Development & Digital Platforms</h3>
+        <p>
+         We build high-performance websites, enterprise portals, web applications, 
+         and SaaS platforms with modern UI/UX and scalable architecture
+        </p>
+
+        <Link to="/WebDevelopmentService">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={web} alt="Web Design" loading="lazy" />
+        </div>
+        <h3>Digital Marketing & SEO</h3>
+        <p>
+       Our digital marketing experts help your business grow online through SEO, lead 
+       generation, social media marketing, and branding strategies.
+
+        </p>
+
+        <Link to="/DigitalMarket">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={app} alt="App Development" loading="lazy" />
+        </div>
+        <h3>App Development</h3>
+        <p>
+          We develop innovative mobile applications with performance-driven 
+          features and flawless user experience.
+        </p>
+
+        <Link to="/MobileApplications">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+      {/* Digital Marketing */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={digital} alt="Digital Marketing" loading="lazy"/>
+        </div>
+        <h3>Cybersecurity & IT Infrastructure</h3>
+        <p>
+         Security is a top priority. Our cybersecurity services include threat prevention, risk assessment, firewall setup, 
+         server protection, and continuous monitoring. Your business stays safe from digital threats.
+        </p>
+
+        <Link to="/DigitalMarket">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+     
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section className="block3-4">
+  <div className="block3-floating">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  {/* FIXED WIDTH WRAPPER */}
+  <div className="block3-inner">
+
+    {/* Section Title */}
+    <div className="block3-heading">
+      <h2 className="block3-subtitle">Cloud and  DevOps Services</h2>
+      <h3 className="block3-title">for Seamleass Operations</h3>
+    </div>
+
+    {/* Services Grid */}
+    <div className="block3-grid">
+
+     
+      {/* Web Development */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={develop} alt="Web Development" loading="lazy" />
+        </div>
+        <h3>Cloud Migration & Optimization</h3>
+        <p>
+         We help businesses move to cloud platforms like AWS, Azure, and Google Cloud 
+         with zero downtime. Cloud migration improves speed, reliability, and cost-efficiency.
+
+        </p>
+
+        <Link to="/Csda">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+      {/* Web Design */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={web} alt="Web Design" loading="lazy" />
+        </div>
+        <h3>DevOps Automation & CI/CD Pipelines</h3>
+        <p>
+         Our DevOps engineers automate deployments, testing, monitoring,
+          and scaling. With CI/CD pipelines, your updates are faster, error-free, and consistent.
+        </p>
+
+        <Link to="/Csda">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+      {/* App Development */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={app} alt="App Development" loading="lazy" />
+        </div>
+        <h3>Containerization with Docker & Kubernetes</h3>
+        <p>
+          We design microservices architectures and containerized
+           environments that improve application performance and scalability.
+
+        </p>
+
+        <Link to="/Csda">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+     
+     
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<section className="block3-5">
+  <div className="block3-floating">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  {/* FIXED WIDTH WRAPPER */}
+  <div className="block3-inner">
+
+    {/* Section Title */}
+    <div className="block3-heading">
+      <h2 className="block3-subtitle">Data Science and & Big Data Insights</h2>
+      {/* <h3 className="block3-title">Data Science and & Big Data Insights</h3> */}
+    </div>
+
+    {/* Services Grid */}
+    <div className="block3-grid">
+
+     
+      {/* Web Development */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={develop} alt="Web Development" loading="lazy" />
+        </div>
+        <h3>Business Analytics & Intelligence</h3>
+        <p>
+         We convert raw data into meaningful insights using dashboards, reporting tools, and analytics platforms.
+
+        </p>
+
+        <Link to="/BusinessToolsService">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+      {/* Web Design */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={web} alt="Web Design" loading="lazy" />
+        </div>
+        <h3> Predictive Modeling & Forecasting</h3>
+        <p>
+          Our predictive systems help businesses plan better and make accurate decisions for the future.
+
+        </p>
+
+        <Link to="/BusinessToolsService">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+     
+     
+     
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<section className="block3-6">
+  <div className="block3-floating">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  {/* FIXED WIDTH WRAPPER */}
+  <div className="block3-inner">
+
+    {/* Section Title */}
+    <div className="block3-heading">
+      <h2 className="block3-subtitle"> Full-Stack Development for Powerful Digital Products</h2>
+      {/* <h3 className="block3-title">Data Science and & Big Data Insights</h3> */}
+    </div>
+
+    {/* Services Grid */}
+    <div className="block3-grid">
+
+     
+      {/* Web Development */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={develop} alt="Web Development" loading="lazy" />
+        </div>
+        <h3> Scalable and Secure Solutions</h3>
+        <p>
+        From backend development to frontend design, we create complete digital platforms that are built for speed, reliability, and growth.
+        </p>
+
+        <Link to="/WebDevelopmentService">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+      </div>
+
+      {/* Web Design */}
+      <div className="service-card">
+        <div className="service-icon">
+          <img src={web} alt="Web Design" loading="lazy" />
+        </div>
+        <h3>Custom SaaS Product Development</h3>
+        <p>
+         We help you build SaaS applications that can serve thousands of users with smooth performance and intuitive interfaces.
+        </p>
+
+        <Link to="/WebDesign">
+          <button className="service-btn">
+            View More <FontAwesomeIcon icon={faArrowRight} />
+          </button>
+        </Link>
+        
+        
+      </div>
+     
       
-          
+      
+
+     
+     
+     
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{/* ============================
+      BLOCK 8 : WHY CHOOSE US
+================================ */}
+
+
+
+
+<section className="block8">
+
+  <div className="block8-dots"></div>
+
+  <div className="block8-light"></div>
+
+  <div className="block8-particles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div className="block8-inner">
+
+    <h2 className="block8-title">Why Choose Us?</h2>
+    <h2 className="block8-subtitle">
+      Your trusted partner for cutting-edge IT solutions and digital transformation
+    </h2>
+
+    <div className="block8-cards">
+
+      <div className="block8-card blue-card">
+        <img src={user} className="card-icon" alt="Icon" loading="lazy" />
+        <h3>Extensive IT Expertise</h3>
+        <p>
+          Access to skilled and certified professionals across technologies like
+          Node.js, React.js, AWS, Azure, and more.
+        </p>
+      </div>
+
+      <div className="block8-card green-card">
+        <img src={bag} className="card-icon" alt="Icon" loading="lazy" />
+        <h3>Flexible Engagement Models</h3>
+        <p>
+          Contract, hire-on-contract, contract-to-hire, full-time,
+          or offshore/on-site as per your project needs.
+        </p>
+      </div>
+
+      <div className="block8-card pink-card">
+        <img src={time} className="card-icon" alt="Icon" loading="lazy"/>
+        <h3>Quick Turnaround</h3>
+        <p>
+          Fast onboarding and rapid delivery to help your business stay ahead.
+        </p>
+      </div>
+
+      <div className="block8-card darkgreen-card">
+        <img src={calculator} className="card-icon" alt="Icon" loading="lazy" />
+        <h3>Cross-Industry Experience</h3>
+        <p>
+          Proven success across IT consulting, cloud services,
+          digital marketing, and enterprise solutions.
+        </p>
+      </div>
+
+      <div className="block8-card red-card">
+        <img src={notes} className="card-icon" alt="Icon" loading="lazy" />
+        <h3>SLA-Driven Delivery</h3>
+        <p>
+          Dedicated account management, transparent processes,
+          and efficient digital solutions.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section className="contactSection">
+
+  <div className="floating-particles">
+    <span className="particle" style={{ top: "80%", left: "10%" }}></span>
+    <span className="particle" style={{ top: "70%", left: "40%" }}></span>
+    <span className="particle" style={{ top: "90%", left: "70%" }}></span>
+    <span className="particle" style={{ top: "85%", left: "20%" }}></span>
+    <span className="particle" style={{ top: "75%", left: "85%" }}></span>
+  </div>
+
+  <div className="contactWrapper">
+
+    <div className="contactLeft">
+
+      
+      <div className="shape cube"></div>
+      <div className="shape blob"></div>
+      <div className="shape diamond"></div>
+
+      <img src={man} alt="contact" loading="lazy" />
+    </div>
+
+    <div className="contactRight">
+      <h2>Talk To Our Experts</h2>
+
+      <form onSubmit={handleSubmit}>
+
+        <div className="inputBox">
+          <label>Name:</label>
+          <input
+            type="text"
+            name="name"
+            value={formData.name}
+            onChange={handleChange}
+          />
+        </div>
+
+        <div className="inputBox">
+          <label>Phone:</label>
+          <input
+            type="tel"
+            name="phone"
+            value={formData.phone}
+            onChange={handleChange}
+            maxLength="10"
+            pattern="[0-9]{10}"
+          />
+        </div>
+
+        <div className="inputBox">
+          <label>Email:</label>
+          <input
+            type="email"
+            name="email"
+            value={formData.email}
+            onChange={handleChange}
+          />
+        </div>
+
+        <button className="submitBtn">Submit</button>
+      </form>
+    </div>
+
+  </div>
+</section> 
+
+
+
+
+
+<section className="testimonials">
+  <h2 className="testi-title">What Our Clients Say</h2>
+  <div className="testi-wrapper">
+    <button className="testi-btn left" onClick={handleScrollLeft}>
+      <FontAwesomeIcon icon={faArrowLeft} />
+    </button>
+    <div className="testi-track" ref={testimonialRef}>
+      {[
+        {
+          text: "Future Invo IT Solutions transformed our digital presence. Their team understood our needs and delivered beyond expectations.",
+          name: "Rajesh Kumar",
+          role: "Founder, TechWave Solutions"
+        },
+        {
+          text: "Their solutions increased our operational efficiency and boosted customer engagement significantly.",
+          name: "Sneha Reddy",
+          role: "CEO, GreenLeaf Enterprises"
+        },
+        {
+          text: "From website development to digital marketing, Future Invo provided end-to-end solutions. Highly responsive team!",
+          name: "Priya Menon",
+          role: "Owner, Bloom Boutique"
+        },
+        {
+          text: "Their IT strategy consulting helped streamline our processes with excellent efficiency.",
+          name: "Vikram Singh",
+          role: "Co-Founder, Quantum Tech Labs"
+        },
+        {
+          text: "Their creative solutions gave our brand a modern and professional look.",
+          name: "Anjali Kapoor",
+          role: "Founder, StyleHive"
+        },
+        {
+          text: "Future Invo modernized our systems, and improved workflow drastically.",
+          name: "Rohan Mehta",
+          role: "CEO, UrbanEdge Realty"
+        },
+        {
+          text: "Exceptional service! Always available to support and guide us.",
+          name: "Divya Iyer",
+          role: "Owner, HealthBites Cafe"
+        },
+        {
+          text: "Their digital transformation expertise was outstanding.",
+          name: "Karan Varma",
+          role: "Partner, Apex Consultancies"
+        },
+        {
+          text: "They delivered creative solutions tailored to our educational platform.",
+          name: "Shreya Nair",
+          role: "Founder, EduSmart Academy"
+        },
+        {
+          text: "They delivered creative solutions tailored to our educational platform.",
+          name: "Shreya Nair",
+          role: "Founder, EduSmart Academy"
+        },
+        {
+          text: "They delivered creative solutions tailored to our educational platform.",
+          name: "Shreya Nair",
+          role: "Founder, EduSmart Academy"
+        },
+        {
+          text: "They delivered creative solutions tailored to our educational platform.",
+          name: "Shreya Nair",
+          role: "Founder, EduSmart Academy"
+        },
+        {
+          text: "They delivered creative solutions tailored to our educational platform.",
+          name: "Shreya Nair",
+          role: "Founder, EduSmart Academy"
+        },
+        {
+          text: "They delivered creative solutions tailored to our educational platform.",
+          name: "Shreya Nair",
+          role: "Founder, EduSmart Academy"
+        },
+        {
+          text: "They delivered creative solutions tailored to our educational platform.",
+          name: "Shreya Nair",
+          role: "Founder, EduSmart Academy"
+        }
+      ].map((item, index) => (
+        <div className="testi-card" key={index}>
+          <div className="testi-rating">
+            <span className="star"></span>
+            <span className="star"></span>
+            <span className="star"></span>
+            <span className="star"></span>
+            <span className="star"></span>
+          </div>
+          <p className="testi-text">“{item.text}”</p>
+          <h3 className="testi-name">{item.name}</h3>
+          <p className="testi-role">{item.role}</p>
+        </div>
+      ))}
+    </div>
+    <button className="testi-btn right" onClick={handleScrollRight}>
+      <FontAwesomeIcon icon={faArrowRight} />
+    </button>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div className="block7">
+
+  <h2 id="business">
+    Keep Your Business Safe & <br />
+    Ensure High Availability
+  </h2>
+
+  <div className="faq-grid">
+
+    {faqData.map((item, index) => (
+      <div
+        key={index}
+        className={`faq-card ${openIndex === index ? "open" : ""}`}
+        onClick={() => toggleFAQ(index)}
+      >
+        <div className="faq-question">
+          <span>{item.question}</span>
+          <FontAwesomeIcon icon={faAnglesDown} className="faq-icon" />
+        </div>
+
+        {openIndex === index && (
+          <div className="faq-answer">{item.answer}</div>
+        )}
+      </div>
+    ))}
+
+  </div>
+
 </div>
+
+<div className="footer">
+
+  <div className="footer-inner">
+
+    {/* Logo + Description + Social */}
+    <div className="footer-col footer-about">
+      <img src={footericon} alt="Company Logo" loading="lazy"/>
+
+      <p>
+        Join us to gain industry insights and hands-on experience
+        for success in the digital world.
+      </p>
+
+      <div className="icn">
+        <a href="https://facebook.com"><FontAwesomeIcon icon={faFacebookF} /></a>
+        <a href="https://linkedin.com"><FontAwesomeIcon icon={faLinkedin} /></a>
+        <a href="https://instagram.com"><FontAwesomeIcon icon={faInstagram} /></a>
+      </div>
+    </div>
+
+    {/* Quick Links */}
+    <div className="footer-col">
+      <h3>Quick Links</h3>
+      <Link to="/"><FontAwesomeIcon icon={faAngleRight} /> Future Invo IT Solutions</Link>
+      <Link to="/OurServicesPage"><FontAwesomeIcon icon={faAngleRight} /> Our Services</Link>
+      <Link to="/About"><FontAwesomeIcon icon={faAngleRight} /> FAQ's</Link>
+      <Link to="/Contact"><FontAwesomeIcon icon={faAngleRight} /> Contact Us</Link>
+      <Link to="/Trainings"><FontAwesomeIcon icon={faAngleRight} /> Careers</Link>
+    </div>
+
+    {/* IT Services */}
+    <div className="footer-col">
+      <h3>IT Services</h3>
+      <Link to="/ItConsulting"><FontAwesomeIcon icon={faAngleRight} /> IT Solutions</Link>
+      <Link to="/ItConsulting"><FontAwesomeIcon icon={faAngleRight} /> IT Consulting</Link>
+      <Link to="/WebDevelopment"><FontAwesomeIcon icon={faAngleRight} /> Web Development</Link>
+      <Link to="/MobileApplications"><FontAwesomeIcon icon={faAngleRight} /> App Development</Link>
+      <Link to="/Trainings"><FontAwesomeIcon icon={faAngleRight} /> Trainings</Link>
+    </div>
+
+    {/* Contact */}
+    <div className="footer-col">
+      <h3>Contact Us</h3>
+
+      <a href="https://maps.google.com">
+        <FontAwesomeIcon icon={faLocationDot} />  
+        13th Floor, Manjeera Trinity Corporate,<br />
+        KPHB Phase 3, Beside LULU Mall, Hyderabad
+      </a>
+
+      <a href="mailto:info@futureinvo.com">
+        <FontAwesomeIcon icon={faEnvelope} /> info@futureinvo.com
+      </a>
+
+      <a href="tel:+917981107131">
+        <FontAwesomeIcon icon={faPhone} /> +91 7981107131
+      </a>
+    </div>
+
+  </div>
+
+</div>
+
+<div className="last-line">
+  <i>© 2025 Futureinvo IT Solutions</i>
+  <i>Terms & Conditions</i>
+  <i>Privacy Policy</i>
+</div>
+
+
+
+
+</div>
+
+</>
+
+
+
+
 
   )
 }

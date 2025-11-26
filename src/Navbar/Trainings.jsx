@@ -6,6 +6,8 @@ import three from "./trainingImages/Training-three.png"
 import four from "./trainingImages/Training-four.png"
 import { Link } from "react-router-dom";
 
+import head1 from "./trainingImages/head1.png"
+
 import first from "./Training-box-images/firstt.png";
 import second from "./Training-box-images/secondd.png"
 import third from "./Training-box-images/third.png"
@@ -93,97 +95,138 @@ export default function Trainings() {
       });
     };
   return (
-    <div className="tt">
+   <>
 
-   
-    <div className="driving-innovation-parent">
-        <div className="driving-innovation-child">
-            <h1>AI Enhanced Digital<br></br>Marketing Course</h1>
-            <p>Our AI Enhanced Digital Marketing Course trains you to use advanced AI tools and insights to improve your digital marketing
-              strategies. Learn to connect more personally with your audience through smarter targeting,automate essential tasks to
-              increase efficiency, and analyze campaign performance with AI for real-time improvements.This course guides you in making
-              data-driven decisions with predictive analytics and crafting content that resonates with your audience .Step into the future
-              of digital marketing , AI-powered campaigns that stand out in today's competitive market.
-            </p>
-        </div> 
-        <div className="bgimg">
-          <img src={bgimg} />
-        </div>
-        
-       <div className="bgcolor1">
-         <div className="digital-change">
-          <h1>Be the Digital Change Maker@ 6 Months!</h1>
-          <p>Ready to conquer the world of digital marketing! our best digital marketing course in Hyderabad is a comprehensive journey designed to equip you with
-            advanced skills that set you part in this competitive field. Over 6 months of in depth training,you will explore cutting-edge digital marketing
-            techniques while gaining expert insights from industry leaders.Following this, a 3-months internship allows you to apply your learning in real-world 
-            settings, ensuring you are job-ready. Whether you are a student or a working professional, this program provides the ultimate blend of theoretical mastery and 
-            practical experience for a successful career 
-          </p>
-        </div>
-         <div className="component2">
-           <img src={one} id="t-one"/>
-             <img src={two} id="t-two"/>
 
-       </div>
-       </div>
+<div className="digital-marketing-wrapper">
 
-       
-      <div className="bgcolor2">
-        
+  {/* HERO CONTENT */}
+  <section className="dm-hero-section">
+    <div className="dm-hero-text">
+      <h1>AI Enhanced Digital<br />Marketing Course</h1>
 
-     <div className="component3">
-     <div className="circle">
-       <h2 id="circle1">06 Months Course</h2>
-     </div>
-        <h2 id="digi">Digital</h2>    
-        <img src={three} id="component3-img1" />
-       <h2 id="mark">Marketer</h2> 
-       <div className="bgg"></div>
-           <h2 id="course-high">Course Highlights</h2>
-       <div className="right-boxx">
-       
-        <div className="squre1">
-          <img src={first}/>
-          <p>Learn with Best IT Company</p>
-        </div>
-        <div className="squre1">
-           <img src={second} id="second" />
-          <p>3 Months Internship Certification</p>
-        </div>
-        <div className="squre1">
-           <img src={third} id="third" />
-          <p>100% Practical Oriented Training</p>
-        </div>
-        <div className="squre1">
-           <img src={fourth}id="fourth" />
-          <p>Website with your name valid for one year</p>
-        </div>
-        <div className="squre1">
-           <img src={fifth} id="fifth"/>
-          <p>Case Study Based Assessments</p>
-        </div>
-        <div className="squre1">
-           <img src={sixth} id="sixth" />
-          <p>5 Exclusive job interview</p>
-        </div>
-        <div className="squre1">
-           <img src={seventh}id="seventh" />
-          <p>Module level certification</p>
-        </div>
-        <div className="squre1">
-           <img src={eighth} id="eighth" />
-          <p>Assistance in Google & Meta Certification</p>
-        </div>
-         <div className="squre1">
-           <img src={nineth}id="nineth" />
-          <p>23 Advanced Tools</p>
-        </div>
-       </div>
-     </div>
+      <p>
+        Our AI Enhanced Digital Marketing Course trains you to use advanced AI tools 
+        and insights to improve your digital marketing strategies. Learn to connect 
+        more personally with your audience through smarter targeting, automate tasks, 
+        and analyze campaign performance with AI for real-time improvements. 
+        Step into the future with AI-powered campaigns that stand out.
+      </p>
+    </div>
+
+    <div className="dm-hero-image">
+      <img src={head1}/>
+    </div>
+  </section>
+
+
+
+
+
+
+
+ 
+ 
+</div>
+
+  <div className="dm-change-wrapper">
+
+  {/* LEFT TEXT SECTION */}
+  <div className="dm-change-text">
+    <h1>Be the Digital Change Maker @ 6 Months!</h1>
+
+    <p>
+      Ready to conquer the world of digital marketing! Our best digital marketing
+      course in Hyderabad is a comprehensive journey designed to equip you with
+      advanced skills that set you apart in this competitive field. Over 6 months
+      of in-depth training, you will explore cutting-edge digital marketing
+      techniques while gaining insights from industry leaders.
+      <br /><br />
+      Following this, a 3-month internship allows you to apply your learning in
+      real-world settings, ensuring you are job-ready. Whether you are a student
+      or a working professional, this program provides the perfect blend of
+      theoretical mastery and practical experience for a successful career.
+    </p>
+  </div>
+
+  {/* RIGHT IMAGES SECTION */}
+  <div className="dm-change-images">
+    <img src={one} className="dm-img dm-img-one" alt="Digital Marketing 1" />
+    <img src={two} className="dm-img dm-img-two" alt="Digital Marketing 2" />
+  </div>
+
+</div>
+
+
+<div className="dm-highlight-wrapper">
+
+  {/* LEFT SECTION */}
+  <div className="dm-highlight-left">
+    <div className="dm-highlight-circle">
+      <h2>06 Months Course</h2>
+    </div>
+
+    <h2 className="dm-text-digital">Digital</h2>
+
+    <img src={three} alt="Digital Marketing" className="dm-highlight-main-img" />
+
+    <h2 className="dm-text-marketer">Marketer</h2>
+  </div>
+
+  {/* RIGHT SECTION */}
+  <div className="dm-highlight-right">
+
+    <h2 className="dm-course-heading">Course Highlights</h2>
+
+    <div className="dm-highlight-grid">
+
+      <div className="dm-highlight-card">
+        <img src={first} alt="IT Company" />
+        <p>Learn with Best IT Company</p>
       </div>
 
+      <div className="dm-highlight-card">
+        <img src={second} alt="Internship" />
+        <p>3 Months Internship Certification</p>
+      </div>
 
-           <div className="curriculum">
+      <div className="dm-highlight-card">
+        <img src={third} alt="Training" />
+        <p>100% Practical Oriented Training</p>
+      </div>
+
+      <div className="dm-highlight-card">
+        <img src={fourth} alt="Website" />
+        <p>Website with your name valid for one year</p>
+      </div>
+
+      <div className="dm-highlight-card">
+        <img src={fifth} alt="Case Study" />
+        <p>Case Study Based Assessments</p>
+      </div>
+
+      <div className="dm-highlight-card">
+        <img src={sixth} alt="Interview" />
+        <p>5 Exclusive job interview</p>
+      </div>
+        <div className="dm-highlight-card">
+                    <img src={seventh} />
+                    <p>Module Level Certification</p>
+                  </div>
+      
+                  <div className="dm-highlight-card">
+                    <img src={eighth} />
+                    <p>Assistance in Google & Meta Certification</p>
+                  </div>
+
+    </div>
+  </div>
+
+</div>
+
+<div className="curr">
+  
+   <div className="curriculum">
             <h2>What Our Innovative Curriculum Covers?</h2>
             <h3>What You Learn is What You Get!</h3>
            </div>
@@ -319,229 +362,252 @@ export default function Trainings() {
            <h2>Resume Building and Portfolio Creation</h2>
           <p>Learn how to create a professional resume and portfolio that showcases your skills. Understand the importance of building a strong online presence for job opportunities</p>
          </div>
-        </div>
-       
-      <div className="bgcolor3">
-         <div className="component4">
-        <h2>Placement Support</h2>
-        <p>Get assured job oppotunities from top companies with our pre-placement training program</p>
+  </div> 
 
-        <div className="inside-component">
-                 <div className="div2">
-                    <img src={placementone} id="career"/>
-                         <p>Career Guidance</p>
-                </div>
-               <div className="div2">
-                      <img src={placementtwo} id="guest"/>
-                           <p>Guest Lectures</p>
-                 </div>
-                <div className="div2">
-                      <img src={placementthree} id="resume"/>
-                             <p>Resume Building</p>
-                 </div>
-                 <div className="div2">
-                         <img src={placementfour} id="mock"/>
-                             <p>Mock Interviews</p>
-                  </div>
-                 <div className="div2">
-                      <img src={placementfive}/>
-                            <p>Job Ready Skill <br></br>Training</p>
-                   </div>
-                 <div className="div2">
-                         <img src={placementsix}/>
-                     <p>Trained By a Digital<br></br> Marketing Agency</p>
-                   </div>
-            </div>
-                   <div className="bgg" id="bgg2"></div>
+  
+{/* PLACEMENT SUPPORT SECTION */}
+<div className="placement-wrapper">
 
-       </div>
+  {/* LEFT MAIN CONTAINER */}
+  <div className="placement-left">
+
+    <h2 className="placement-title">Placement Support</h2>
+    <p className="placement-subtitle">
+      Get assured job opportunities from top companies with our 
+      pre-placement training program.
+    </p>
+
+    {/* GRID BOXES */}
+    <div className="placement-grid">
+
+      <div className="placement-card">
+        <img src={placementone} alt="Career Guidance" />
+        <p>Career Guidance</p>
       </div>
 
-       <div className="right-side-component">
-        <div className="p"></div>
-        <img src={four}/>
-       </div>
-
-
-      <div className="bgcolor4">
-         <div className="get-started">
-        <h2>Get Started</h2>
-        <div className="left-side-para">
-          <p>Ready to elevate your digital marketing skills? Get in touch with us today! Fill out them form to access our detailed course
-            package, including pricing, curriculum, and flexible learning options. Whether you're looking to kickstart your career or 
-            advance your current skill set, out expert team is here to guide you every step of the way.
-
-          </p>
-          <ul>
-            <li>
-              Flexible Learning Schedules
-            </li>
-            <li>
-              Personalized Career Guidance
-            </li>
-            <li>
-              Lifetime loan Access to Course Materials
-            </li>
-           
-          </ul>
-          <div className="down-para">
-            <h2>Don't Miss Out</h2>
-          <p>
-            Take the first step towards your digital marketing journey now! join thousands of students and successful working professionals 
-            who have transformed their careers with our best digital marketing Program in Hyderabad. With live projects, case studies blended
-            learning program , expert guidance, and flexible learning schedules we ensure you stay ahead in the fast-evolving world of digital
-            marketing.
-
-          </p>
-          </div>
-        </div>
-       </div>
-       
-       <div className="rightside-form" id="training-form">
-                      <h2 id="apply">Apply For Upcomming batches</h2>
-                     
-                      <form onSubmit={handleSubmit}>
-    <label>
-      Your Name <span id="star">*</span>:
-    </label>
-    <br />
-    <input
-      type="text"
-      name="name"
-      value={formData.name}
-      onChange={handleChange} 
-    />
-    <br />
-
-    <label>
-      Email Address <span id="star">*</span>:
-    </label>
-    <br />
-    <input
-      type="email"
-      name="email"
-      value={formData.email}
-      onChange={handleChange}
-    />
-    <br />
-
-    <label>
-      Mobile Number <span id="star">*</span>:
-    </label>
-    <br />
-    <input
-      type="number"
-      name="mobile"
-      value={formData.mobile}
-      onChange={handleChange}
-    />
-    <br />
-
-    <label>
-      City <span id="star">*</span>:
-    </label>
-    <br />
-    <input
-      type="text"
-      name="city"
-      value={formData.city}
-      onChange={handleChange}
-    />
-    <br />
-
-    <label>
-      Occupation <span id="star">*</span>:
-    </label>
-    <br />
-    <input
-      type="text"
-      name="occupation"
-      value={formData.occupation}
-      onChange={handleChange}
-    />
-    <br />
-
-    <label>
-      Message <span id="star">*</span>:
-    </label>
-    <br />
-    <input
-      type="text"
-      id="comments-box"
-      name="message"
-      value={formData.message}
-      onChange={handleChange}
-    />
-    <br />
-                      
-        <button id="onsubmit" >Submit</button>
-       
-                      </form>
-                       
-                      
-                   </div>
+      <div className="placement-card">
+        <img src={placementtwo} alt="Guest Lectures" />
+        <p>Guest Lectures</p>
       </div>
 
+      <div className="placement-card">
+        <img src={placementthree} alt="Resume Building" />
+        <p>Resume Building</p>
+      </div>
 
-                  <div className="training-footer">
-                     <div className="footerr" id="footer-contact">
-                               <div className="footer" id="footer-dup">
-                                          <div className="line1">
-                                           <img src={footericon}/>
-                                           <p>Join us to gain industry insights and hands-on experience for success in the digital world</p>
-                                             <div className="icn">
-                                                                                   <a href="https://www.facebook.com/people/Future-Invo-Solutions/61580202340169/?rdid=LstbBpV1YxqmLsX3&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19agqq2zMh%2F#" ><FontAwesomeIcon icon={faFacebookF}/></a>
-                                                                                  <a href="https://www.linkedin.com/in/futureinvosolutions/?originalSubdomain=in#"> <FontAwesomeIcon icon={faLinkedin}  id="ic-links"/></a>
-                                                                                  <a href="https://www.instagram.com/futureinvosolutions/?igsh=YmZ6anF1dmQ3aDhr#"><FontAwesomeIcon icon={faInstagram} id="ic-links"/></a>
-                                                                                 </div>
-                                           <div className="links">
-                <div className="links1">
-                  <h3>Quick Links</h3>
-<Link to="/">                <FontAwesomeIcon icon={faAngleRight} />Future Invo IT Solutions
+      <div className="placement-card">
+        <img src={placementfour} alt="Mock Interviews" />
+        <p>Mock Interviews</p>
+      </div>
 
-</Link>    
-         <Link to="/OurServicesPage">  <FontAwesomeIcon icon={faAngleRight} />Our Services</Link>
-               <Link to="/About"> <FontAwesomeIcon icon={faAngleRight} />FAQ'S
-               </Link>
-               <Link to="/Contact"> <FontAwesomeIcon icon={faAngleRight} />Contact Us</Link>
-               <Link to="/Trainings"> <FontAwesomeIcon icon={faAngleRight} />Careers</Link>
-              </div>
-               <div className="links1">
-                  <h3>IT Services</h3>
-                                  <Link to="/ItConsulting"><FontAwesomeIcon icon={faAngleRight} /> IT Solutions</Link>
+      <div className="placement-card">
+        <img src={placementfive} alt="Job Ready Skills" />
+        <p>Job Ready Skill <br /> Training</p>
+      </div>
 
-                <Link to="/ItConsulting"><FontAwesomeIcon icon={faAngleRight} /> IT Solutions</Link>
-              <Link to="/WebDevelopmentService"> <FontAwesomeIcon icon={faAngleRight} />Web Development</Link>
-                <Link to="/MobileApplications"><FontAwesomeIcon icon={faAngleRight} />App Development</Link>
-               <Link to="/Trainings">
-                <FontAwesomeIcon icon={faAngleRight} />Trainings
-               </Link>
-              </div>
-                                            <div className="links1">
-                                               <h3>Contact Us</h3>
-<a href="https://www.google.com/maps?q=Manjeera+Trinity+Corporate,+Hyderabad"><FontAwesomeIcon icon={faLocationDot} />13th floor, Manjera Trinity corporate,<br></br>
-Kphb phase 3, beside lulu mall,<br></br>Hyderabad</a>                                             <a href="#"><FontAwesomeIcon icon={faEnvelope} />info@futureinvo.com</a>
-                                             <a href="#"><FontAwesomeIcon icon={faPhone} />91+ 7981107131</a>
-                                           
-                                           </div>
-                                           </div>
-                             
-                                           
-                                          </div>
-                                          
-                                       </div>
-                   
-                              </div>
-                              <div className="lastt" id="last-contact">
-                                <div className="last-line" id="dup-last">
-                               <i>All Copyright 2025 by Futureinvo IT Solutions</i>
-                               <i id="ii">Terms & Conditions</i>
-                               <i id="iii">Privacy Policy</i>
-                             </div>
-                           
-                              </div>  
-                  </div>
+      <div className="placement-card">
+        <img src={placementsix} alt="Digital Marketing Agency" />
+        <p>
+          Trained By a Digital <br /> Marketing Agency
+        </p>
+      </div>
+
     </div>
-     </div>
+
+  </div>
+
+  {/* RIGHT IMAGE SECTION */}
+  <div className="placement-right">
+    <img src={four} alt="Placement Illustration" className="placement-image"/>
+  </div>
+
+</div>
+
+
+
+<div className="get-started-wrapper">
+
+  {/* LEFT CONTENT SECTION */}
+  <div className="get-started-left">
+
+    <h2 className="gs-title">Get Started</h2>
+
+    <div className="gs-description">
+      <p>
+        Ready to elevate your digital marketing skills? Get in touch with us today!
+        Fill out the form to access our detailed course package, including pricing,
+        curriculum, and flexible learning options. Whether you're looking to
+        kickstart your career or advance your current skill set, our expert team
+        is here to guide you every step of the way.
+      </p>
+
+      <ul className="gs-list">
+        <li>Flexible Learning Schedules</li>
+        <li>Personalized Career Guidance</li>
+        <li>Lifetime Access to Course Materials</li>
+      </ul>
+
+      <div className="gs-extra">
+        <h2>Don't Miss Out</h2>
+        <p>
+          Take the first step towards your digital marketing journey now! Join
+          thousands of students and successful working professionals who have
+          transformed their careers with our best Digital Marketing Program in
+          Hyderabad. With live projects, case studies, blended learning, expert
+          guidance, and flexible schedules — we ensure you stay ahead in the
+          evolving digital world.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  {/* RIGHT FORM SECTION */}
+  <div className="get-started-form">
+
+    <h2 className="form-title">Apply For Upcoming Batches</h2>
+
+    <form onSubmit={handleSubmit}>
+
+      <label>Your Name <span>*</span></label>
+      <input
+        type="text"
+        name="name"
+        value={formData.name}
+        onChange={handleChange}
+      />
+
+      <label>Email Address <span>*</span></label>
+      <input
+        type="email"
+        name="email"
+        value={formData.email}
+        onChange={handleChange}
+      />
+
+      <label>Mobile Number <span>*</span></label>
+      <input
+        type="number"
+        name="mobile"
+        value={formData.mobile}
+        onChange={handleChange}
+      />
+
+      <label>City <span>*</span></label>
+      <input
+        type="text"
+        name="city"
+        value={formData.city}
+        onChange={handleChange}
+      />
+
+      <label>Occupation <span>*</span></label>
+      <input
+        type="text"
+        name="occupation"
+        value={formData.occupation}
+        onChange={handleChange}
+      />
+
+      <label>Message <span>*</span></label>
+      <input
+        type="text"
+        id="comments-box"
+        name="message"
+        value={formData.message}
+        onChange={handleChange}
+      />
+
+      <button className="submit-btn">Submit</button>
+    </form>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div className="footer-training">
+
+  <div className="footer-inner">
+
+    {/* Logo + Description + Social */}
+    <div className="footer-col footer-about">
+      <img src={footericon} alt="Company Logo" />
+
+      <p>
+        Join us to gain industry insights and hands-on experience
+        for success in the digital world.
+      </p>
+
+      <div className="icn">
+        <a href="https://facebook.com"><FontAwesomeIcon icon={faFacebookF} /></a>
+        <a href="https://linkedin.com"><FontAwesomeIcon icon={faLinkedin} /></a>
+        <a href="https://instagram.com"><FontAwesomeIcon icon={faInstagram} /></a>
+      </div>
+    </div>
+
+    {/* Quick Links */}
+    <div className="footer-col">
+      <h3>Quick Links</h3>
+      <Link to="/"><FontAwesomeIcon icon={faAngleRight} /> Future Invo IT Solutions</Link>
+      <Link to="/OurServicesPage"><FontAwesomeIcon icon={faAngleRight} /> Our Services</Link>
+      <Link to="/About"><FontAwesomeIcon icon={faAngleRight} /> FAQ's</Link>
+      <Link to="/Contact"><FontAwesomeIcon icon={faAngleRight} /> Contact Us</Link>
+      <Link to="/Trainings"><FontAwesomeIcon icon={faAngleRight} /> Careers</Link>
+    </div>
+
+    {/* IT Services */}
+    <div className="footer-col">
+      <h3>IT Services</h3>
+      <Link to="/ItConsulting"><FontAwesomeIcon icon={faAngleRight} /> IT Solutions</Link>
+      <Link to="/ItConsulting"><FontAwesomeIcon icon={faAngleRight} /> IT Consulting</Link>
+      <Link to="/WebDevelopment"><FontAwesomeIcon icon={faAngleRight} /> Web Development</Link>
+      <Link to="/MobileApplications"><FontAwesomeIcon icon={faAngleRight} /> App Development</Link>
+      <Link to="/Trainings"><FontAwesomeIcon icon={faAngleRight} /> Trainings</Link>
+    </div>
+
+    {/* Contact */}
+    <div className="footer-col">
+      <h3>Contact Us</h3>
+
+      <a href="https://maps.google.com">
+        <FontAwesomeIcon icon={faLocationDot} />  
+        13th Floor, Manjeera Trinity Corporate,<br />
+        KPHB Phase 3, Beside LULU Mall, Hyderabad
+      </a>
+
+      <a href="mailto:info@futureinvo.com">
+        <FontAwesomeIcon icon={faEnvelope} /> info@futureinvo.com
+      </a>
+
+      <a href="tel:+917981107131">
+        <FontAwesomeIcon icon={faPhone} /> +91 7981107131
+      </a>
+    </div>
+
+  </div>
+
+</div>
+
+<div className="last-line-training">
+  <i>© 2025 Futureinvo IT Solutions</i>
+  <i>Terms & Conditions</i>
+  <i>Privacy Policy</i>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</>
   )
 }

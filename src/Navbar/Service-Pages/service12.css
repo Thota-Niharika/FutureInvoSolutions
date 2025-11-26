@@ -132,8 +132,8 @@ ul {
 
 .Appp{
      position:absolute;
-    top:60px;
-  background-color: #eaf2f8; /* pale blue-gray */
+    top:38rem;
+  /* background-color: #eaf2f8;  */
 }
 
 .header-content-999 {
@@ -1369,6 +1369,7 @@ top:-20px;
         color: rgb(33, 53, 71) !important;
         background-color: #f9f9f9 !important;
         position: relative !important;
+        
     }
 
     * {
@@ -1398,9 +1399,9 @@ top:-20px;
     .Appp {
         position: absolute !important;
         left: 0 !important;
-        top: 5% !important;
+        top: 50% !important;
         width: 100% !important;
-        max-width: 90% !important;
+        max-width: 100% !important;
         height: auto !important;
         margin: 0 auto !important;
         padding: 0 20px !important;
@@ -1484,7 +1485,7 @@ top:-20px;
     }
 
     .home-content-999 p {
-        text-align: left !important;
+        text-align: justify !important;
         position: static !important;
         padding-left: 0 !important;
         margin-bottom: 20px !important;
@@ -2082,7 +2083,8 @@ top:-20px;
         line-height: 1.5 !important;
         color: rgb(33, 53, 71) !important;
         background-color: #f9f9f9 !important;
-        position: relative !important;
+        /* position: relative !important; */
+        
     }
 
     * {
@@ -2112,9 +2114,9 @@ top:-20px;
     .Appp {
         position: absolute !important;
         left: 0 !important;
-        top: 5% !important;
+        top: 50% !important;
         width: 100% !important;
-        max-width: 90% !important;
+        max-width: 100% !important;
         height: auto !important;
         margin: 0 auto !important;
         padding: 0 20px !important;
@@ -2198,7 +2200,7 @@ top:-20px;
     }
 
     .home-content-999 p {
-        text-align: left !important;
+        text-align: justify !important;
         position: static !important;
         padding-left: 0 !important;
         margin-bottom: 20px !important;
@@ -3148,7 +3150,7 @@ top:-20px;
     .Appp {
         position: absolute !important;
         left: 0 !important;
-        top: 5% !important;
+        top: 50% !important;
         width: 100% !important;
         max-width: 100% !important;
         height: auto !important;
@@ -3234,7 +3236,7 @@ top:-20px;
     }
 
     .home-content-999 p {
-        text-align: left !important;
+        text-align: justify !important;
         position: static !important;
         padding-left: 0 !important;
         margin-bottom: 15px !important;
