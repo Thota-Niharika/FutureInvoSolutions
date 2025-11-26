@@ -554,13 +554,13 @@
    CURRICULUM SECTION – MODERN BLUE GLASS + GRID DESIGN
 ============================================================ */
 
-
-
-
 .curr{
     position:absolute;
     top:140rem;
     width:100%;
+    /* Added GPU acceleration */
+    transform: translateZ(0);
+    will-change: transform;
 }
 .curriculum {
   text-align: center;
@@ -568,7 +568,8 @@
   margin-bottom: 3rem;
   /* position: relative; */
   z-index: 3;
-
+  /* Added GPU acceleration */
+  transform: translateZ(0);
 }
 
 .curriculum h2 {
@@ -576,6 +577,8 @@
   font-weight: 800;
   color: #2a7de1;
   margin-bottom: 0.6rem;
+  /* Prevent text repaints */
+  backface-visibility: hidden;
 }
 
 .curriculum h3 {
@@ -583,6 +586,8 @@
   font-weight: 600;
   color: #4f8dd8;
   opacity: 0.9;
+  /* Prevent text repaints */
+  backface-visibility: hidden;
 }
 
 
@@ -599,6 +604,8 @@
   gap: 2rem;
   position: relative;
   z-index: 3;
+  /* Prevent layout thrashing */
+  transform: translateZ(0);
 }
 
 
@@ -613,8 +620,10 @@
   background: rgba(0, 115, 255, 0.08);
   border: 1px solid rgba(142, 190, 255, 0.35);
   box-shadow: 0 22px 50px rgba(0, 76, 255, 0.15);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  /* Removed backdrop-filter for performance */
+  /* Replaced with solid background */
+  background: rgba(240, 248, 255, 0.95);
+  border: 1px solid rgba(142, 190, 255, 0.5);
 
   transition: 0.3s ease;
   cursor: pointer;
@@ -623,12 +632,15 @@
   flex-direction: column;
   gap: 0.5rem;
   text-align: left;
+  /* Added GPU acceleration */
+  transform: translateZ(0);
+  will-change: transform;
 }
 
 /* Hover */
 .div1:hover {
-  background: rgba(0, 145, 255, 0.14);
-  transform: translateY(-8px);
+  background: rgba(230, 243, 255, 0.98);
+  transform: translateY(-8px) translateZ(0);
   box-shadow: 0 28px 60px rgba(0, 150, 255, 0.35);
   border-color: rgba(0, 147, 255, 0.9);
 }
@@ -644,10 +656,12 @@
   color: #1a73e8;
   margin-bottom: 0.5rem;
   transition: transform 0.3s ease;
+  /* GPU acceleration */
+  transform: translateZ(0);
 }
 
 .div1:hover #volume {
-  transform: scale(1.2);
+  transform: scale(1.2) translateZ(0);
   color: #0d5de6;
 }
 
@@ -661,6 +675,8 @@
   font-size: 1.4rem;
   font-weight: 700;
   color: #246fca;
+  /* Prevent text repaints */
+  backface-visibility: hidden;
 }
 
 
@@ -674,18 +690,9 @@
   line-height: 1.6;
   color: #222;
   opacity: 0.85;
+  /* Prevent text repaints */
+  backface-visibility: hidden;
 }
-
-
-
-/* ============================
-   Responsive
-============================ */
-
-
-
-
-
 
 
 
