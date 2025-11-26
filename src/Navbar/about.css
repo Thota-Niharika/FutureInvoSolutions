@@ -643,25 +643,6 @@ body {
   cursor: pointer;
 }
 
-/* ===========================================
-   RESPONSIVE
-=========================================== */
-
-@media (max-width: 1100px) {
-  .faq-footer-content {
-    flex-direction: column;
-    gap: 3rem;
-  }
-
-  .faq-footer-links {
-    flex-direction: column;
-    gap: 3rem;
-  }
-}
-
-
-
-
 
 
 
@@ -671,17 +652,17 @@ body {
 
 
 /* ================================================
-   MOBILE RESPONSIVE DESIGN FOR SCREENS < 420px
+   MOBILE RESPONSIVE DESIGN FOR SCREENS 420px
 ================================================= */
 
-@media (max-width: 419px) {
+@media (max-width: 420px) {
   
   /* ===============================
      ABOUT PAGE CONTAINER
   =============================== */
   .aboutPage {
-    top: 40rem !important;
-    padding: 10px !important;
+    top: 38rem !important;
+    padding: 15px !important;
     min-height: auto !important;
   }
 
@@ -689,38 +670,42 @@ body {
      FAQ SECTION
   =============================== */
   .faqSection {
-    padding: 15px !important;
+    padding: 20px !important;
     margin: 0 !important;
-    
+    width: 100% !important;
+    box-sizing: border-box !important;
   }
 
   .faqHeader {
-    padding: 60px 15px !important;
-    margin-bottom: 20px !important;
+    padding: 50px 20px !important;
+    margin-bottom: 25px !important;
+    border-radius: 10px !important;
   }
 
   .faqHeader h1 {
     font-size: 1.8rem !important;
+    line-height: 1.3 !important;
   }
 
   .faqHeader h2 {
     font-size: 0.9rem !important;
-    margin-top: 8px !important;
+    margin-top: 10px !important;
+    line-height: 1.4 !important;
   }
 
   .faqQuestion {
-    font-size: 0.9rem !important;
-    padding: 15px !important;
+    font-size: 0.95rem !important;
+    padding: 16px !important;
   }
 
   .faqAnswer {
     font-size: 0.85rem !important;
-    padding: 0 15px 15px !important;
+    padding: 0 16px 16px !important;
     line-height: 1.5 !important;
   }
 
   .faqIcon {
-    font-size: 0.8rem !important;
+    font-size: 0.85rem !important;
   }
 
   /* Reduce floating elements for mobile */
@@ -743,15 +728,17 @@ body {
      FEATURES SECTION
   =============================== */
   .featuresSection {
-    position:absolute !important;
-   top:128rem !important;
+    position: relative !important;
+    /* top: 90rem !important; */
+    top:254rem !important;
+    margin-top: 93rem !important;
     padding: 40px 0 !important;
-    width:100% !important;;
+    width: 100% !important;
   }
 
   .featuresHeader {
     margin-bottom: 30px !important;
-    padding: 0 15px !important;
+    padding: 0 20px !important;
   }
 
   .featuresHeader h2 {
@@ -761,25 +748,29 @@ body {
   .featuresHeader h2::after {
     width: 60px !important;
     height: 3px !important;
-    margin: 8px auto 0 !important;
+    margin: 10px auto 0 !important;
   }
 
   .featuresHeader p {
     font-size: 0.9rem !important;
-    padding: 0 10px !important;
+    padding: 0 15px !important;
+    line-height: 1.4 !important;
   }
 
   .featuresGrid {
     grid-template-columns: 1fr !important;
     gap: 20px !important;
-    width: 100% !important;
+    width: 90% !important;
+    margin: 0 auto !important;
     padding-top: 0 !important;
   }
 
   .featureCard {
-    padding: 20px 15px !important;
+    padding: 25px 20px !important;
     margin: 0 auto !important;
-    max-width: 280px !important;
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
   }
 
   .featureCard:hover {
@@ -787,12 +778,12 @@ body {
   }
 
   .featureCard img {
-    width: 60px !important;
+    width: 65px !important;
     margin-bottom: 15px !important;
   }
 
   .featureCard h3 {
-    font-size: 1.1rem !important;
+    font-size: 1.15rem !important;
     margin-bottom: 10px !important;
   }
 
@@ -802,7 +793,7 @@ body {
     padding: 0 !important;
   }
 
-  /* Remove hover effects for touch devices */
+  /* Remove complex hover effects for touch devices */
   .featureCard:hover h3 {
     letter-spacing: normal !important;
     transform: none !important;
@@ -812,8 +803,9 @@ body {
      FOOTER SECTION
   =============================== */
   .faq-footer-container {
-    margin-top: 166rem !important;
-    padding: 1rem 0 0 0 !important;
+    margin-top: 255rem !important;
+    padding: 1.5rem 0 0 0 !important;
+    position: relative !important;
   }
 
   .faq-footer-content {
@@ -829,18 +821,25 @@ body {
 
   .faq-footer-brand img {
     width: 120px !important;
-    margin-bottom: 1rem !important;
+    margin-bottom: 1.2rem !important;
   }
 
   .faq-footer-brand p {
     font-size: 0.9rem !important;
     max-width: 100% !important;
-    margin-bottom: 1.5rem !important;
-    padding: 0 1rem !important;
+    margin: 0 auto 1.8rem !important;
+    padding: 0 !important;
+    line-height: 1.5 !important;
   }
 
   .faq-footer-brand::after {
-    display: none !important;
+    display: block !important;
+    content: '' !important;
+    width: 70% !important;
+    height: 1px !important;
+    background: #2d3748 !important;
+    position: relative !important;
+    margin: 1.5rem auto !important;
   }
 
   .faq-social-icons {
@@ -849,49 +848,70 @@ body {
   }
 
   .faq-social-icons a {
-    width: 35px !important;
-    height: 35px !important;
+    width: 38px !important;
+    height: 38px !important;
     font-size: 0.9rem !important;
   }
 
   .faq-footer-links {
     flex-direction: column !important;
-    gap: 2.5rem !important;
+    gap: 2rem !important;
     width: 100% !important;
+    justify-content: center !important;
+    flex-wrap: wrap !important;
   }
 
   .faq-footer-links-group {
     min-width: 100% !important;
-    text-align: center !important;
+    flex: 1 !important;
+    text-align: left !important;
+    margin-bottom: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important; /* Center the container */
   }
 
   .faq-footer-links-group h3 {
     font-size: 1.1rem !important;
-    margin-bottom: 1rem !important;
+    margin-bottom: 1.2rem !important;
+    text-align: center !important; /* Keep title centered */
+    width: 100% !important;
   }
 
   .faq-footer-links-group h3::after {
     left: 50% !important;
     transform: translateX(-50%) !important;
     width: 40px !important;
+    height: 2px !important;
   }
 
   .faq-footer-links-group a {
     font-size: 0.9rem !important;
-    margin: 0.6rem 0 !important;
+    margin: 0.7rem 0 !important;
     display: block !important;
+    text-align: left !important; /* Links aligned left */
+    width: 200px !important; /* Fixed width for consistent alignment */
+    justify-content: flex-start !important;
   }
 
   .faq-footer-links-group a svg {
     margin-right: 6px !important;
   }
 
+  .faq-footer-links-group p {
+    font-size: 0.9rem !important;
+    line-height: 1.5 !important;
+    text-align: left !important; /* Contact info aligned left */
+    width: 200px !important; /* Same fixed width */
+  }
+
   .faq-footer-bottom {
     flex-direction: column !important;
     gap: 0.8rem !important;
-    padding: 1rem 0 !important;
+    padding: 1.2rem 0 !important;
     text-align: center !important;
-    margin-top: 2rem !important;
+    margin-top: 2.5rem !important;
+    justify-content: center !important;
   }
 
   .faq-footer-bottom p {
@@ -900,7 +920,7 @@ body {
   }
 
   /* ===============================
-     ANIMATION ADJUSTMENTS FOR MOBILE
+     ANIMATION ADJUSTMENTS FOR 420px
   =============================== */
   
   /* Reduce animation intensity for better mobile performance */
@@ -910,44 +930,101 @@ body {
     animation-duration: 0.5s !important;
   }
 
-  .featureCard:hover::before,
-  .featureCard:hover::after {
+  /* Simplify animations for mobile */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+
+  @keyframes floatIcon {
+    from { transform: translateY(0px); }
+    to   { transform: translateY(-6px); }
+  }
+
+  /* Disable complex animations for better performance */
+  .featureCard::before,
+  .featureCard::after,
+  .faqHeader::before {
     display: none !important;
   }
 
-  /* Disable complex animations on hover for touch devices */
+  /* Staggered animation delays for 420px */
+  .faqItem:nth-child(1) { animation-delay: 0.1s; }
+  .faqItem:nth-child(2) { animation-delay: 0.15s; }
+  .faqItem:nth-child(3) { animation-delay: 0.2s; }
+  .faqItem:nth-child(4) { animation-delay: 0.25s; }
+  .faqItem:nth-child(5) { animation-delay: 0.3s; }
+  .faqItem:nth-child(6) { animation-delay: 0.35s; }
+  .faqItem:nth-child(7) { animation-delay: 0.4s; }
+  .faqItem:nth-child(8) { animation-delay: 0.45s; }
+  .faqItem:nth-child(9) { animation-delay: 0.5s; }
+  .faqItem:nth-child(10) { animation-delay: 0.55s; }
+
+  .featuresGrid .featureCard:nth-child(1) { animation-delay: 0.1s; }
+  .featuresGrid .featureCard:nth-child(2) { animation-delay: 0.15s; }
+  .featuresGrid .featureCard:nth-child(3) { animation-delay: 0.2s; }
+  .featuresGrid .featureCard:nth-child(4) { animation-delay: 0.25s; }
+  .featuresGrid .featureCard:nth-child(5) { animation-delay: 0.3s; }
+
+  /* ===============================
+     TOUCH DEVICE OPTIMIZATIONS
+  =============================== */
   @media (hover: none) {
     .featureCard:hover {
       transform: none !important;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08) !important;
     }
     
     .featureCard:hover img {
       transform: none !important;
     }
     
+    .faqItem:hover {
+      transform: none !important;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
+    }
+    
     .faq-footer-links-group a:hover {
       padding-left: 0 !important;
+      color: #b9c6d8 !important;
+    }
+    
+    .faqQuestion:hover {
+      transform: none !important;
+      background: var(--secondary-color) !important;
     }
   }
 
-  /* Staggered animation delays for mobile */
-  .faqItem:nth-child(1) { animation-delay: 0.1s; }
-  .faqItem:nth-child(2) { animation-delay: 0.2s; }
-  .faqItem:nth-child(3) { animation-delay: 0.3s; }
-  .faqItem:nth-child(4) { animation-delay: 0.4s; }
-  .faqItem:nth-child(5) { animation-delay: 0.5s; }
-  .faqItem:nth-child(6) { animation-delay: 0.6s; }
-  .faqItem:nth-child(7) { animation-delay: 0.7s; }
-  .faqItem:nth-child(8) { animation-delay: 0.8s; }
-  .faqItem:nth-child(9) { animation-delay: 0.9s; }
-  .faqItem:nth-child(10) { animation-delay: 1.0s; }
+  /* ===============================
+     IMPROVE TAP TARGETS
+  =============================== */
+  .faqQuestion {
+    min-height: 44px !important;
+    display: flex !important;
+    align-items: center !important;
+  }
 
-  .featuresGrid .featureCard:nth-child(1) { animation-delay: 0.1s; }
-  .featuresGrid .featureCard:nth-child(2) { animation-delay: 0.2s; }
-  .featuresGrid .featureCard:nth-child(3) { animation-delay: 0.3s; }
-  .featuresGrid .featureCard:nth-child(4) { animation-delay: 0.4s; }
-  .featuresGrid .featureCard:nth-child(5) { animation-delay: 0.5s; }
+  .faq-footer-links-group a {
+    min-height: 36px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+  }
+
+  .faq-social-icons a {
+    min-height: 44px !important;
+  }
 }
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -962,7 +1039,7 @@ body {
    MOBILE RESPONSIVE DESIGN FOR SCREENS 420px - 575px
 ================================================= */
 
-@media (min-width: 420px) and (max-width: 575px) {
+@media (min-width: 422px) and (max-width: 575px) {
   
   /* ===============================
      ABOUT PAGE CONTAINER
@@ -982,7 +1059,6 @@ body {
   }
 
   .faqHeader {
-   
     padding: 80px 25px !important;
     margin-bottom: 30px !important;
   }
@@ -1031,9 +1107,7 @@ body {
      FEATURES SECTION
   =============================== */
   .featuresSection {
-    /* position:relative !important;
-    top: 144rem !important; */
-    margin-top:90rem !important;
+    margin-top: 94rem !important;
     padding: 60px 0 !important;
     width: 100% !important;
   }
@@ -1101,7 +1175,7 @@ body {
      FOOTER SECTION
   =============================== */
   .faq-footer-container {
-    margin-top: 205rem !important;
+    margin-top: 210rem !important;
     padding: 2rem 0 0 0 !important;
   }
 
@@ -1160,13 +1234,18 @@ body {
   .faq-footer-links-group {
     min-width: 180px !important;
     flex: 1 !important;
-    text-align: center !important;
+    text-align: left !important; /* Changed from center to left */
     margin-bottom: 1rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important; /* Center the container */
   }
 
   .faq-footer-links-group h3 {
     font-size: 1.2rem !important;
     margin-bottom: 1.5rem !important;
+    text-align: center !important; /* Keep title centered */
+    width: 100% !important;
   }
 
   .faq-footer-links-group h3::after {
@@ -1179,11 +1258,20 @@ body {
     font-size: 1rem !important;
     margin: 0.8rem 0 !important;
     display: block !important;
-    text-align: center !important;
+    text-align: left !important; /* Links aligned left */
+    width: 160px !important; /* Fixed width for consistent alignment */
+    justify-content: flex-start !important;
   }
 
   .faq-footer-links-group a svg {
     margin-right: 8px !important;
+  }
+
+  .faq-footer-links-group p {
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+    text-align: left !important; /* Contact info aligned left */
+    width: 160px !important; /* Same fixed width */
   }
 
   .faq-footer-bottom {
@@ -1245,6 +1333,9 @@ body {
 
 
 
+
+
+
 /* ================================================
    TABLET RESPONSIVE DESIGN FOR SCREENS 576px - 767px
 ================================================= */
@@ -1264,14 +1355,13 @@ body {
      FAQ SECTION
   =============================== */
   .faqSection {
-     position:relative !important;
-    top:0rem !important;
+    position: relative !important;
+    top: 0rem !important;
     padding: 35px !important;
     margin: 0 !important;
   }
 
   .faqHeader {
-    
     padding: 90px 35px !important;
     margin-bottom: 35px !important;
   }
@@ -1439,7 +1529,7 @@ body {
   .faq-footer-links {
     flex-direction: row !important;
     gap: 3rem !important;
-    width: 65% !important;
+    width: 100% !important;
     justify-content: space-between !important;
     flex-wrap: nowrap !important;
   }
@@ -1449,16 +1539,21 @@ body {
     flex: 1 !important;
     text-align: left !important;
     margin-bottom: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important; /* Center the container */
   }
 
   .faq-footer-links-group h3 {
     font-size: 1.3rem !important;
     margin-bottom: 1.8rem !important;
+    text-align: center !important; /* Center the title */
+    width: 100% !important;
   }
 
   .faq-footer-links-group h3::after {
-    left: 0 !important;
-    transform: none !important;
+    left: 50% !important; /* Center the underline */
+    transform: translateX(-50%) !important;
     width: 55px !important;
   }
 
@@ -1466,12 +1561,20 @@ body {
     font-size: 1.05rem !important;
     margin: 0.9rem 0 !important;
     display: block !important;
-    text-align: left !important;
+    text-align: left !important; /* Links aligned left */
     justify-content: flex-start !important;
+    width: 180px !important; /* Fixed width for consistent left alignment */
   }
 
   .faq-footer-links-group a svg {
     margin-right: 10px !important;
+  }
+
+  .faq-footer-links-group p {
+    font-size: 1.05rem !important;
+    line-height: 1.6 !important;
+    text-align: left !important; /* Contact info aligned left */
+    width: 180px !important; /* Same fixed width */
   }
 
   /* Contact section specific adjustments */
@@ -1482,6 +1585,7 @@ body {
   .faq-footer-links-group:last-child a {
     text-align: left !important;
     justify-content: flex-start !important;
+    width: 180px !important;
   }
 
   .faq-footer-bottom {
@@ -1547,13 +1651,6 @@ body {
   .featuresGrid .featureCard:nth-child(4) { animation-delay: 0.32s; }
   .featuresGrid .featureCard:nth-child(5) { animation-delay: 0.4s; }
 }
-
-
-
-
-
-
-
 
 
 
@@ -1699,7 +1796,7 @@ body {
     padding: 0 !important;
   }
 
-  /* ===============================
+/* ===============================
      FOOTER SECTION - TABLET LAYOUT
   =============================== */
   .faq-footer-container {
@@ -1760,7 +1857,7 @@ body {
   .faq-footer-links {
     flex-direction: row !important;
     gap: 3.5rem !important; /* Increased for 1024px */
-    width: 65% !important;
+    width: 100% !important;
     justify-content: space-between !important;
     flex-wrap: nowrap !important;
   }
@@ -1770,16 +1867,21 @@ body {
     flex: 1 !important;
     text-align: left !important;
     margin-bottom: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important; /* Center the container */
   }
 
   .faq-footer-links-group h3 {
     font-size: 1.5rem !important; /* Increased for 1024px */
     margin-bottom: 2rem !important; /* Increased for 1024px */
+    text-align: center !important; /* Center the title */
+    width: 100% !important;
   }
 
   .faq-footer-links-group h3::after {
-    left: 0 !important;
-    transform: none !important;
+    left: 50% !important; /* Center the underline */
+    transform: translateX(-50%) !important;
     width: 60px !important; /* Increased for 1024px */
   }
 
@@ -1787,12 +1889,20 @@ body {
     font-size: 1.2rem !important; /* Increased for 1024px */
     margin: 1rem 0 !important; /* Increased for 1024px */
     display: block !important;
-    text-align: left !important;
+    text-align: left !important; /* Links aligned left */
     justify-content: flex-start !important;
+    width: 200px !important; /* Fixed width for consistent left alignment */
   }
 
   .faq-footer-links-group a svg {
     margin-right: 12px !important; /* Increased for 1024px */
+  }
+
+  .faq-footer-links-group p {
+    font-size: 1.2rem !important; /* Increased for 1024px */
+    line-height: 1.6 !important;
+    text-align: left !important; /* Contact info aligned left */
+    width: 200px !important; /* Same fixed width */
   }
 
   /* Contact section specific adjustments */
@@ -1803,6 +1913,7 @@ body {
   .faq-footer-links-group:last-child a {
     text-align: left !important;
     justify-content: flex-start !important;
+    width: 200px !important;
   }
 
   .faq-footer-bottom {
@@ -1868,4 +1979,3 @@ body {
   .featuresGrid .featureCard:nth-child(4) { animation-delay: 0.36s; }
   .featuresGrid .featureCard:nth-child(5) { animation-delay: 0.45s; }
 }
-
